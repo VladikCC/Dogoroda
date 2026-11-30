@@ -1,0 +1,156 @@
+body {
+    background-color: rgb(251, 246, 235);
+    min-height: 100vh;
+    margin: 0;
+    padding: 2% 3%;
+}
+
+body h1 {
+    margin: 0;
+}
+
+text, h1, h2, h3, h4, h5, h6, p, button, label #loading {
+    color: rgb(15, 9, 0);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+button {
+    padding: 10%;
+    background-color: rgb(255, 238, 201);
+    border-color: rgb(255, 244, 221);
+    border-radius: 12px;
+    align-items: center;
+    justify-content: center;
+    column-gap: 4%;
+    border-style: solid;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+
+    font-size: 1em;
+
+    transition: 0.3s ease;
+}
+
+button:active {
+    scale: 0.9;
+}
+
+.primary {
+    padding: 2% 4%;
+    background-color: rgb(251, 202, 24);
+    border-color: rgb(250, 191, 64);
+    border-radius: 24px;
+
+    font-size: 1em;
+    font-weight: bold;
+    height: fit-content;
+    display: flex;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}
+
+.primary:hover {
+    padding: 2% 4%;
+    background-color: rgb(255, 213, 59);
+    border-color: transparent;
+    border-radius: 16px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.05);
+}
+
+button:hover {
+    background-color: rgb(255, 230, 142);
+    border-color: rgb(255, 213, 122);
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.05);
+
+    padding: 10%;
+    border-radius: 20px;
+    align-items: center;
+}
+
+input {
+    background-color: rgb(255, 255, 255);
+    border-color: rgb(255, 250, 239);
+    border-radius: 12px;
+    width: 400px;
+    padding: 2%;
+    font-size: large;
+
+    margin-right: 5%;
+}
+
+.row {
+    display: flex;
+}
+
+.centered {
+    align-items: center;
+    text-align: center;
+}
+
+.stretched {
+    width: 100%;
+    justify-content: space-between;
+}
+
+.margin-h-16 {
+    padding: 0 16px;
+}
+
+.item-img {
+    border-radius: 12px;
+    margin-bottom: 8%;
+    max-width: 120px;
+    max-height: 120px;
+}
+
+.item-link {
+    text-decoration: none;
+}
+
+#results {
+    display: grid;
+    grid-template-columns: 18% 18% 18% 18% 18%;
+    gap: 0.5% 2%;
+
+    margin-top: 32px;
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 235, 181);
+    padding: 4% 5%;
+    border: 2px solid rgb(255, 228, 91);
+    border-radius: 16px;
+    text-align: center;
+    align-items: center;
+    min-height: fit-content;
+}
+
+.result h1 {
+    margin-top: auto;
+}
+
+.search-buttons {
+    gap: 16px;
+    display: inline grid;
+}
+
+.search-buttons button {
+    padding: .8rem 1.2rem;
+    column-gap: 6px;
+}
+
+.search-buttons p {
+    margin: 0;
+}
+
+.primary p {
+    margin: 0;
+}
+
+.secondary {
+    color: rgb(122, 107, 85);
+}
+
+.colored {
+    color: rgb(77, 46, 0);
+}
