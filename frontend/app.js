@@ -43,21 +43,34 @@ async function getData(url) {
         const result = await response.json();
 
         console.log(result);
-        results.insertAdjacentHTML("beforeend", "<p>Results:</p>");
+
+        const cardTemplate = document.createElement("template");
+        cardTemplate.innerHTML = `
+            <div class="result">
+                <img class="item-img" alt="">
+                <a class="item-link"><h2></h2></a>
+                <p></p>
+                <h1></h1>
+            </div>
+        `;
 
         result.items.forEach(item => {
-            const resultHtml = `
-                <div style="display: flex; ">
-                    <img style="padding-right: 12px; height: 150px;" src="${item.img}">
-                    <div>
-                        <a src="${item.url}"><h2>${item.title}</h2></a>
-                        <h2>${item.price}</h2>
-                        <p>${item.shop}</p>
-                    </div>
-                </div>
-            `;
-            results.insertAdjacentHTML("beforeend", resultHtml);
-        });    
+            const card = cardTemplate.content.cloneNode(true);
+            const image = card.querySelector(".item-img");
+            const link = card.querySelector(".item-link");
+
+            if (item.img) {
+                image.src = item.img;
+            }
+            if (/^(?:https?:)?\/\//i.test(item.url)) {
+                link.href = item.url;
+            }
+
+            link.querySelector("h2").textContent = item.title;
+            card.querySelector("p").textContent = item.shop;
+            card.querySelector("h1").textContent = item.price + " руб.";
+            results.append(card);
+        });
     }
     catch (error) {
         console.error(error.message);

@@ -3,15 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naebalovo.com</title>
+    <title>buybye</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=light_mode,language,search,tune,storefront" />
 </head>
 <body>
-    <search>
-        <input type="search">
-        <button type="submit">Search</button>
+    <div class="row stretched centered">
+        <h1 class="colored">buybye</h1>
+        <div class="row">
+            <span class="material-symbols-outlined margin-h-16">light_mode</span>
+            <span class="material-symbols-outlined">language</span>
+        </div>
+    </div>
+
+    <h2 class="centered colored">Найди самые выгодные цены на товары</h2>
+    <p class="centered">buybye находит самую низкую цену на желаемый тобой товар, проверяя множество интернет-магазинов по Беларуси, и позволяет экономить гораздо проще и быстрее!</p>
+
+    <h4>Напиши, что ищешь: </h4>
+    <search class="row stretched">
+        <div>
+            <div class="row">
+                <input type="search">
+                <button class="primary" type="submit">
+                    <span class="material-symbols-outlined">search</span>
+                    <p>Поиск</p>
+            </button>
+            </div>
+            <p class="secondary">Поиск не требует точности - например, "Nothing Phone (3)"<br>даст те же результаты, что и "nothing phone 3",<br>
+            но ошибок не прощает: "xaomi 13 lait" не найдет Xiaomi 13 Lite.<br><br>Результаты можно фильтровать кнопками справа.</p>
+        </div>
+        <div class="search-buttons">
+            <button type="shops" class="row">
+                <span class="material-symbols-outlined colored">storefront</span>
+                <p class="colored">Магазины</p>
+            </button>
+            <button type="parameters" class="row">
+                <span class="material-symbols-outlined colored">tune</span>
+                <p class="colored">Параметры</p>
+            </button>
+        </div>
     </search>
     <span id="loading"></span>
-    <div id="results" style="padding: 12px">
+    <div id="results">
 
     </div>
     
