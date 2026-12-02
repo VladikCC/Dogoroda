@@ -6,7 +6,7 @@ import hashlib
 import requests
 from bs4 import BeautifulSoup
 
-from rapidfuzz import fuzz
+from parsers.matching import matches_search
 
 from database.db_config import init_db, save_product
 
@@ -38,7 +38,7 @@ def get_soup(url: str):
     )
 
 
-def parse_onliner(search_name: str):
+def parse_onliner(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
     saved_products = []
     
     search_name = search_name.strip()
@@ -81,12 +81,8 @@ def parse_onliner(search_name: str):
             )
             continue
 
-        search_re = re.sub(r'[^a-zA-Z0-9/ ]', '', search_name.lower())
-        title_re = re.sub(r'[^a-zA-Z0-9/ ]', '', title.lower())
-        fuzziness = fuzz.token_set_ratio(search_re, title_re.strip())
-
-        if search_re not in title_re and fuzziness < 90:      
-            print("[Onliner]", f"Пропускаем {title}: нет '{search_name}' в названии, точность поиска {fuzziness}")
+        if not matches_search(search_name, title, fuzzy_search, inaccuracy):
+            print("[Onliner]", f"Пропускаем {title}: нет '{search_name}' в названии")
             continue
 
         price = product.find("a", {"class": "catalog-form__link"}).text
@@ -102,7 +98,7 @@ def parse_onliner(search_name: str):
         try:
             price = (
                 price
-                .replace("от ", "")
+                .replace("от", "")
                 .replace(" ", "")
                 .replace(",", ".")
                 .replace("ƃ", "")
@@ -128,41 +124,43 @@ def parse_onliner(search_name: str):
         if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(price).strip().replace(' ', '')):
             continue
 
-        product = save_product(
-            shop_product_id=shop_id,
-            title=title,
-            price=price,
-            product_url=product_url,
-            img_url=img_url,
-            shop_name="onliner",
-            currency="BYN",
-        )
+        try:
+            product = save_product(
+                shop_product_id=shop_id,
+                title=title,
+                price=price,
+                product_url=product_url,
+                img_url=img_url,
+                shop_name="onliner",
+                currency="BYN")
 
-        saved_products.append(product)
+            saved_products.append(product)
 
-        print()
-        print("[Onliner]", "SAVED:")
-        print(
-            "[Onliner]",
-            f"Название: "
-            f"{product.title}"
-        )
-        print(
-            "[Onliner]",
-            f"Цена: "
-            f"{product.price} "
-            f"{product.currency}"
-        )
-        print(
-            "[Onliner]",
-            f"Товар: "
-            f"{product.product_url}"
-        )
-        print(
-            "[Onliner]",
-            f"Фото: "
-            f"{product.img_url}"
-        )
+            print()
+            print("[Onliner]", "SAVED:")
+            print(
+                "[Onliner]",
+                f"Название: "
+                f"{product.title}"
+            )
+            print(
+                "[Onliner]",
+                f"Цена: "
+                f"{product.price} "
+                f"{product.currency}"
+            )
+            print(
+                "[Onliner]",
+                f"Товар: "
+                f"{product.product_url}"
+            )
+            print(
+                "[Onliner]",
+                f"Фото: "
+                f"{product.img_url}"
+            )
+        except Exception as error:
+            print(error)
 
     return saved_products
 
@@ -174,7 +172,6 @@ if __name__ == "__main__":
     name = input("name: ")
 
     try:
-
         products = parse_onliner(name)
 
         print()
