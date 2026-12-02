@@ -4,7 +4,7 @@ import hashlib
 import re
 
 import requests
-from rapidfuzz import fuzz
+from parsers.matching import matches_search
 from bs4 import BeautifulSoup
 
 from database.db_config import init_db, save_product
@@ -37,7 +37,7 @@ def get_soup(url: str):
     )
 
 
-def parse_1k(search_name: str):
+def parse_1k(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
     saved_products = []
     
     search_name = search_name.strip()
@@ -77,10 +77,7 @@ def parse_1k(search_name: str):
             )
             continue
 
-        search_re = re.sub(r'[^a-zA-Z0-9/ ]', '', search_name.lower())
-        title_re = re.sub(r'[^a-zA-Z0-9/ ]', '', title.lower())
-
-        if search_re not in title_re and fuzz.token_set_ratio(search_re, title_re.strip()) < 90:
+        if not matches_search(search_name, title, fuzzy_search, inaccuracy):
             print("[1k]", f"Пропускаем {title}: нет '{search_name}' в названии")
             continue
 

@@ -1,14 +1,42 @@
 console.log("Loaded")
 
+
+document.addEventListener("DOMContentLoaded", () => {
+    var theme = window.localStorage.getItem("theme");
+    if (theme) document.documentElement.dataset["theme"] = theme;
+});
+
 const results = document.getElementById("results")
 const loading = document.getElementById("loading")
 
 const button = document.querySelector("button");
 const input = document.querySelector("input");
 
+
 button.addEventListener("click", () => {
     const query = input.value;
-    const url = `/search/${encodeURIComponent(query)}`;
+
+    const shops = [];
+    
+    const shops_checkboxes = document.getElementsByName("shops");
+    for (const shop of shops_checkboxes) {
+        if (shop.checked) {
+            shops.push(shop.value);
+        }
+    }
+
+    var url = "/search";
+    // url.pathname = "search/";
+    // url.searchParams.append("query", encodeURIComponent(query));
+    // url.searchParams.append("shops", shops.join('-'));
+
+    url += `/?query=${encodeURIComponent(query)}`
+    url += `&shops=${shops.join('-')}`
+    const fuzzySearch = document.querySelector('[name="fuzzy-search"]').checked;
+    const fuzzinessInput = document.getElementById('search-fuzziness');
+    if (fuzzySearch && !fuzzinessInput.reportValidity()) return;
+    const inaccuracy = fuzzinessInput.validity.valid ? fuzzinessInput.value : 10;
+    url += `&fuzzy_search=${fuzzySearch}&inaccuracy=${encodeURIComponent(inaccuracy)}`
 
     results.replaceChildren();
 
@@ -39,6 +67,8 @@ async function getData(url) {
         if (!response.ok) {
             throw new Error(`Response status: ${response.status}`);
         }
+
+        console.log(response)
 
         const result = await response.json();
 
@@ -76,3 +106,50 @@ async function getData(url) {
         console.error(error.message);
     }
 }
+
+function toggleMenu(buttonId, panelId) {
+    const menuButton = document.getElementById(buttonId);
+    const panel = document.getElementById(panelId);
+
+    menuButton.addEventListener('click', function() {
+        const expanded = panel.classList.toggle('expanded');
+        panel.inert = !expanded;
+        menuButton.setAttribute('aria-expanded', String(expanded));
+    });
+}
+
+toggleMenu('parameters', 'parameters-panel');
+toggleMenu('shops', 'shops-panel');
+
+
+// theme switching
+
+if (window.matchMedia?.("prefers-color-scheme: dark").matches) {
+    document.documentElement.dataset["theme"] = "dark";
+} else {
+    document.documentElement.dataset["theme"] = "light";
+}
+
+window
+    .matchMedia("(prefers-color-scheme: dark)")
+    .addEventListener("change", (event) => {
+        document.documentElement.dataset["theme"] = event.matches
+        ? "dark"
+        : "light";
+    });
+
+function togglePreferredTheme() {
+    if (document.documentElement.dataset["theme"] === "light") {
+        document.documentElement.dataset["theme"] = "dark";
+        window.localStorage.setItem("theme", "dark");
+        return;
+    }
+
+    document.documentElement.dataset["theme"] = "light";
+    window.localStorage.setItem("theme", "light");
+}
+
+var themeSwitch = document.getElementsByClassName("theme")[0];
+themeSwitch.addEventListener("click", () => {
+    togglePreferredTheme()
+})

@@ -2,13 +2,13 @@ import re
 from urllib.parse import urljoin
 
 import requests
-from rapidfuzz import fuzz
+from parsers.matching import matches_search
 from bs4 import BeautifulSoup
 
 from database.db_config import save_product
 
 
-def parse_foxstore(search_name: str):
+def parse_foxstore(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
     query = search_name.strip()
     if not query:
         raise ValueError('[Foxstore] Название товара не может быть пустым')
@@ -28,11 +28,7 @@ def parse_foxstore(search_name: str):
         url = urljoin(base, link['href'])
         image = link.select_one('img')
         image_url = (image.get('data-src') or image.get('src')) if image else None
-        search_re = re.sub(r'[^a-zA-Z0-9/ ]', '', query.lower())
-        title_re = re.sub(r'[^a-zA-Z0-9/ ]', '', (name.get_text(' ', strip=True)).lower())
-        fuzziness = fuzz.token_set_ratio(search_re, title_re.strip())
-
-        if search_re not in title_re and fuzziness < 90:
+        if not matches_search(query, name.get_text(' ', strip=True), fuzzy_search, inaccuracy):
             continue
         if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(value).strip().replace(' ', '')):
             continue

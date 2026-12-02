@@ -1,22 +1,16 @@
 import logging
 
-from fastapi import FastAPI, Query
+from fastapi import FastAPI, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from database.db_config import SessionLocal, Product, init_db
 
-from parsers.pars_onliner import parse_onliner
-from parsers.pars_21vek import parse_21vek
-from parsers.pars_1k import parse_1k
-from parsers.pars_shopby import parse_shopby
-from parsers.pars_xistore import parse_xistore
-from parsers.pars_silaby import parse_silaby
-from parsers.pars_5element import parse_5element
-from parsers.pars_mts import parse_mts
-from parsers.pars_foxstore import parse_foxstore
+from urllib.parse import urlparse, parse_qs
+
+import parsers
 
 init_db()
 
-app = FastAPI(title="Dogoroda.store API")
+app = FastAPI(title="buybye API")
 
 origins = [
     "http://localhost.tiangolo.com",
@@ -51,16 +45,27 @@ class Item:
 
 @app.get("/")
 async def home():
-    return {"status": "working", "message": "Welcome to Dogoroda.store Backend API!"}
+    return {"status": "working", "message": "Welcome! buybye backend API is running"}
 
-@app.get("/search/{search}")
-def find_stuff(search: str):
+@app.get("/{full_path:path}")
+def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
+    # print(parameters)
+    # print(request.url.query)
+    # print(request.url)
+    # parsed = urlparse(request.url)
+    # params = parse_qs(parsed.query)
+    # search = params["query"]
+    shops = shops.split('-')
+    print("going")
+
     results = []
-    for parser in (parse_onliner, parse_21vek, parse_1k, parse_shopby, parse_xistore, parse_silaby, parse_5element, parse_mts, parse_foxstore):
+
+    for shop in shops:
+        parser = getattr(parsers, f"parse_{shop}")
         try:
-            results.append(parser(search))
+            results.append(parser(query, fuzzy_search, inaccuracy))
         except Exception:
-            logging.exception("Search failed in %s", parser.__name__)
+            logging.exception("Search failed in %s", shop)        
 
     result = []
 

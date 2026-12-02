@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 import requests
-from rapidfuzz import fuzz
+from parsers.matching import matches_search
 from bs4 import BeautifulSoup
 
 from database.db_config import init_db, save_product
@@ -83,7 +83,7 @@ def get_soup(url: str):
     )
 
 
-def parse_21vek(search_name: str):
+def parse_21vek(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
    
     search_name = search_name.strip()
 
@@ -163,11 +163,7 @@ def parse_21vek(search_name: str):
             )
             continue
 
-        search_re = re.sub(r'[^a-zA-Z0-9/ ]', '', search_name.lower())
-        title_re = re.sub(r'[^a-zA-Z0-9/ ]', '', title.lower())
-        fuzziness = fuzz.token_set_ratio(search_re, title_re.strip())
-
-        if search_re not in title_re and fuzziness < 90:
+        if not matches_search(search_name, title, fuzzy_search, inaccuracy):
             print("[21vek]", f"Пропускаем {title}: нет '{search_name}' в названии")
             continue
 

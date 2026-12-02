@@ -2,12 +2,12 @@ import re
 from urllib.parse import urljoin
 
 import requests
-from rapidfuzz import fuzz
+from parsers.matching import matches_search
 
 from database.db_config import save_product
 
 
-def parse_mts(search_name: str):
+def parse_mts(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
     query = search_name.strip()
     if not query:
         raise ValueError('[МТС] Название товара не может быть пустым')
@@ -23,11 +23,7 @@ def parse_mts(search_name: str):
         if not item.get('id') or not item.get('name') or not item.get('link') or price is None:
             continue
         media = item.get('media_ids') or []
-        search_re = re.sub(r'[^a-zA-Z0-9/ ]', '', query.lower())
-        title_re = re.sub(r'[^a-zA-Z0-9/ ]', '', (item['name']).lower())
-        fuzziness = fuzz.token_set_ratio(search_re, title_re.strip())
-
-        if search_re not in title_re and fuzziness < 90:
+        if not matches_search(query, item['name'], fuzzy_search, inaccuracy):
             continue
         if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(price).strip().replace(' ', '')):
             continue
