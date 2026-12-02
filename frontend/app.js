@@ -25,10 +25,18 @@ button.addEventListener("click", () => {
         }
     }
 
-    const url = new URL(window.location.href);
-    url.pathname = "search/";
-    url.searchParams.append("query", encodeURIComponent(query));
-    url.searchParams.append("shops", shops.join('-'));
+    var url = "/search";
+    // url.pathname = "search/";
+    // url.searchParams.append("query", encodeURIComponent(query));
+    // url.searchParams.append("shops", shops.join('-'));
+
+    url += `/?query=${encodeURIComponent(query)}`
+    url += `&shops=${shops.join('-')}`
+    const fuzzySearch = document.querySelector('[name="fuzzy-search"]').checked;
+    const fuzzinessInput = document.getElementById('search-fuzziness');
+    if (fuzzySearch && !fuzzinessInput.reportValidity()) return;
+    const inaccuracy = fuzzinessInput.validity.valid ? fuzzinessInput.value : 10;
+    url += `&fuzzy_search=${fuzzySearch}&inaccuracy=${encodeURIComponent(inaccuracy)}`
 
     results.replaceChildren();
 
@@ -64,7 +72,6 @@ async function getData(url) {
 
         const result = await response.json();
 
-        console.log("egbuwkfih");
         console.log(result);
 
         const cardTemplate = document.createElement("template");

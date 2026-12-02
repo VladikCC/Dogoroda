@@ -47,23 +47,23 @@ class Item:
 async def home():
     return {"status": "working", "message": "Welcome! buybye backend API is running"}
 
-@app.get("/search/{parameters}")
-def find_stuff(parameters: str, request: Request):
-    logging.log(parameters)        
-    print(parameters)
-    print(request.url.query)
-    print(request.url)
-    parsed = urlparse(request.url)
-    params = parse_qs(parsed.query)
-    search = params["query"]
-    shops = params["shops"]
+@app.get("/{full_path:path}")
+def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
+    # print(parameters)
+    # print(request.url.query)
+    # print(request.url)
+    # parsed = urlparse(request.url)
+    # params = parse_qs(parsed.query)
+    # search = params["query"]
+    shops = shops.split('-')
+    print("going")
 
     results = []
 
     for shop in shops:
         parser = getattr(parsers, f"parse_{shop}")
         try:
-            results.append(parser(search))
+            results.append(parser(query, fuzzy_search, inaccuracy))
         except Exception:
             logging.exception("Search failed in %s", shop)        
 

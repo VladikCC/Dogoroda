@@ -2,13 +2,13 @@ import re
 from urllib.parse import urljoin, urlparse, parse_qs
 
 import requests
-from rapidfuzz import fuzz
+from parsers.matching import matches_search
 from bs4 import BeautifulSoup
 
 from database.db_config import save_product
 
 
-def parse_shopby(search_name: str):
+def parse_shopby(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
     query = search_name.strip()
     if not query:
         raise ValueError('[Shop.by] Название товара не может быть пустым')
@@ -27,11 +27,7 @@ def parse_shopby(search_name: str):
         image = card.find_parent(class_='ModelList__Item')
         image = image.select_one('img') if image else None
         image_url = (image.get('data-src') or image.get('src')) if image else None
-        search_re = re.sub(r'[^a-zA-Z0-9/ ]', '', query.lower())
-        title_re = re.sub(r'[^a-zA-Z0-9/ ]', '', (link.get_text(' ', strip=True)).lower())
-        fuzziness = fuzz.token_set_ratio(search_re, title_re.strip())
-
-        if search_re not in title_re and fuzziness < 90:
+        if not matches_search(query, link.get_text(' ', strip=True), fuzzy_search, inaccuracy):
             continue
         if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(price.get_text(strip=True)).strip().replace(' ', '')):
             continue

@@ -57,7 +57,7 @@
                     <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
                     <div class="row centered">
                         <label for="search-fuzziness">Неточность в %</label>
-                        <input id="search-fuzziness" name="search-fuzziness" type="number">
+                        <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
                     </div>
                 </div>
                 </div></div>
