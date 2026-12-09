@@ -9,8 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
 const results = document.getElementById("results")
 const loading = document.getElementById("loading")
 
-const button = document.querySelector("button");
-const input = document.querySelector("input");
+const button = document.querySelector('button[type="submit"]');
+const input = document.querySelector('input[type="search"]');
 
 
 button.addEventListener("click", () => {
@@ -55,7 +55,7 @@ button.addEventListener("click", () => {
 })
 
 
-document.addEventListener('keypress', function(event) {
+input.addEventListener('keydown', function(event) {
     if (event.key === 'Enter') {
         button.click()
     }
@@ -107,7 +107,7 @@ async function getData(url) {
     }
 }
 
-function toggleMenu(buttonId, panelId) {
+function toggleMenu(buttonId, panelId, onToggle) {
     const menuButton = document.getElementById(buttonId);
     const panel = document.getElementById(panelId);
 
@@ -115,11 +115,113 @@ function toggleMenu(buttonId, panelId) {
         const expanded = panel.classList.toggle('expanded');
         panel.inert = !expanded;
         menuButton.setAttribute('aria-expanded', String(expanded));
+        onToggle?.(expanded);
     });
 }
 
 toggleMenu('parameters', 'parameters-panel');
-toggleMenu('shops', 'shops-panel');
+const categoryPanel = document.getElementById('shop-category-panel');
+const shopMenuContent = document.querySelector('.shop-menu-content');
+const shopCategories = document.getElementById('shop-categories');
+const catalogStatus = document.getElementById('shop-catalog-status');
+const catalogRetry = document.getElementById('retry-shop-catalog');
+let activeCategory = null;
+
+function selectShopCategory(category) {
+    if (activeCategory) {
+        activeCategory.setAttribute('aria-expanded', 'false');
+    }
+
+    if (category) {
+        categoryPanel.querySelectorAll('.shop-list').forEach(list => {
+            list.hidden = list.id !== category.getAttribute('aria-controls');
+        });
+        category.setAttribute('aria-expanded', 'true');
+        categoryPanel.querySelector('.shop-category-content').scrollTop = 0;
+    }
+
+    activeCategory = category;
+    categoryPanel.classList.toggle('expanded', Boolean(category));
+    categoryPanel.inert = !category;
+}
+
+async function loadShopCatalog() {
+    catalogRetry.hidden = true;
+    catalogStatus.textContent = 'Загрузка магазинов…';
+    try {
+        const response = await fetch('/search/shops');
+        if (!response.ok) throw new Error(`Response status: ${response.status}`);
+        const categories = await response.json();
+        const labels = document.createDocumentFragment();
+        const lists = document.createDocumentFragment();
+
+        for (const { id, label, shops } of categories) {
+            const list = document.createElement('div');
+            list.id = `shops-${id}`;
+            list.className = 'shop-list';
+            list.hidden = true;
+            list.setAttribute('role', 'group');
+            list.setAttribute('aria-label', label);
+
+            for (const [actionLabel, selected] of [['Выбрать все', true], ['Убрать все', false]]) {
+                const action = document.createElement('button');
+                action.type = 'button';
+                action.className = 'row colored shop-list-action';
+                action.textContent = actionLabel;
+                action.addEventListener('click', () => {
+                    for (const checkbox of list.querySelectorAll('input[name="shops"]')) {
+                        checkbox.checked = selected;
+                    }
+                });
+                list.append(action);
+            }
+
+            const category = document.createElement('button');
+            category.type = 'button';
+            category.className = 'shop-category';
+            category.textContent = label;
+            category.setAttribute('aria-controls', list.id);
+            category.setAttribute('aria-expanded', 'false');
+            category.addEventListener('click', () => {
+                selectShopCategory(activeCategory === category ? null : category);
+            });
+
+            for (const shop of shops) {
+                const checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+                checkbox.name = 'shops';
+                checkbox.value = shop.id;
+                checkbox.checked = shop.selected;
+                const shopLabel = document.createElement('label');
+                shopLabel.append(shop.label, checkbox);
+                list.append(shopLabel);
+            }
+
+            labels.append(category);
+            lists.append(list);
+        }
+
+        shopCategories.replaceChildren(labels);
+        categoryPanel.querySelector('.shop-category-content').replaceChildren(lists);
+        catalogStatus.textContent = '';
+        button.disabled = false;
+    } catch (error) {
+        catalogStatus.textContent = 'Не удалось загрузить список магазинов.';
+        catalogRetry.hidden = false;
+        console.error(error.message);
+    }
+}
+
+toggleMenu('shops', 'shops-panel', expanded => {
+    if (!expanded) selectShopCategory(null);
+});
+
+new ResizeObserver(() => {
+    const height = shopMenuContent.getBoundingClientRect().height;
+    categoryPanel.style.setProperty('--shop-category-max-height', `${height}px`);
+}).observe(shopMenuContent, { box: 'border-box' });
+catalogRetry.addEventListener('click', loadShopCatalog);
+loadShopCatalog();
 
 
 // theme switching

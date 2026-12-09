@@ -10,6 +10,8 @@ from sqlalchemy import (
     String,
     DateTime,
 )
+from sqlalchemy.dialects.postgresql import insert as postgres_insert
+from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 
@@ -91,6 +93,40 @@ def init_db():
     Base.metadata.create_all(bind=engine)
 
 
+def save_products(products):
+    by_url = {}
+    for fields in products:
+        row = dict(fields)
+        row["price"] = float("".join(str(row["price"]).split()).replace(",", "."))
+        row.setdefault("img_url", None)
+        row.setdefault("currency", "BYN")
+        by_url[row["product_url"]] = row
+
+    if not by_url:
+        return []
+
+    # Take row locks in the same order even when two searches overlap.
+    rows = [by_url[url] for url in sorted(by_url)]
+    stored = {}
+    updated_columns = ("shop_product_id", "title", "price", "currency", "img_url", "shop_name")
+
+    with SessionLocal() as db, db.begin():
+        insert = sqlite_insert if db.bind.dialect.name == "sqlite" else postgres_insert
+        for offset in range(0, len(rows), 500):
+            statement = insert(Product).values(rows[offset:offset + 500])
+            updates = {column: getattr(statement.excluded, column) for column in updated_columns}
+            updates["updated_at"] = datetime.now()
+            statement = statement.on_conflict_do_update(
+                index_elements=[Product.product_url], set_=updates,
+            ).returning(Product)
+
+            for product in db.scalars(statement):
+                stored[product.product_url] = product
+                db.expunge(product)
+
+    return [stored[url] for url in by_url]
+
+
 def save_product(
     *,
     shop_product_id: str,
@@ -101,51 +137,12 @@ def save_product(
     shop_name: str,
     currency: str = "BYN",
 ):
-    price = float("".join(str(price).split()).replace(",", "."))
-    db = SessionLocal()
-
-    try:
-        existing_product = (
-            db.query(Product)
-            .filter(
-                Product.product_url == product_url
-            )
-            .first()
-        )
-
-        if existing_product:
-            # update product
-            existing_product.shop_product_id = shop_product_id
-            existing_product.title = title
-            existing_product.price = price
-            existing_product.currency = currency
-            existing_product.img_url = img_url
-            existing_product.shop_name = shop_name
-            existing_product.updated_at = datetime.now()
-
-            product = existing_product
-
-        else:
-            product = Product(
-                shop_product_id=shop_product_id,
-                title=title,
-                price=price,
-                currency=currency,
-                product_url=product_url,
-                img_url=img_url,
-                shop_name=shop_name,
-            )
-
-            db.add(product)
-
-        db.commit()
-        db.refresh(product)
-
-        return product
-
-    except Exception:
-        db.rollback()
-        raise
-
-    finally:
-        db.close()
+    return save_products([{
+        "shop_product_id": shop_product_id,
+        "title": title,
+        "price": price,
+        "product_url": product_url,
+        "img_url": img_url,
+        "shop_name": shop_name,
+        "currency": currency,
+    }])[0]
