@@ -11,6 +11,7 @@ fastapi==0.163.1
 h11==0.16.0
 idna==3.20
 logging==0.4.9.6
+lxml==6.2.1
 opentelemetry-api==1.45.2
 psycopg==3.3.9
 psycopg-binary==3.3.9

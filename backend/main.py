@@ -1,4 +1,6 @@
 import logging
+from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 
 from fastapi import FastAPI, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -6,7 +8,8 @@ from database.db_config import SessionLocal, Product, init_db
 
 from urllib.parse import urlparse, parse_qs
 
-import parsers
+from parsers import SHOP_PARSERS
+from parsers.catalog import shop_catalog
 
 init_db()
 
@@ -47,39 +50,44 @@ class Item:
 async def home():
     return {"status": "working", "message": "Welcome! buybye backend API is running"}
 
+def search_shop(shop, query, fuzzy_search, inaccuracy):
+    try:
+        return SHOP_PARSERS[shop](query, fuzzy_search, inaccuracy)
+    except Exception:
+        logging.exception("Search failed in %s", shop)
+        return []
+
+
+@app.get("/search/shops")
+def list_shops():
+    return shop_catalog()
+
+
 @app.get("/{full_path:path}")
-def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
-    # print(parameters)
-    # print(request.url.query)
-    # print(request.url)
-    # parsed = urlparse(request.url)
-    # params = parse_qs(parsed.query)
-    # search = params["query"]
-    shops = shops.split('-')
-    print("going")
+def find_stuff(
+    query: str = "",
+    shops: str = "",
+    fuzzy_search: bool = True,
+    inaccuracy: int = Query(10, ge=0, le=100),
+):
+    selected = [shop for shop in dict.fromkeys(shops.split("-")) if shop in SHOP_PARSERS]
+    if not query.strip() or not selected:
+        return Response("done", [])
 
-    results = []
+    fetch = partial(search_shop, query=query, fuzzy_search=fuzzy_search, inaccuracy=inaccuracy)
+    items = []
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for products in pool.map(fetch, selected):
+            for product in products:
+                item = Item()
+                item.title = product.title
+                item.price = product.price
+                item.img = product.img_url
+                item.url = product.product_url
+                item.shop = product.shop_name
+                items.append(item)
 
-    for shop in shops:
-        parser = getattr(parsers, f"parse_{shop}")
-        try:
-            results.append(parser(query, fuzzy_search, inaccuracy))
-        except Exception:
-            logging.exception("Search failed in %s", shop)        
-
-    result = []
-
-    for shop in results:
-        for res in shop:
-            item = Item()
-            item.title = res.title
-            item.price = res.price
-            item.img = res.img_url
-            item.url = res.product_url
-            item.shop = res.shop_name
-            result.append(item)
-
-    return Response("done", result)
+    return Response("done", items)
 
 
 # @app.get("/search/{search}")

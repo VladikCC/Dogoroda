@@ -24,7 +24,7 @@
         <div>
             <div class="row">
                 <input type="search">
-                <button class="primary" type="submit">
+                <button class="primary" type="submit" disabled>
                     <span class="material-symbols-outlined search">search</span>
                     <p>Поиск</p>
             </button>
@@ -33,26 +33,31 @@
             но ошибок не прощает: "xaomi 13 lait" не найдет Xiaomi 13 Lite.<br><br>Результаты можно фильтровать кнопками справа.</p>
         </div>
 
-        <div class="row">
+        <div class="row search-filters">
             <div class="menus">
-                <div class="menu-panel" id="shops-panel"><div class="menu-content">
-                <div class="shops">
-                    <!--<label>Kufar <input type="checkbox" name="shops" value="kufar" checked></label>-->
-                    <!--<br>-->
-                    <label>1k.by <input type="checkbox" name="shops" value="1k" checked></label>
-                    <label>21vek <input type="checkbox" name="shops" value="21vek" checked></label>
-                    <label>5 элемент <input type="checkbox" name="shops" value="5element" checked></label>
-                    <label>Foxstore <input type="checkbox" name="shops" value="foxstore" checked></label>
-                    <label>МТС <input type="checkbox" name="shops" value="mts" checked></label>
-                    <label>Onliner <input type="checkbox" name="shops" value="onliner" checked></label>
-                    <label>Shop.by <input type="checkbox" name="shops" value="shopby" checked></label>
-                    <label>Электросила <input type="checkbox" name="shops" value="silaby" checked></label>
-                    <label>Xistore <input type="checkbox" name="shops" value="xistore" checked></label>
+                <div class="shop-menus">
+                    <div class="menu-panel" id="shops-panel" inert>
+                        <div class="menu-content">
+                            <div class="shops shop-menu-content">
+                                <div class="marketplace-options">
+                                    <label>Kufar <input type="checkbox" value="kufar"></label>
+                                    <label>Wildberries <input type="checkbox" value="wildberries"></label>
+                                    <label>Ozon <input type="checkbox" value="ozon"></label>
+                                </div>
+                                <div id="shop-categories"></div>
+                                <p id="shop-catalog-status" role="status">Загрузка магазинов…</p>
+                                <button id="retry-shop-catalog" type="button" hidden>Повторить загрузку</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-panel" id="shop-category-panel" inert>
+                        <div class="menu-content">
+                            <div class="shops shop-category-content"></div>
+                        </div>
+                    </div>
                 </div>
 
-                </div></div>
-
-                <div class="menu-panel" id="parameters-panel"><div class="menu-content">
+                <div class="menu-panel" id="parameters-panel" inert><div class="menu-content">
                 <div class="parameters">
                     <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
                     <div class="row centered">
@@ -64,11 +69,11 @@
             </div>
 
             <div class="search-buttons">
-                <button id="shops" class="row" aria-controls="shops-panel" aria-expanded="true">
+                <button id="shops" class="row" aria-controls="shops-panel" aria-expanded="false">
                     <span class="material-symbols-outlined colored">storefront</span>
                     <p class="colored">Магазины</p>
                 </button>
-                <button id="parameters" class="row" aria-controls="parameters-panel" aria-expanded="true">
+                <button id="parameters" class="row" aria-controls="parameters-panel" aria-expanded="false">
                     <span class="material-symbols-outlined colored">tune</span>
                     <p class="colored">Параметры</p>
                 </button>
