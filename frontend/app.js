@@ -98,7 +98,8 @@ async function getData(url) {
 
             link.querySelector("h2").textContent = item.title;
             card.querySelector("p").textContent = item.shop;
-            card.querySelector("h1").textContent = item.price + " руб.";
+            const currency = ["ozon", "wildberries"].includes(item.shop) ? " BYN" : " руб.";
+            card.querySelector("h1").textContent = item.price + currency;
             results.append(card);
         });
     }
@@ -154,6 +155,9 @@ async function loadShopCatalog() {
         const categories = await response.json();
         const labels = document.createDocumentFragment();
         const lists = document.createDocumentFragment();
+        const topLevelShops = new Set(
+            Array.from(document.querySelectorAll('.marketplace-options input[name="shops"]'), checkbox => checkbox.value)
+        );
 
         for (const { id, label, shops } of categories) {
             const list = document.createElement('div');
@@ -187,6 +191,7 @@ async function loadShopCatalog() {
             });
 
             for (const shop of shops) {
+                if (topLevelShops.has(shop.id)) continue;
                 const checkbox = document.createElement('input');
                 checkbox.type = 'checkbox';
                 checkbox.name = 'shops';
