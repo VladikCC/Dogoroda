@@ -195,7 +195,9 @@ from .marketplaces.pars_deal import parse_deal
 from .marketplaces.pars_ichiba import parse_ichiba
 from .marketplaces.pars_kramba import parse_kramba
 from .marketplaces.pars_onliner import parse_onliner
+from .marketplaces.pars_ozon import parse_ozon
 from .marketplaces.pars_shopby import parse_shopby
+from .marketplaces.pars_wildberries import parse_wildberries
 from .medical_equipment.pars_beurerbelarus import parse_beurerbelarus
 from .medical_equipment.pars_bymed import parse_bymed
 from .medical_equipment.pars_da import parse_da
@@ -449,7 +451,9 @@ SHOPS_BY_CATEGORY = {
         "ichiba": parse_ichiba,
         "kramba": parse_kramba,
         "onliner": parse_onliner,
+        "ozon": parse_ozon,
         "shopby": parse_shopby,
+        "wildberries": parse_wildberries,
     },
     "medical_equipment": {
         "beurerbelarus": parse_beurerbelarus,
