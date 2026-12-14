@@ -5,5 +5,3 @@ __pycache__/
 .env
 .env.*
 !.env.example
-ozon-browser/*.sock
-wildberries-browser/*.sock

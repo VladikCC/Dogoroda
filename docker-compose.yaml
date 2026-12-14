@@ -26,11 +26,6 @@ services:
       - 8.8.4.4
     environment:
       DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres_db:5432/${POSTGRES_DB}
-      OZON_BROWSER_SOCKET: /run/ozon-browser/browser.sock
-      WILDBERRIES_BROWSER_SOCKET: /run/wildberries-browser/browser.sock
-    volumes:
-      - ./ozon-browser:/run/ozon-browser:ro
-      - ./wildberries-browser:/run/wildberries-browser:ro
     ports:
       - "8000:8000"
     depends_on:
