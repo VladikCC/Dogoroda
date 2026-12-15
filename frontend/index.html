@@ -24,7 +24,7 @@
         <div>
             <div class="row">
                 <input type="search">
-                <button class="primary" type="submit">
+                <button class="primary" type="submit" disabled>
                     <span class="material-symbols-outlined search">search</span>
                     <p>Поиск</p>
             </button>
@@ -33,7 +33,7 @@
             но ошибок не прощает: "xaomi 13 lait" не найдет Xiaomi 13 Lite.<br><br>Результаты можно фильтровать кнопками справа.</p>
         </div>
 
-        <div class="row">
+        <div class="row search-filters">
             <div class="menus">
                 <div class="shop-menus">
                     <div class="menu-panel" id="shops-panel" inert>
@@ -57,25 +57,25 @@
                     </div>
                 </div>
 
-                </div></div>
-
-                <div class="menu-panel" id="parameters-panel"><div class="menu-content">
-                <div class="parameters">
-                    <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
-                    <div class="row centered">
-                        <label for="search-fuzziness">Неточность в %</label>
-                        <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
+                <div class="menu-panel" id="parameters-panel" inert>
+                    <div class="menu-content">
+                        <div class="parameters">
+                            <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
+                            <div class="row centered">
+                                <label for="search-fuzziness">Неточность в %</label>
+                                <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                </div></div>
             </div>
 
             <div class="search-buttons">
-                <button id="shops" class="row" aria-controls="shops-panel" aria-expanded="true">
+                <button id="shops" class="row" aria-controls="shops-panel" aria-expanded="false">
                     <span class="material-symbols-outlined colored">storefront</span>
                     <p class="colored">Магазины</p>
                 </button>
-                <button id="parameters" class="row" aria-controls="parameters-panel" aria-expanded="true">
+                <button id="parameters" class="row" aria-controls="parameters-panel" aria-expanded="false">
                     <span class="material-symbols-outlined colored">tune</span>
                     <p class="colored">Параметры</p>
                 </button>

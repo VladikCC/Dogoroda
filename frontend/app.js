@@ -108,7 +108,7 @@ async function getData(url) {
     }
 }
 
-function toggleMenu(buttonId, panelId) {
+function toggleMenu(buttonId, panelId, onToggle) {
     const menuButton = document.getElementById(buttonId);
     const panel = document.getElementById(panelId);
 
@@ -116,6 +116,7 @@ function toggleMenu(buttonId, panelId) {
         const expanded = panel.classList.toggle('expanded');
         panel.inert = !expanded;
         menuButton.setAttribute('aria-expanded', String(expanded));
+        onToggle?.(expanded);
     });
 }
 

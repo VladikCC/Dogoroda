@@ -6,7 +6,8 @@ from database.db_config import SessionLocal, Product, init_db
 
 from urllib.parse import urlparse, parse_qs
 
-import parsers
+from parsers import SHOP_PARSERS
+from parsers.catalog import shop_catalog
 
 init_db()
 
@@ -47,6 +48,11 @@ class Item:
 async def home():
     return {"status": "working", "message": "Welcome! buybye backend API is running"}
 
+@app.get("/search/shops")
+def list_shops():
+    return shop_catalog()
+
+
 @app.get("/{full_path:path}")
 def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
     # print(parameters)
@@ -55,13 +61,16 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inac
     # parsed = urlparse(request.url)
     # params = parse_qs(parsed.query)
     # search = params["query"]
-    shops = shops.split('-')
-    print("going")
+    query = query.strip()
+    if not query:
+        return Response("done", [])
 
     results = []
 
-    for shop in shops:
-        parser = getattr(parsers, f"parse_{shop}")
+    for shop in dict.fromkeys(shops.split('-')):
+        parser = SHOP_PARSERS.get(shop)
+        if parser is None:
+            continue
         try:
             results.append(parser(query, fuzzy_search, inaccuracy))
         except Exception:
