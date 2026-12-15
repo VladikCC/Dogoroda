@@ -105,7 +105,11 @@ def save_products(products):
     if not by_url:
         return []
 
+<<<<<<< HEAD
     # Take row locks in the same order even when two searches overlap.
+=======
+    # Take row locks in the same order when concurrent searches overlap.
+>>>>>>> dev-a
     rows = [by_url[url] for url in sorted(by_url)]
     stored = {}
     updated_columns = ("shop_product_id", "title", "price", "currency", "img_url", "shop_name")

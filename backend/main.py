@@ -50,28 +50,21 @@ class Item:
 async def home():
     return {"status": "working", "message": "Welcome! buybye backend API is running"}
 
-def search_shop(shop, query, fuzzy_search, inaccuracy):
-    try:
-        return SHOP_PARSERS[shop](query, fuzzy_search, inaccuracy)
-    except Exception:
-        logging.exception("Search failed in %s", shop)
-        return []
-
-
 @app.get("/search/shops")
 def list_shops():
     return shop_catalog()
 
 
 @app.get("/{full_path:path}")
-def find_stuff(
-    query: str = "",
-    shops: str = "",
-    fuzzy_search: bool = True,
-    inaccuracy: int = Query(10, ge=0, le=100),
-):
-    selected = [shop for shop in dict.fromkeys(shops.split("-")) if shop in SHOP_PARSERS]
-    if not query.strip() or not selected:
+def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
+    # print(parameters)
+    # print(request.url.query)
+    # print(request.url)
+    # parsed = urlparse(request.url)
+    # params = parse_qs(parsed.query)
+    # search = params["query"]
+    query = query.strip()
+    if not query:
         return Response("done", [])
 
     fetch = partial(search_shop, query=query, fuzzy_search=fuzzy_search, inaccuracy=inaccuracy)
@@ -87,7 +80,28 @@ def find_stuff(
                 item.shop = product.shop_name
                 items.append(item)
 
-    return Response("done", items)
+    for shop in dict.fromkeys(shops.split('-')):
+        parser = SHOP_PARSERS.get(shop)
+        if parser is None:
+            continue
+        try:
+            results.append(parser(query, fuzzy_search, inaccuracy))
+        except Exception:
+            logging.exception("Search failed in %s", shop)        
+
+    result = []
+
+    for shop in results:
+        for res in shop:
+            item = Item()
+            item.title = res.title
+            item.price = res.price
+            item.img = res.img_url
+            item.url = res.product_url
+            item.shop = res.shop_name
+            result.append(item)
+
+    return Response("done", result)
 
 
 # @app.get("/search/{search}")

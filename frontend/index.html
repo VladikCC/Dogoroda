@@ -41,8 +41,8 @@
                             <div class="shops shop-menu-content">
                                 <div class="marketplace-options">
                                     <label>Kufar <input type="checkbox" value="kufar"></label>
-                                    <label>Wildberries <input type="checkbox" value="wildberries"></label>
-                                    <label>Ozon <input type="checkbox" value="ozon"></label>
+                                    <label>Wildberries <input type="checkbox" name="shops" value="wildberries"></label>
+                                    <label>Ozon <input type="checkbox" name="shops" value="ozon"></label>
                                 </div>
                                 <div id="shop-categories"></div>
                                 <p id="shop-catalog-status" role="status">Загрузка магазинов…</p>
@@ -57,15 +57,17 @@
                     </div>
                 </div>
 
-                <div class="menu-panel" id="parameters-panel" inert><div class="menu-content">
-                <div class="parameters">
-                    <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
-                    <div class="row centered">
-                        <label for="search-fuzziness">Неточность в %</label>
-                        <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
+                <div class="menu-panel" id="parameters-panel" inert>
+                    <div class="menu-content">
+                        <div class="parameters">
+                            <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
+                            <div class="row centered">
+                                <label for="search-fuzziness">Неточность в %</label>
+                                <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                </div></div>
             </div>
 
             <div class="search-buttons">
