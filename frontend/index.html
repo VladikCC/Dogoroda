@@ -5,12 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>buybye</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Onest:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=light_mode,language,search,tune,storefront" />
 </head>
 <body>
     <div class="row stretched centered">
         <h1 class="colored">buybye</h1>
         <div class="row">
+            <div class="font-controls" role="group" aria-label="Настройки шрифта">
+                <label for="heading-font">Заголовки
+                    <select id="heading-font" name="heading-font">
+                        <option value="Geologica">Geologica</option>
+                        <option value="Mulish">Mulish</option>
+                    </select>
+                </label>
+                <label for="text-font">Текст
+                    <select id="text-font" name="text-font">
+                        <option value="Rubik">Rubik</option>
+                        <option value="Onest">Onest</option>
+                        <option value="Libre Franklin">Libre Franklin</option>
+                    </select>
+                </label>
+            </div>
             <span class="material-symbols-outlined theme margin-h-16">light_mode</span>
             <span class="material-symbols-outlined lang">language</span>
         </div>

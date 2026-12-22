@@ -6,6 +6,36 @@ document.addEventListener("DOMContentLoaded", () => {
     if (theme) document.documentElement.dataset["theme"] = theme;
 });
 
+const fontOptions = {
+    heading: {
+        storageKey: "heading-font",
+        elementId: "heading-font",
+        available: ["Geologica", "Mulish"],
+        default: "Geologica",
+        property: "--heading-font-family"
+    },
+    text: {
+        storageKey: "text-font",
+        elementId: "text-font",
+        available: ["Rubik", "Onest", "Libre Franklin"],
+        default: "Rubik",
+        property: "--body-font-family"
+    }
+};
+
+for (const setting of Object.values(fontOptions)) {
+    const select = document.getElementById(setting.elementId);
+    const savedFont = window.localStorage.getItem(setting.storageKey);
+    const font = setting.available.includes(savedFont) ? savedFont : setting.default;
+
+    select.value = font;
+    document.documentElement.style.setProperty(setting.property, `"${font}", sans-serif`);
+    select.addEventListener("change", () => {
+        document.documentElement.style.setProperty(setting.property, `"${select.value}", sans-serif`);
+        window.localStorage.setItem(setting.storageKey, select.value);
+    });
+}
+
 const results = document.getElementById("results")
 const loading = document.getElementById("loading")
 

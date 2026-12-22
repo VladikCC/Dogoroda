@@ -1,5 +1,7 @@
 :root,
 :root[data-theme="light"] {
+    --heading-font-family: "Geologica", sans-serif;
+    --body-font-family: "Rubik", sans-serif;
     --page-bg-color: rgb(251, 246, 235);
     --text-color: rgb(15, 9, 0);
     --surface-bg-color: rgb(255, 238, 201);
@@ -42,15 +44,21 @@ body {
     min-height: 100vh;
     margin: 0;
     padding: 2% 3%;
+    font-family: var(--body-font-family);
 }
 
 body h1 {
     margin: 0;
 }
 
-text, h1, h2, h3, h4, h5, h6, p, button, label #loading {
+h1, h2, h3, h4, h5, h6 {
     color: var(--text-color);
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    font-family: var(--heading-font-family);
+}
+
+text, p, button, label, #loading {
+    color: var(--text-color);
+    font-family: var(--body-font-family);
 }
 
 button {
@@ -113,6 +121,7 @@ input {
     width: 400px;
     padding: 2%;
     font-size: large;
+    font-family: var(--body-font-family);
 
     margin-right: 5%;
     transition: 0.3s ease;
@@ -211,7 +220,7 @@ input {
     gap: 12px;
     padding: 20px;
     color: var(--text-color);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--body-font-family);
     background-color: var(--surface-bg-color);
     border: 2px solid var(--surface-border-color);
     border-radius: 12px;
@@ -279,6 +288,29 @@ input {
     cursor: pointer;
     color: var(--accent-text-color);
     transition: 0.2s ease;
+}
+
+.font-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.font-controls label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.font-controls select {
+    color: var(--text-color);
+    background-color: var(--input-bg-color);
+    border: 1px solid var(--input-border-color);
+    border-radius: 8px;
+    padding: 6px;
+    font: inherit;
 }
 
 .search {
@@ -453,6 +485,12 @@ label > input[type="checkbox"] {
 }
 
 @media (max-width: 460px) {
+    .font-controls {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
     .shops, .parameters {
         padding: 12px;
     }
