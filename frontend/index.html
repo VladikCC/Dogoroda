@@ -1,91 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>buybye</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>buybye — сравнение цен в Беларуси</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=light_mode,language,search,tune,storefront" />
+    <script defer src="app.js"></script>
 </head>
 <body>
-    <div class="row stretched centered">
-        <h1 class="colored">buybye</h1>
-        <div class="row">
-            <span class="material-symbols-outlined theme margin-h-16">light_mode</span>
-            <span class="material-symbols-outlined lang">language</span>
-        </div>
-    </div>
+    <header>
+        <div class="brand">buybye</div>
+        <button class="theme" aria-label="Тёмная тема" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+            </svg>
+        </button>
+        <button class="lang" aria-label="Язык — русский" title="Русский">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path fill="currentColor" stroke="none" d="M3 12h7q3 0 3 3v2h-3v4a9 9 0 0 1-7-9M14 3v3h-2q-2 0-2 2v2h4q0 3 3 3h4q0-8-7-10"/>
+            </svg>
+        </button>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Найди самые выгодные цены на товары</h1>
+            <p>buybye находит самую низкую цену на любой товар, проверяя множество интернет-магазинов по Беларуси, и позволяет экономить гораздо проще и быстрее!</p>
+            <svg viewBox="0 0 1920 180" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M-50 167 Q960 -108 1970 167"/>
+            </svg>
+        </section>
 
-    <h2 class="centered colored">Найди самые выгодные цены на товары</h2>
-    <p class="centered">buybye находит самую низкую цену на желаемый тобой товар, проверяя множество интернет-магазинов по Беларуси, и позволяет экономить гораздо проще и быстрее!</p>
-
-    <h4>Напиши, что ищешь: </h4>
-    <search class="row stretched">
-        <div>
-            <div class="row">
-                <input type="search">
-                <button class="primary" type="submit" disabled>
-                    <span class="material-symbols-outlined search">search</span>
-                    <p>Поиск</p>
-            </button>
-            </div>
-            <p class="secondary">Поиск не требует точности - например, "Nothing Phone (3)"<br>даст те же результаты, что и "nothing phone 3",<br>
-            но ошибок не прощает: "xaomi 13 lait" не найдет Xiaomi 13 Lite.<br><br>Результаты можно фильтровать кнопками справа.</p>
-        </div>
-
-        <div class="row search-filters">
-            <div class="menus">
-                <div class="shop-menus">
-                    <div class="menu-panel" id="shops-panel" inert>
-                        <div class="menu-content">
-                            <div class="shops shop-menu-content">
-                                <div class="marketplace-options">
-                                    <label>Kufar <input type="checkbox" value="kufar"></label>
-                                    <label>Wildberries <input type="checkbox" name="shops" value="wildberries"></label>
-                                    <label>Ozon <input type="checkbox" name="shops" value="ozon"></label>
-                                </div>
-                                <div id="shop-categories"></div>
-                                <p id="shop-catalog-status" role="status">Загрузка магазинов…</p>
-                                <button id="retry-shop-catalog" type="button" hidden>Повторить загрузку</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="menu-panel" id="shop-category-panel" inert>
-                        <div class="menu-content">
-                            <div class="shops shop-category-content"></div>
-                        </div>
-                    </div>
+        <form role="search" novalidate>
+            <label for="query">Напиши, что хочешь найти:</label>
+            <div class="search-row">
+                <div class="field">
+                    <input type="search" id="query" placeholder="nothing phone 3a pro" required>
                 </div>
-
-                <div class="menu-panel" id="parameters-panel" inert>
-                    <div class="menu-content">
-                        <div class="parameters">
-                            <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
-                            <div class="row centered">
-                                <label for="search-fuzziness">Неточность в %</label>
-                                <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
-                            </div>
-                        </div>
+                <button class="raised primary" type="submit" disabled aria-label="Поиск">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10" cy="10" r="6"/><path d="m14 14 7 7"/>
+                    </svg>
+                    <span>Поиск</span>
+                </button>
+            </div>
+            <div class="filters">
+                <button class="raised" id="shops" type="button" aria-controls="shops-panel" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linejoin="round" d="M4 10v10h16V10M2 9l2-6h16l2 6a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0Zm5 0 1-6m4 6V3m5 6-1-6"/>
+                    </svg>
+                    Магазины
+                </button>
+                <button class="raised" id="parameters" type="button" aria-controls="parameters-panel" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round">
+                        <path d="M10 6h11M10 12h11M10 18h11"/><path stroke-width="4" d="M4 6h0m0 6h0m0 6h0"/>
+                    </svg>
+                    Параметры
+                </button>
+                <div id="parameters-panel" inert>
+                    <div class="parameters">
+                        <label><input type="checkbox" name="fuzzy-search" checked>Неточный поиск</label>
+                        <label><span class="percent"><input type="number" id="similarity" min="0" max="100" value="90" required>%</span>Схожесть названия с запросом</label>
                     </div>
                 </div>
             </div>
-
-            <div class="search-buttons">
-                <button id="shops" class="row" aria-controls="shops-panel" aria-expanded="false">
-                    <span class="material-symbols-outlined colored">storefront</span>
-                    <p class="colored">Магазины</p>
-                </button>
-                <button id="parameters" class="row" aria-controls="parameters-panel" aria-expanded="false">
-                    <span class="material-symbols-outlined colored">tune</span>
-                    <p class="colored">Параметры</p>
-                </button>
+            <div id="shops-panel" inert>
+                <div class="layers">
+                    <div class="categories">
+                        <div class="marketplaces">
+                            <label title="Куфар пока не подключён"><input type="checkbox" disabled>Куфар</label>
+                        </div>
+                        <div id="shop-categories"></div>
+                        <small>нажми на активную категорию, чтобы выбрать или убрать все магазины в ней</small>
+                    </div>
+                    <div id="shop-category-panel" inert></div>
+                </div>
             </div>
-        </div>
-    </search>
-    
-    <span id="loading"></span>
-    <div id="results"></div>
-    
-    <script src="app.js"></script>
+            <div id="catalog-status" role="status">Загрузка магазинов…</div>
+            <button type="button" id="retry" hidden>Повторить загрузку</button>
+        </form>
+
+        <details>
+            <summary>Как пользоваться поиском?</summary>
+            <p>Обычно поиск не требует точности. Например, можно искать так:</p>
+            <ul>
+                <li>«nothing phone 3a» и «Nothing Phone (3a)» дадут похожие результаты.</li>
+                <li>Небольшие опечатки вроде «huwei watch fit pro» вместо «huawei watch fit pro» часто не мешают поиску, но это зависит от магазина.</li>
+                <li>Заметные ошибки портят выдачу. По запросу «cnon powrsot g7 x mark III» найдётся меньше товаров, чем по «canon powershot g7 x mark III».</li>
+            </ul>
+            <p>По запросу «iphone 17» можно найти и iPhone 17 Pro. Чтобы сузить поиск, укажи точное название модели. Регистр букв не важен.</p>
+            <p>Если лишних товаров слишком много, увеличь процент схожести в «Параметрах» или отключи неточный поиск. Тогда в результатах останутся только названия, которые содержат твой запрос целиком.</p>
+            <p>В «Магазинах» можно выбрать площадки для сравнения цен. Чем больше магазинов выбрано, тем дольше может идти поиск.</p>
+        </details>
+
+        <div id="loading" role="status"></div>
+        <section id="offers" hidden>
+            <h2>Лучшее предложение</h2>
+            <div id="results"></div>
+        </section>
+        <template id="product">
+            <article class="card">
+                <img alt="" loading="lazy">
+                <a target="_blank" rel="noopener noreferrer"></a>
+                <span class="shop"></span>
+                <strong></strong>
+            </article>
+        </template>
+    </main>
+    <footer>
+        <p>Вся информация о товарах взята из общедоступных источников. Сайт и его администрация не претендуют на авторство этой информации.<br>
+        Фото и остальные атрибуты товаров принадлежат сайту и магазину, разместившему их.<br>
+        Все упомянутые на сайте товарные знаки, логотипы и торговые марки являются собственностью их законных правообладателей. Упоминание брендов носит исключительно информационный характер и не означает одобрения или спонсорства со стороны их владельцев.</p>
+        buybye, 2026
+    </footer>
 </body>
 </html>
