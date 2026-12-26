@@ -11,16 +11,17 @@
     <header>
         <div class="brand">buybye</div>
         <button class="theme" aria-label="Тёмная тема" aria-pressed="false">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="4"/>
-                <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.5 14.5a8.5 8.5 0 1 1-11-11 8 8 0 0 0 11 11" />
             </svg>
         </button>
-        <button class="lang" aria-label="Язык — русский" title="Русский">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"/>
-                <path fill="currentColor" stroke="none" d="M3 12h7q3 0 3 3v2h-3v4a9 9 0 0 1-7-9M14 3v3h-2q-2 0-2 2v2h4q0 3 3 3h4q0-8-7-10"/>
-            </svg>
+        <button class="lang" aria-label="Язык: русский" title="Русский">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+            <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M4.25 7.5C6 8.25 7.5 8 8.75 8.75s1.5 2.25.5 3.5S8.5 15 9.75 16s.75 3.5 0 4.75m4.5-17.5c-.75 1.5-.25 3 1.25 3.5s1.5 2 .5 3.25c-1 1.5 0 3 1.5 3.5s2.5 0 3.25-.75" />
+            </g>
+        </svg>
         </button>
     </header>
     <main>
@@ -37,6 +38,14 @@
             <div class="search-row">
                 <div class="field">
                     <input type="search" id="query" placeholder="nothing phone 3a pro" required>
+                    <button class="clear-query" type="button" aria-label="Очистить поле поиска">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="7" />
+                                <line x1="16.2" x2="20.5" y1="16.2" y2="20.5" />
+                            </g>
+                        </svg>
+                    </button>
                 </div>
                 <button class="raised primary" type="submit" disabled aria-label="Поиск">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -47,14 +56,27 @@
             </div>
             <div class="filters">
                 <button class="raised" id="shops" type="button" aria-controls="shops-panel" aria-expanded="false">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linejoin="round" d="M4 10v10h16V10M2 9l2-6h16l2 6a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0Zm5 0 1-6m4 6V3m5 6-1-6"/>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                            <circle cx="15" cy="6" r="2.25" />
+                            <circle cx="8" cy="12" r="2.25" />
+                            <circle cx="13.5" cy="18" r="2.25" />
+                            <line x1="3.5" x2="12.75" y1="6" y2="6" />
+                            <line x1="17.25" x2="20.5" y1="6" y2="6" />
+                            <line x1="3.5" x2="5.75" y1="12" y2="12" />
+                            <line x1="10.25" x2="20.5" y1="12" y2="12" />
+                            <line x1="3.5" x2="11.25" y1="18" y2="18" />
+                            <line x1="15.75" x2="20.5" y1="18" y2="18" />
+                        </g>
                     </svg>
                     Магазины
                 </button>
                 <button class="raised" id="parameters" type="button" aria-controls="parameters-panel" aria-expanded="false">
-                    <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round">
-                        <path d="M10 6h11M10 12h11M10 18h11"/><path stroke-width="4" d="M4 6h0m0 6h0m0 6h0"/>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                            <path d="M4.75 4.5h14.5l1.75 5a2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 1-4.5 0ZM5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7" />
+                            <path d="M10 20.5V17a2 2 0 0 1 4 0v3.5" />
+                        </g>
                     </svg>
                     Параметры
                 </button>
@@ -72,9 +94,11 @@
                             <label title="Куфар пока не подключён"><input type="checkbox" disabled>Куфар</label>
                         </div>
                         <div id="shop-categories"></div>
-                        <small>нажми на активную категорию, чтобы выбрать или убрать все магазины в ней</small>
+                        <small class="category-hint">нажми на активную категорию, чтобы выбрать или убрать все магазины в ней</small>
                     </div>
-                    <div id="shop-category-panel" inert></div>
+                    <div class="shop-drawer">
+                        <div id="shop-category-panel" inert></div>
+                    </div>
                 </div>
             </div>
             <div id="catalog-status" role="status">Загрузка магазинов…</div>
@@ -82,7 +106,12 @@
         </form>
 
         <details>
-            <summary>Как пользоваться поиском?</summary>
+            <summary>
+                Как пользоваться поиском?
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m6 9 6 6 6-6" />
+                </svg>
+            </summary>
             <p>Обычно поиск не требует точности. Например, можно искать так:</p>
             <ul>
                 <li>«nothing phone 3a» и «Nothing Phone (3a)» дадут похожие результаты.</li>

@@ -42,7 +42,20 @@ fuzzy.addEventListener('change', () => {
 
 const categories = $('#shop-categories');
 const panel = $('#shop-category-panel');
+const mobile = matchMedia('(max-width: 760px)');
+const drawer = $('.shop-drawer');
 const names = new Map();
+
+// Follow the growing drawer while the page is still too short to scroll to its final position.
+let previousHeight = 0;
+new ResizeObserver(([entry]) => {
+    const height = entry.contentRect.height;
+    if (height > previousHeight && mobile.matches && !$('#shops-panel').inert) {
+        const overflow = drawer.getBoundingClientRect().bottom - innerHeight;
+        if (overflow > 0) window.scrollBy({ top: overflow, behavior: 'instant' });
+    }
+    previousHeight = height;
+}).observe(drawer);
 
 function addShop(shop, container) {
     names.set(shop.id, shop.label);
@@ -80,14 +93,18 @@ function addCategory({ id, label, shops }) {
             for (const input of list.querySelectorAll('input')) input.checked = select;
             return;
         }
+        const switching = !panel.inert;
+        const oldHeight = mobile.matches && switching ? drawer.offsetHeight : 0;
         categories.querySelector('[aria-expanded=true]')?.setAttribute('aria-expanded', 'false');
         category.setAttribute('aria-expanded', 'true');
+        panel.classList.toggle('switching', switching);
         for (const child of panel.children) child.hidden = child !== list;
         panel.inert = false;
         panel.scrollTop = 0;
         panel.classList.add('expanded');
-        if (matchMedia('(max-width: 760px)').matches) {
-            reveal(panel);
+        if (oldHeight && !reducedMotion.matches) {
+            drawer.animate([{ height: oldHeight + 'px' }, { height: panel.offsetHeight + 'px' }],
+                { duration: 420, easing: 'ease' });
         }
     });
     categories.append(category);
@@ -128,6 +145,11 @@ const offers = $('#offers');
 const statusText = $('#loading');
 const query = $('#query');
 
+$('.clear-query').addEventListener('click', () => {
+    query.value = '';
+    query.focus();
+});
+
 function productCard(item) {
     const card = $('#product').content.firstElementChild.cloneNode(true);
     const image = card.querySelector('img');
@@ -153,40 +175,61 @@ function sampleVariants(others) {
     });
 }
 
+// Reserve the first slot for the best offer. All offsets are in full card sizes.
+function layoutVariants() {
+    const grid = $('#variants');
+    if (!grid) return;
+    const gap = parseFloat(getComputedStyle(results).columnGap);
+    const width = grid.getBoundingClientRect().width;
+    const columns = Math.max(1, Math.floor((results.clientWidth + gap + 1) / (width + gap)));
+    Array.from(grid.children).forEach((card, index) => {
+        const slot = index + 1;
+        card.style.setProperty('--column', slot % columns);
+        card.style.setProperty('--row', Math.floor(slot / columns));
+    });
+    return Math.floor(grid.childElementCount / columns);
+}
+
+new ResizeObserver(layoutVariants).observe(results);
+
 function addVariants(stack, best, variants) {
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className = 'more';
     trigger.setAttribute('aria-controls', 'variants');
     trigger.setAttribute('aria-expanded', 'false');
+    const hint = document.createElement('span');
+    hint.className = 'variant-hint';
+    for (const text of ['нажмите, чтобы посмотреть', 'нажмите, чтобы свернуть']) {
+        const label = document.createElement('span');
+        label.textContent = text;
+        hint.append(label);
+    }
     trigger.append('ещё ' + variants.length + (variants.length === 1 ? ' вариант' : ' варианта'),
-        document.createElement('br'), 'нажмите, чтобы посмотреть');
+        hint);
     best.append(trigger);
 
     const grid = document.createElement('div');
     grid.id = 'variants';
     grid.inert = true;
-    grid.append(...variants.map(productCard));
+    variants.forEach((item, index) => {
+        const card = productCard(item);
+        card.style.setProperty('--order', index);
+        grid.append(card);
+    });
     stack.append(grid);
 
-    let timer;
-    function expand(open) {
-        clearTimeout(timer);
-        setExpanded(trigger, open);
-    }
-    stack.addEventListener('pointerenter', event => {
-        if (event.pointerType === 'mouse') timer = setTimeout(() => expand(true), 380);
-    });
-    stack.addEventListener('pointerleave', event => {
-        if (event.pointerType === 'mouse' && !stack.matches(':focus-within')) expand(false);
-    });
-    best.addEventListener('click', event => {
-        if (event.target.closest('a')) return;
-        expand(grid.inert);
-        if (!grid.inert) reveal(grid);
+    stack.addEventListener('click', event => {
+        if (event.target.closest('a, #variants')) return;
+        const opening = grid.inert;
+        const extraRows = opening ? layoutVariants() : 0;
+        setExpanded(trigger, opening);
+        if (extraRows && best.getBoundingClientRect().bottom + extraRows * best.offsetHeight > innerHeight) {
+            stack.scrollIntoView({ block: 'start', behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+        }
     });
     stack.addEventListener('focusout', event => {
-        if (!stack.contains(event.relatedTarget)) expand(false);
+        if (event.relatedTarget && !stack.contains(event.relatedTarget)) setExpanded(trigger, false);
     });
 }
 
@@ -252,8 +295,8 @@ $('form').addEventListener('submit', async event => {
     let failed = 0;
 
     function updateProgress() {
-        statusText.textContent = `Идёт поиск — проверено магазинов: ${done} из ${shops.length}…\n`
-            + `Сейчас ищем на ${[...active].join(', ')}. Всего найдено товаров: ${items.length}`;
+        statusText.textContent = `Идёт поиск: проверено магазинов ${done} из ${shops.length}…\n`
+            + `Сейчас ищем на ${[...active].join(', ')}.\nВсего найдено товаров: ${items.length}`;
     }
 
     // Each response completes one shop. Keep only a few requests in flight.
@@ -279,7 +322,7 @@ $('form').addEventListener('submit', async event => {
     reveal(statusText);
     await Promise.all(workers);
     if (signal.aborted) return;
-    statusText.textContent = failed ? `Не удалось проверить магазинов: ${failed} из ${shops.length}.` : '';
+    statusText.textContent = failed ? `Не получилось проверить магазинов: ${failed} из ${shops.length}.` : '';
     if (items.length) {
         showResults(items);
         if (offers.getBoundingClientRect().top >= window.innerHeight - 80) reveal($('.stack'));
