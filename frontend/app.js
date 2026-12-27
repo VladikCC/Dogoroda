@@ -1,5 +1,47 @@
 const $ = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let translations = {};
+const messageValues = new WeakMap();
+
+function translate(key, values = {}, fallback = '') {
+    return (translations[key] ?? fallback).replace(/\{(\w+)\}/g, (placeholder, name) => {
+        const value = values[name];
+        if (Array.isArray(value)) {
+            return new Intl.ListFormat(document.documentElement.lang).format(value.map(shopName));
+        }
+        if (name === 'price') {
+            return new Intl.NumberFormat(document.documentElement.lang, {
+                minimumFractionDigits: 2, maximumFractionDigits: 2
+            }).format(value);
+        }
+        return value ?? placeholder;
+    });
+}
+
+function applyTranslations(root) {
+    for (const element of root.querySelectorAll('[data-lang]')) {
+        element.textContent = translate(element.dataset.lang, messageValues.get(element), element.textContent);
+    }
+    for (const attribute of ['aria-label', 'title']) {
+        for (const element of root.querySelectorAll('[data-lang-' + attribute + ']')) {
+            const key = element.getAttribute('data-lang-' + attribute);
+            element.setAttribute(attribute, translate(key, {}, element.getAttribute(attribute) ?? ''));
+        }
+    }
+}
+
+function setMessage(element, key, values) {
+    if (key) element.dataset.lang = key;
+    else delete element.dataset.lang;
+    messageValues.set(element, values);
+    element.textContent = key ? translate(key, values, element.textContent) : '';
+}
+
+function cloneLocalized(selector) {
+    const fragment = $(selector).content.cloneNode(true);
+    applyTranslations(fragment);
+    return fragment;
+}
 
 function reveal(element) {
     element.scrollIntoView({ block: 'nearest', behavior: reducedMotion.matches ? 'instant' : 'smooth' });
@@ -16,9 +58,26 @@ function applyTheme() {
 
 applyTheme();
 systemTheme.addEventListener('change', applyTheme);
-theme.addEventListener('click', () => {
-    localStorage.setItem('theme', document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
-    applyTheme();
+let switchingTheme = false;
+theme.addEventListener('click', async () => {
+    const current = localStorage.getItem('theme') || document.documentElement.dataset.theme;
+    localStorage.setItem('theme', current === 'dark' ? 'light' : 'dark');
+    // Keep rapid clicks, but never start overlapping viewport snapshots.
+    if (switchingTheme) return;
+    if (reducedMotion.matches || !document.startViewTransition || !CSS.supports('clip-path', 'path("M0 0Z")')) {
+        applyTheme();
+        pulseIntroArc(true, false);
+        return;
+    }
+    switchingTheme = true;
+    try {
+        const transition = document.startViewTransition(applyTheme);
+        transition.ready.then(() => pulseIntroArc(true), () => {}); // The browser may skip the animation.
+        await transition.finished;
+    } finally {
+        switchingTheme = false;
+        applyTheme();
+    }
 });
 
 function setExpanded(trigger, expanded) {
@@ -28,7 +87,7 @@ function setExpanded(trigger, expanded) {
     panel.classList.toggle('expanded', expanded);
 }
 
-for (const trigger of [$('#shops'), $('#parameters')]) {
+for (const trigger of [$('#shops'), $('#parameters'), $('.lang')]) {
     trigger.addEventListener('click', () => {
         setExpanded(trigger, trigger.getAttribute('aria-expanded') !== 'true');
     });
@@ -45,6 +104,10 @@ const panel = $('#shop-category-panel');
 const mobile = matchMedia('(max-width: 760px)');
 const drawer = $('.shop-drawer');
 const names = new Map();
+
+function shopName(id) {
+    return translate('shop_' + id, {}, names.get(id) || id);
+}
 
 // Follow the growing drawer while the page is still too short to scroll to its final position.
 let previousHeight = 0;
@@ -65,32 +128,40 @@ function addShop(shop, container) {
     checkbox.name = 'shops';
     checkbox.value = shop.id;
     checkbox.checked = shop.selected;
-    label.append(checkbox, shop.label);
+    const name = document.createElement('span');
+    name.textContent = shop.label;
+    setMessage(name, 'shop_' + shop.id);
+    label.append(checkbox, name);
     container.append(label);
 }
 
 function addCategory({ id, label, shops }) {
+    const key = 'category_' + id;
     const list = document.createElement('div');
     list.id = 'shops-' + id;
     list.hidden = true;
     list.role = 'group';
-    list.setAttribute('aria-label', label);
-    for (const shop of shops) {
-        const pinned = ['ozon', 'wildberries', 'kufar'].includes(shop.id);
-        if (shop.id === 'kufar') $('.marketplaces label:has(:disabled)')?.remove();
-        addShop(shop, pinned ? $('.marketplaces') : list);
+    list.setAttribute('aria-label', translate(key, {}, label));
+    list.dataset.langAriaLabel = key;
+    for (const shop of shops) addShop(shop, list);
+    if (id === 'general_stores' && !names.has('kufar')) {
+        list.append(cloneLocalized('#unavailable-kufar'));
     }
     if (!list.childElementCount) return;
 
     const category = document.createElement('button');
     category.type = 'button';
-    category.textContent = label;
+    const caption = document.createElement('span');
+    caption.textContent = label;
+    setMessage(caption, key);
+    category.append(caption, $('#category-arrow').content.cloneNode(true));
     category.setAttribute('aria-controls', list.id);
     category.setAttribute('aria-expanded', 'false');
     category.addEventListener('click', () => {
         if (!list.hidden) {
-            const select = Boolean(list.querySelector('input:not(:checked)'));
-            for (const input of list.querySelectorAll('input')) input.checked = select;
+            const inputs = Array.from(list.querySelectorAll('input:enabled'));
+            const select = inputs.some(input => !input.checked);
+            for (const input of inputs) input.checked = select;
             return;
         }
         const switching = !panel.inert;
@@ -123,45 +194,80 @@ async function fetchJSON(url, signal) {
 
 async function loadCatalog() {
     retry.hidden = true;
-    catalogStatus.textContent = 'Загрузка магазинов…';
+    setMessage(catalogStatus, 'catalogLoading');
     try {
         const catalog = await fetchJSON('/search/shops');
         if (!catalog.length) throw new Error('Empty catalog');
         for (const category of catalog) addCategory(category);
-        catalogStatus.textContent = '';
+        setMessage(catalogStatus);
         submit.disabled = false;
     } catch (error) {
-        catalogStatus.textContent = 'Не удалось загрузить список магазинов.';
+        setMessage(catalogStatus, 'catalogFailed');
         retry.hidden = false;
         console.error(error);
     }
 }
 
 retry.addEventListener('click', loadCatalog);
-loadCatalog();
 
 const results = $('#results');
 const offers = $('#offers');
-const statusText = $('#loading');
+const progress = $('#loading');
+const progressText = $('#progress-text');
+const cart = $('.cart');
+const statusText = $('#search-message');
 const query = $('#query');
+
+function updateSearchValidity() {
+    query.setCustomValidity(query.value.trim() ? '' : translate('queryRequired'));
+    similarity.setCustomValidity('');
+    if (!similarity.validity.valid) {
+        similarity.setCustomValidity(translate('similarityInvalid'));
+    }
+}
+
+for (const input of [query, similarity, fuzzy]) input.addEventListener('input', updateSearchValidity);
 
 $('.clear-query').addEventListener('click', () => {
     query.value = '';
+    updateSearchValidity();
     query.focus();
 });
 
 function productCard(item) {
     const card = $('#product').content.firstElementChild.cloneNode(true);
     const image = card.querySelector('img');
-    if (item.img) {
-        image.onerror = () => image.removeAttribute('src');
-        image.src = item.img;
+    const missingPhoto = () => image.replaceWith(cloneLocalized('#missing-photo'));
+    const photo = item.img?.trim();
+    // Some shops return a valid image file for a missing product photo.
+    const placeholder = /\/(?:placeholder|no[-_]?(?:image|photo|img))(?:[-_](?:\d+x\d+|product|thumb|available))?\.\w+(?:[?&#]|$)/i;
+    const storePlaceholder = /\/(?:default_150x150\.gif|images\/empty\.svg)(?:[?#]|$)/i;
+    if (photo && !placeholder.test(photo) && !storePlaceholder.test(photo)) {
+        image.onerror = () => {
+            // Retry a transient network failure once, unless a new search removed the card.
+            image.onerror = missingPhoto;
+            if (item.img_fallback) {
+                image.src = item.img_fallback;
+            } else {
+                setTimeout(() => {
+                    if (image.isConnected) image.src = photo;
+                }, 400);
+            }
+        };
+        image.onload = () => {
+            if (image.naturalWidth <= 1 && image.naturalHeight <= 1) missingPhoto();
+        };
+        image.src = photo;
+    } else {
+        missingPhoto();
     }
     const link = card.querySelector('a');
     link.textContent = link.title = item.title;
     if (/^(?:https?:)?\/\//i.test(item.url)) link.href = item.url;
-    card.querySelector('.shop').textContent = names.get(item.shop) || item.shop;
-    card.querySelector('strong').textContent = Number(item.price).toFixed(2) + ' р.';
+    const shop = card.querySelector('.shop');
+    shop.textContent = shopName(item.shop);
+    setMessage(shop, 'shop_' + item.shop);
+    setMessage(card.querySelector('strong'), 'price', { price: Number(item.price) });
     return card;
 }
 
@@ -200,13 +306,14 @@ function addVariants(stack, best, variants) {
     trigger.setAttribute('aria-expanded', 'false');
     const hint = document.createElement('span');
     hint.className = 'variant-hint';
-    for (const text of ['нажмите, чтобы посмотреть', 'нажмите, чтобы свернуть']) {
+    for (const key of ['showVariants', 'hideVariants']) {
         const label = document.createElement('span');
-        label.textContent = text;
+        setMessage(label, key);
         hint.append(label);
     }
-    trigger.append('ещё ' + variants.length + (variants.length === 1 ? ' вариант' : ' варианта'),
-        hint);
+    const count = document.createElement('span');
+    setMessage(count, variants.length === 1 ? 'oneVariant' : 'moreVariants', { count: variants.length });
+    trigger.append(count, hint);
     best.append(trigger);
 
     const grid = document.createElement('div');
@@ -243,27 +350,143 @@ document.addEventListener('keydown', event => {
     }
 });
 
-function showResults(items) {
-    items.sort((a, b) => a.price - b.price);
-    const [first, ...others] = items;
-    const stack = document.createElement('div');
-    stack.className = 'stack';
-    const best = productCard(first);
-    stack.append(best);
-    if (others.length) addVariants(stack, best, sampleVariants(others));
-    const cards = others.map((item, index) => {
+// Merge each sorted batch into the existing grid without replaying earlier cards.
+function addResults(items, batch) {
+    if (!batch.length) return;
+    let stack = results.firstElementChild;
+    if (!stack) {
+        stack = document.createElement('div');
+        stack.className = 'stack';
+        results.append(stack);
+    }
+    batch.sort((a, b) => a.price - b.price);
+    let slot = 0;
+    for (const [index, item] of batch.entries()) {
+        while (slot < items.length && Number(items[slot].price) <= Number(item.price)) slot++;
         const card = productCard(item);
-        card.style.animationDelay = Math.min(index + 1, 12) * 35 + 'ms';
-        return card;
-    });
-    results.replaceChildren(stack, ...cards);
+        card.style.animationDelay = Math.min(index, 12) * 35 + 'ms';
+        if (slot === 0) {
+            const previous = stack.firstElementChild;
+            if (previous) {
+                previous.style.animation = 'none';
+                stack.after(previous);
+            }
+            stack.append(card);
+        } else {
+            results.insertBefore(card, results.children[slot] || null);
+        }
+        items.splice(slot++, 0, item);
+    }
     offers.hidden = false;
+}
+
+const introArc = $('.intro-arc-layer');
+
+function stopPulse() {
+    for (const animation of introArc.getAnimations({ subtree: true })) {
+        if (animation.id === 'pulse') animation.cancel();
+    }
+}
+
+function pulseIntroArc(themePulse = false, revealTheme = themePulse) {
+    if (reducedMotion.matches) return;
+    stopPulse();
+    const { top, width, height } = introArc.getBoundingClientRect();
+    const distance = Math.max(top + height, innerHeight - top) + 32;
+    const timing = themePulse
+        ? { duration: 400, easing: 'cubic-bezier(.4,.12,.55,1)' }
+        : { duration: 2000, delay: 90, easing: 'cubic-bezier(.1,.2,.07,.45)' };
+    const arc = introArc.querySelector('.intro-arc');
+    const stroke = parseFloat(getComputedStyle(arc).strokeWidth);
+    arc.animate([
+        { strokeWidth: stroke, easing: themePulse ? 'ease-in-out' : 'linear' },
+        { strokeWidth: stroke * (themePulse ? 2.6 : 2), offset: .35, easing: 'ease-in-out' },
+        { strokeWidth: stroke }
+    ], { id: 'pulse', duration: themePulse ? 620 : 610 });
+
+    // SVG translations use the 180-unit viewBox, the theme mask uses screen pixels.
+    for (const direction of ['up', 'down']) {
+        const wave = introArc.querySelector('.intro-arc-wave-' + direction);
+        const travel = distance * 180 / height * (direction === 'up' ? -1 : 1);
+        // Fade before the nearest edge, while the mask continues to the corners.
+        const room = direction === 'up' ? top : innerHeight - top - height;
+        const fade = Math.max(.01, (themePulse ? .9 : .7) * room / distance);
+        wave.animate([
+            { transform: 'translateY(0)', opacity: 1, strokeWidth: stroke * (themePulse ? 1.45 : 1.4),
+                filter: 'blur(5px)' },
+            // Ease the last part of the fade without slowing the moving edge.
+            { opacity: .4, offset: fade * .72, easing: 'ease-out' },
+            { opacity: 0, offset: fade },
+            { transform: `translateY(${travel}px)`, opacity: 0, strokeWidth: stroke * (themePulse ? .6 : 2.5),
+                filter: themePulse ? 'blur(32px)' : 'blur(100px)' }
+        ], { ...timing, id: 'pulse' });
+    }
+    if (!revealTheme) return;
+
+    // Match the quadratic curve in the SVG and track the centre of each wave.
+    const edge = top + height * 167 / 180;
+    const control = top - height * 108 / 180;
+    const left = -width * 50 / 1920;
+    const right = width - left;
+    function band(offset) {
+        const upper = `M${left} ${edge - offset} Q${width / 2} ${control - offset} ${right} ${edge - offset}`;
+        const lower = `V${edge + offset} Q${width / 2} ${control + offset} ${left} ${edge + offset} Z`;
+        return `path("${upper} ${lower}")`;
+    }
+    document.documentElement.animate([
+        { clipPath: band(0) },
+        { clipPath: band(distance) }
+    ], { ...timing, fill: 'backwards', pseudoElement: '::view-transition-new(root)' });
+}
+
+reducedMotion.addEventListener('change', () => {
+    if (reducedMotion.matches) stopPulse();
+});
+
+async function finishProgress(signal) {
+    if (!reducedMotion.matches) {
+        const fade = progressText.animate([
+            { opacity: 1 }, { opacity: 0, translate: '0 -.75rem' }
+        ], { delay: 300, duration: 320, easing: 'ease', fill: 'forwards' });
+        await fade.finished.catch(() => {});
+        if (signal.aborted) return;
+        const collapse = progress.animate([
+            { height: progress.offsetHeight + 'px', marginTop: getComputedStyle(progress).marginTop },
+            { height: '0px', marginTop: '0px' }
+        ], { delay: 500, duration: 320, easing: 'ease', fill: 'forwards' });
+        await collapse.finished.catch(() => {});
+        if (signal.aborted) return;
+    }
+    progress.hidden = true;
+}
+
+async function moveCart(entering, signal) {
+    if (reducedMotion.matches) return;
+    const animation = cart.animate(entering ? [
+        { transform: 'translateX(calc(-100% - var(--gutter) - 1rem))' },
+        { transform: 'translateX(10%) rotate(5deg)', offset: .78 },
+        { transform: 'none' }
+    ] : [
+        { transform: 'none' },
+        { transform: 'translateX(-12%) rotate(-5deg)', offset: .28 },
+        { transform: 'translateX(210%) rotate(-8deg)' }
+    ], {
+        duration: entering ? 520 : 390,
+        easing: entering ? 'cubic-bezier(.16,.76,.32,1)' : 'ease-in',
+        fill: 'forwards'
+    });
+    const cancel = () => animation.cancel();
+    signal.addEventListener('abort', cancel, { once: true });
+    await animation.finished.catch(() => {});
+    signal.removeEventListener('abort', cancel);
+    if (entering) animation.cancel();
 }
 
 let currentSearch;
 $('form').addEventListener('submit', async event => {
     event.preventDefault();
     query.value = query.value.trim();
+    updateSearchValidity();
     if (!query.reportValidity() || submit.disabled) return;
     if (!similarity.validity.valid) {
         setExpanded($('#parameters'), true);
@@ -272,15 +495,22 @@ $('form').addEventListener('submit', async event => {
     }
     const shops = Array.from(document.querySelectorAll('[name=shops]:checked'), input => input.value);
     currentSearch?.abort();
+    for (const element of [cart, progressText, progress]) {
+        for (const animation of element.getAnimations()) animation.cancel();
+    }
+    progressText.style.minHeight = '';
     results.replaceChildren();
     offers.hidden = true;
+    setMessage(statusText);
     if (!shops.length) {
+        progress.hidden = true;
         setExpanded($('#shops'), true);
-        statusText.textContent = 'Выбери хотя бы один магазин.';
+        setMessage(statusText, 'selectShop');
         reveal($('#shops'));
         return;
     }
 
+    pulseIntroArc();
     currentSearch = new AbortController();
     const { signal } = currentSearch;
     const params = new URLSearchParams({
@@ -292,41 +522,110 @@ $('form').addEventListener('submit', async event => {
     const active = new Set();
     let next = 0;
     let done = 0;
-    let failed = 0;
+    const failed = [];
 
     function updateProgress() {
-        statusText.textContent = `Идёт поиск: проверено магазинов ${done} из ${shops.length}…\n`
-            + `Сейчас ищем на ${[...active].join(', ')}.\nВсего найдено товаров: ${items.length}`;
+        setMessage(progressText, 'searchProgress', {
+            done, total: shops.length, shops: [...active], count: items.length
+        });
     }
 
     // Each response completes one shop. Keep only a few requests in flight.
     async function worker() {
         while (!signal.aborted && next < shops.length) {
             const shop = shops[next++];
-            active.add(names.get(shop));
+            active.add(shop);
             updateProgress();
             try {
                 const data = await fetchJSON('/search/?' + params + '&shops=' + encodeURIComponent(shop), signal);
-                items.push(...data.items);
+                if (signal.aborted) return;
+                if (data.failed_shops?.includes(shop)) failed.push(shop);
+                addResults(items, data.items);
             } catch (error) {
                 if (signal.aborted) return;
-                failed++;
+                failed.push(shop);
             }
-            active.delete(names.get(shop));
+            active.delete(shop);
             done++;
             if (!signal.aborted && active.size) updateProgress();
         }
     }
 
     const workers = Array.from({ length: Math.min(4, shops.length) }, worker);
-    reveal(statusText);
-    await Promise.all(workers);
+    progress.hidden = false;
+    reveal(progress);
+    await Promise.all([...workers, moveCart(true, signal)]);
     if (signal.aborted) return;
-    statusText.textContent = failed ? `Не получилось проверить магазинов: ${failed} из ${shops.length}.` : '';
+    if (items.length > 1) {
+        const stack = results.firstElementChild;
+        addVariants(stack, stack.firstElementChild, sampleVariants(items.slice(1)));
+    }
+    // Keep the cart at the same height while the last shop names disappear.
+    progressText.style.minHeight = progressText.offsetHeight + 'px';
+    setMessage(progressText, 'searchFinished', { done, total: shops.length, count: items.length });
+    await moveCart(false, signal);
+    if (signal.aborted) return;
+    await finishProgress(signal);
+    if (signal.aborted) return;
+    if (failed.length) setMessage(statusText, 'shopsFailed', { shops: failed });
     if (items.length) {
-        showResults(items);
         if (offers.getBoundingClientRect().top >= window.innerHeight - 80) reveal($('.stack'));
-    } else if (!failed) {
-        statusText.textContent = 'Ничего не найдено. Проверь название или выбери другие магазины.';
+    } else if (!failed.length) {
+        setMessage(statusText, 'noResults');
     }
 });
+
+const language = $('.language');
+const languageButton = $('.lang');
+const languages = $('#languages');
+const options = Array.from(languages.children);
+let translationRequest;
+
+async function selectLanguage(option) {
+    translationRequest?.abort();
+    translationRequest = new AbortController();
+    const { signal } = translationRequest;
+    try {
+        const messages = await fetchJSON('/lang/' + option.lang + '.json', signal);
+        if (signal.aborted) return false;
+        translations = messages;
+        document.documentElement.lang = option.lang;
+        applyTranslations(document);
+        updateSearchValidity();
+        for (const button of options) button.setAttribute('aria-pressed', String(button === option));
+        localStorage.setItem('language', option.lang);
+        return true;
+    } catch (error) {
+        if (!signal.aborted) console.error(error);
+        return false;
+    }
+}
+
+for (const option of options) {
+    option.addEventListener('click', () => {
+        selectLanguage(option);
+        setExpanded(languageButton, false);
+        languageButton.focus();
+    });
+}
+for (const event of ['click', 'focusin']) {
+    document.addEventListener(event, e => {
+        if (!languages.inert && !language.contains(e.target)) setExpanded(languageButton, false);
+    });
+}
+language.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !languages.inert) {
+        setExpanded(languageButton, false);
+        languageButton.focus();
+    }
+});
+
+const preferred = localStorage.getItem('language') || new Intl.Locale(navigator.language).language;
+const initialLanguage = options.find(option => option.lang === preferred) || options[0];
+selectLanguage(initialLanguage).then(async loaded => {
+    if (!loaded && initialLanguage !== options[0] && translationRequest === initialTranslationRequest) {
+        await selectLanguage(options[0]);
+    }
+    loadCatalog();
+});
+const initialTranslationRequest = translationRequest;

@@ -1,6 +1,6 @@
 import logging
 
-from fastapi import FastAPI, Query, Request
+from fastapi import FastAPI, HTTPException, Query, Request, Response as HTTPResponse
 from fastapi.middleware.cors import CORSMiddleware
 from database.db_config import SessionLocal, Product, init_db
 
@@ -8,6 +8,7 @@ from urllib.parse import urlparse, parse_qs
 
 from parsers import SHOP_PARSERS
 from parsers.catalog import shop_catalog
+from parsers.music_and_audio.pars_audiohifi import fetch_photo
 
 init_db()
 
@@ -53,6 +54,23 @@ def list_shops():
     return shop_catalog()
 
 
+@app.get("/search/photos/audiohifi/{product_id}")
+def audiohifi_photo(product_id: int):
+    with SessionLocal() as db:
+        row = db.query(Product.product_url, Product.img_url).filter_by(
+            id=product_id, shop_name="audiohifi"
+        ).first()
+    if not row:
+        raise HTTPException(status_code=404)
+    photo = fetch_photo(row.product_url, row.img_url)
+    if not photo:
+        raise HTTPException(status_code=502)
+    content, mime = photo
+    return HTTPResponse(content, media_type=mime, headers={
+        "Cache-Control": "public, max-age=3600", "X-Content-Type-Options": "nosniff",
+    })
+
+
 @app.get("/{full_path:path}")
 def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
     # print(parameters)
@@ -66,6 +84,7 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inac
         return Response("done", [])
 
     results = []
+    failed = []
 
     for shop in dict.fromkeys(shops.split('-')):
         parser = SHOP_PARSERS.get(shop)
@@ -74,7 +93,8 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inac
         try:
             results.append(parser(query, fuzzy_search, inaccuracy))
         except Exception:
-            logging.exception("Search failed in %s", shop)        
+            failed.append(shop)
+            logging.exception("Search failed in %s", shop)
 
     result = []
 
@@ -84,11 +104,16 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inac
             item.title = res.title
             item.price = res.price
             item.img = res.img_url
+            if res.shop_name == "audiohifi" and res.img_url:
+                item.img_fallback = f"/search/photos/audiohifi/{res.id}"
             item.url = res.product_url
             item.shop = res.shop_name
             result.append(item)
 
-    return Response("done", result)
+    response = Response("done", result)
+    if failed:
+        response.failed_shops = failed
+    return response
 
 
 # @app.get("/search/{search}")

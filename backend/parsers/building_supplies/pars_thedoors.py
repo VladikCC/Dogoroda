@@ -10,7 +10,7 @@ SEARCH = HtmlSearch(
     title_link='.product-name a',
     prices=('.price-new', '.price .price_value'),
     params=(('route', 'product/search'),),
-    image='.gallery-images img',
+    image='.image > a > img',
 )
 
 parse_thedoors = partial(parse_html_shop, 'thedoors', SEARCH)

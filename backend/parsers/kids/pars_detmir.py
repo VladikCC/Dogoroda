@@ -19,7 +19,7 @@ def detmir_offers(base, query):
         url = (row.get("link") or {}).get("href")
         image = next(iter(row.get("pictures") or []), {})
         yield Offer(row["title"], amount.get("price"), url or "",
-                    image.get("original") or "", row.get("id"))
+                    image.get("web") or image.get("original") or "", row.get("id"))
 
 
 parse_detmir = partial(parse_offer_feed, "detmir", "https://detmir.by", detmir_offers)

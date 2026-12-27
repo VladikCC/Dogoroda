@@ -1,4 +1,5 @@
 import re
+from concurrent.futures import ThreadPoolExecutor
 import random
 import time
 from dataclasses import dataclass
@@ -336,6 +337,8 @@ class HtmlSearch:
     drop_query: bool = False
     query_encoding: str | None = None
     card_class: str | None = None
+    detail_image: str | None = None
+    detail_prefixes: tuple[str, ...] = ()
 
 
 def normalize_byn_price(value: str) -> str | None:
@@ -412,6 +415,8 @@ def parse_html_shop(
     search_name: str,
     fuzzy_search: bool = True,
     inaccuracy: int = 10,
+    *,
+    session=None,
 ):
     query = search_name.strip()
     if not query:
@@ -423,7 +428,8 @@ def parse_html_shop(
         return []
     fields = {**dict(shop.params), shop.query_param: search_term}
     payload = {"data": fields} if shop.method == "POST" else {"params": fields}
-    response = requests.request(shop.method, shop.url, headers=HEADERS, timeout=10, **payload)
+    client = session if session is not None else requests
+    response = client.request(shop.method, shop.url, headers=HEADERS, timeout=10, **payload)
     response.raise_for_status()
     content_type = response.headers.get("Content-Type", "")
     encoding = response.encoding if "charset=" in content_type.lower() else None
@@ -435,8 +441,32 @@ def parse_html_shop(
     return save_html_search_results(shop_id, shop, query, soup, response.url, fuzzy_search, inaccuracy)
 
 
+def detail_photo(url, selector):
+    # Only follow explicitly configured product paths, never off-site redirects.
+    try:
+        response = requests.get(url, headers=HEADERS, timeout=(3, 6), allow_redirects=False)
+        response.raise_for_status()
+    except requests.RequestException:
+        return None
+    if response.status_code != 200:
+        return None
+    soup = BeautifulSoup(response.content, "lxml", parse_only=SoupStrainer("meta" if selector.startswith("meta") else "div"))
+    image = soup.select_one(selector)
+    if image:
+        return shop_url(url, image.get("content") or image.get("src") or "")
+    return None
+
+
 def save_html_search_results(shop_id, shop, query, soup, base, fuzzy_search, inaccuracy):
     products = html_search_products(shop_id, shop, query, soup, base, fuzzy_search, inaccuracy)
+    if shop.detail_image:
+        missing = [row for row in products if not row["img_url"]
+                   and row["product_url"].startswith(shop.detail_prefixes)]
+        if missing:
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                photos = pool.map(lambda row: detail_photo(row["product_url"], shop.detail_image), missing)
+                for row, photo in zip(missing, photos):
+                    row["img_url"] = photo
     return save_products(products)
 
 

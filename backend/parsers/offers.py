@@ -26,7 +26,7 @@ def get_json(method, url, *, headers=None, **kwargs):
     return json.loads(response.content)
 
 
-def woo_offers(base, query, *, per_page=24, namespace="wc/store/v1"):
+def woo_offers(base, query, *, per_page=24, namespace="wc/store/v1", prefer_preview=False):
     rows = get_json("GET", f"{base}/wp-json/{namespace}/products", params={
         "search": query,
         "per_page": per_page,
@@ -39,7 +39,13 @@ def woo_offers(base, query, *, per_page=24, namespace="wc/store/v1"):
             continue
         price = Decimal(amount).scaleb(-prices["currency_minor_unit"])
         image = next(iter(row.get("images") or []), {})
-        yield Offer(row["name"], price, row["permalink"], image.get("src") or "", row["id"])
+        src = image.get("src") or ""
+        if prefer_preview:
+            # Some shops publish full-size originals only for their own gallery.
+            previews = (image.get("srcset") or "").split(",")
+            src = next((entry.strip().split()[0] for entry in previews if entry.strip().endswith(" 600w")),
+                       image.get("thumbnail") or src)
+        yield Offer(row["name"], price, row["permalink"], src, row["id"])
 
 
 def tecno_offers(base, query):

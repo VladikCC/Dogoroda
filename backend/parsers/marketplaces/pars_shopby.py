@@ -24,8 +24,10 @@ def parse_shopby(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 
             continue
         href = urljoin(base, link['href'])
         url = parse_qs(urlparse(href).query).get('url', [href])[0]
-        image = card.find_parent(class_='ModelList__Item')
-        image = image.select_one('img') if image else None
+        container = card.find_parent(class_=['ModelList__ModelContentBlock', 'ModelList__Item'])
+        image = container.select_one('.ModelList__LinkModel img') if container else None
+        if container and not image:
+            image = container.select_one('img')
         image_url = (image.get('data-src') or image.get('src')) if image else None
         if not matches_search(query, link.get_text(' ', strip=True), fuzzy_search, inaccuracy):
             continue

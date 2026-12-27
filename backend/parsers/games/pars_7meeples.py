@@ -20,7 +20,8 @@ def parse_7meeples(search_name, fuzzy_search=True, inaccuracy=10):
     response.raise_for_status()
     soup = BeautifulSoup(response.content, "lxml", parse_only=SoupStrainer("div", id="allrecords"))
     products = []
-    for card in soup.select(".js-product[data-product-lid]"):
+    # The hidden detail dialog repeats the same product without its thumbnail.
+    for card in soup.select(".js-product[data-product-lid]:not(.t776__product-full)"):
         title_element = card.select_one(".js-product-name")
         price_element = card.select_one(".js-product-price")
         if title_element is None or price_element is None:

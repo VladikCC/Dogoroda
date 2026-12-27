@@ -13,11 +13,14 @@ from time import monotonic, sleep
 from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import urlopen
 
-from websocket import create_connection
+from websocket import WebSocketException, create_connection
 
 
 ORIGIN = "https://ozon.by"
 COMPOSER_PATH = "/api/composer-api.bx/page/json/v2"
+# Keep the entire search within the backend's 30-second socket timeout.
+MAX_PAGES = 30
+PAGE_BUDGET = 9
 CHROMIUM = os.environ.get("OZON_CHROMIUM_BINARY", "chromium")
 BROWSER_SOCKET = Path(__file__).with_name("browser.sock")
 
@@ -74,27 +77,89 @@ def evaluate(debugger, expression, request_id):
         "method": "Runtime.evaluate",
         "params": {"expression": expression, "returnByValue": True, "awaitPromise": True},
     }))
-    reply = json.loads(debugger.recv())
-    return reply.get("result", {}).get("result", {}).get("value")
+    while True:
+        reply = json.loads(debugger.recv())
+        if reply.get("id") == request_id:
+            return reply.get("result", {}).get("result", {}).get("value")
+
+
+def fetch_page(debugger, path, timeout_ms):
+    composer_path = COMPOSER_PATH + "?" + urlencode({"url": path})
+    expression = """
+        (async () => {
+            const response = await fetch(%s, {
+                headers: {Accept: 'application/json', 'x-o3-app-name': 'dweb_client'},
+                signal: AbortSignal.timeout(%d),
+            });
+            if (!response.ok) return {status: response.status};
+            const {widgetStates, nextPage} = await response.json();
+            if (!widgetStates) return {status: response.status};
+            return {status: response.status, nextPage, widgetStates: Object.fromEntries(
+                Object.entries(widgetStates).filter(([name]) =>
+                    name.startsWith('tileGrid') || name.startsWith('infiniteVirtualPaginator'))
+            )};
+        })()
+    """ % (json.dumps(composer_path), timeout_ms)
+    result = evaluate(debugger, expression, 2)
+    if not result or "widgetStates" not in result:
+        status = result.get("status") if result else "unavailable"
+        raise RuntimeError(f"Ozon Composer did not return widgets (HTTP {status})")
+    return result
+
+
+def collect_pages(debugger, path):
+    deadline = monotonic() + PAGE_BUDGET
+    visited = set()
+    seen = set()
+    items = []
+    for _ in range(MAX_PAGES):
+        remaining = int((deadline - monotonic()) * 1000)
+        if remaining <= 0 or not isinstance(path, str) or path in visited:
+            break
+        if not path.startswith("/") or path.startswith("//"):
+            break
+        visited.add(path)
+        try:
+            page = fetch_page(debugger, path, min(6000, remaining))
+        except (RuntimeError, OSError, WebSocketException) as exc:
+            if not items:
+                raise
+            logging.warning("Ozon pagination stopped after %d offers: %s", len(items), exc)
+            break
+
+        # The first response puts the cursor in a widget, subsequent pages at the root.
+        path = page.get("nextPage")
+        previous_count = len(items)
+        for name, widget in page["widgetStates"].items():
+            if isinstance(widget, str):
+                try:
+                    widget = json.loads(widget)
+                except json.JSONDecodeError:
+                    continue
+            if not isinstance(widget, dict):
+                continue
+            if name.startswith("infiniteVirtualPaginator"):
+                path = path or widget.get("nextPage")
+            elif name.startswith("tileGrid"):
+                tiles = widget.get("items")
+                if not isinstance(tiles, list):
+                    continue
+                for tile in tiles:
+                    if not isinstance(tile, dict):
+                        continue
+                    sku = tile.get("sku") or tile.get("id")
+                    if sku is not None:
+                        if str(sku) in seen:
+                            continue
+                        seen.add(str(sku))
+                    items.append(tile)
+        if len(items) == previous_count:
+            break
+    return {"widgetStates": {"tileGridDesktop": {"items": items}}}
 
 
 def fetch_widgets(query):
     search_path = "/search/?" + urlencode({"text": query})
-    composer_path = COMPOSER_PATH + "?" + urlencode({"url": search_path})
-    fetch = """
-        (async () => {
-            const response = await fetch(%s, {
-                headers: {Accept: 'application/json', 'x-o3-app-name': 'dweb_client'},
-                signal: AbortSignal.timeout(6000),
-            });
-            if (!response.ok) return {status: response.status};
-            const {widgetStates} = await response.json();
-            if (!widgetStates) return {status: response.status};
-            return {status: response.status, widgetStates: Object.fromEntries(
-                Object.entries(widgetStates).filter(([name]) => name.startsWith('tileGrid'))
-            )};
-        })()
-    """ % json.dumps(composer_path)
     with browser(ORIGIN + search_path) as (process, port):
         deadline = monotonic() + 16
         tab = ozon_tab(process, port, deadline)
@@ -107,11 +172,7 @@ def fetch_widgets(query):
                         && !!document.querySelector('[data-widget]')
                     """, 1)
                     if ready:
-                        result = evaluate(debugger, fetch, 2)
-                        if not result or "widgetStates" not in result:
-                            status = result["status"] if result else "unavailable"
-                            raise RuntimeError(f"Ozon Composer did not return widgets (HTTP {status})")
-                        return {"widgetStates": result["widgetStates"]}
+                        return collect_pages(debugger, search_path)
                     sleep(0.25)
             finally:
                 with suppress(OSError):

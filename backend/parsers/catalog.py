@@ -7,7 +7,6 @@ CATEGORY_LABELS = {
     "building_supplies": "Строительство и ремонт",
     "jewelry_and_watches": "Украшения и часы",
     "general_stores": "Универсальные магазины",
-    "marketplaces": "Маркетплейсы",
     "books_and_stationery": "Книги и канцтовары",
     "kids": "Детские товары",
     "furniture": "Мебель",
