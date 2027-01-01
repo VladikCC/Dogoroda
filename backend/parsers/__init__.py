@@ -57,6 +57,7 @@ from .building_supplies.pars_poolstore import parse_poolstore
 from .building_supplies.pars_profdoors import parse_profdoors
 from .building_supplies.pars_redtool import parse_redtool
 from .building_supplies.pars_almony import parse_almony
+from .building_supplies.pars_santehboom import parse_santehboom
 from .building_supplies.pars_santehall import parse_santehall
 from .building_supplies.pars_santehnikaplus import parse_santehnikaplus
 from .building_supplies.pars_santime import parse_santime
@@ -300,6 +301,7 @@ SHOPS_BY_CATEGORY = {
         "profdoors": parse_profdoors,
         "redtool": parse_redtool,
         "almony": parse_almony,
+        "santehboom": parse_santehboom,
         "santehall": parse_santehall,
         "santehnikaplus": parse_santehnikaplus,
         "santime": parse_santime,
