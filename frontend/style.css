@@ -467,7 +467,38 @@ footer {
     background: var(--base);
     box-shadow: var(--inset);
 }
-footer p { font-size: 0.8rem; margin-bottom: .6rem; color: var(--muted); }
+footer > p { font-size: 0.8rem; margin-bottom: .6rem; color: var(--muted); }
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .75rem;
+}
+.footer-bottom > span { flex: none; }
+.footer-feedback { position: relative; text-align: right; }
+.footer-feedback button { text-align: right; transition: color .2s; }
+.footer-feedback button:is(:hover, [aria-expanded=true]), .footer-feedback a { color: var(--active); }
+.footer-feedback :focus-visible { outline: 2px solid var(--active); outline-offset: 3px; }
+#feedback-panel {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + .6rem);
+    z-index: 1;
+    visibility: hidden;
+    opacity: 0;
+    translate: 0 .45rem;
+    transition: opacity .22s ease, translate .22s ease, visibility 0s linear .22s;
+    width: min(20rem, calc(100vw - 2 * var(--gutter)));
+    padding: .85rem 1rem;
+    border: 1px solid var(--deep);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    font-size: .9rem;
+    text-align: left;
+}
+#feedback-panel.expanded { visibility: visible; opacity: 1; translate: 0; transition-delay: 0s; }
+#feedback-panel p { margin-bottom: .5rem; }
 
 h2 { font: 700 1.125rem Geologica, sans-serif; margin-bottom: .65rem; }
 #results {

@@ -210,7 +210,16 @@
         <p><span data-lang="footerSources">Вся информация о товарах взята из общедоступных источников. Сайт и его администрация не претендуют на авторство этой информации.</span><br>
         <span data-lang="footerPhotos">Фото и остальные атрибуты товаров принадлежат сайту и магазину, разместившему их.</span><br>
         <span data-lang="footerTrademarks">Все упомянутые на сайте товарные знаки, логотипы и торговые марки являются собственностью их законных правообладателей. Упоминание брендов носит исключительно информационный характер и не означает одобрения или спонсорства со стороны их владельцев.</span></p>
-        buybye, 2026
+        <div class="footer-bottom">
+            <span>buybye, 2026</span>
+            <div class="footer-feedback">
+                <button type="button" id="feedback" aria-haspopup="dialog" aria-expanded="false" aria-controls="feedback-panel" data-lang="feedbackTitle">Что-то не так с поиском?</button>
+                <div id="feedback-panel" role="dialog" aria-labelledby="feedback" aria-describedby="feedback-message" inert>
+                    <p id="feedback-message" data-lang="feedbackMessage">Есть проблема, вопрос или предложение? Напиши нам на почту!</p>
+                    <a href="mailto:feedback@example.com">feedback@example.com</a>
+                </div>
+            </div>
+        </div>
     </footer>
 </body>
 </html>

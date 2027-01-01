@@ -25,7 +25,8 @@
   "helpShops": "In Stores, you can choose which sites provide product information. The more sites you select, the longer the search takes. Kufar, Ozon, and Wildberries take the most time.",
   "bestOffer": "Best offer",
   "missingPhoto": "No photo",
-  "kufarUnavailable": "Kufar is not available yet",
+  "feedbackTitle": "Something wrong with search?",
+  "feedbackMessage": "Ran into a problem, have a question, or want to suggest something? Send us an email!",
   "footerSources": "All product information comes from publicly available sources. The site and its administrators do not claim authorship of this information.",
   "footerPhotos": "Product photos and other product details belong to the site and store that published them.",
   "footerTrademarks": "All trademarks, logos, and trade names mentioned on this site are the property of their respective owners. Brand references are for informational purposes only and do not imply endorsement or sponsorship by their owners.",
@@ -57,5 +58,6 @@
   "shop_kufar": "Kufar",
   "shop_mts": "MTS",
   "shop_prozakaz": "prozakaz.by (business customers only)",
-  "shop_silaby": "Electrosila"
+  "shop_silaby": "Electrosila",
+  "kufarUnavailable": "Kufar is not available yet"
 }

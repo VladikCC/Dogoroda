@@ -93,6 +93,26 @@ for (const trigger of [$('#shops'), $('#parameters'), $('.lang')]) {
     });
 }
 
+const feedback = $('#feedback');
+const feedbackPanel = $('#feedback-panel');
+const feedbackContainer = feedback.closest('.footer-feedback');
+feedback.addEventListener('click', () => {
+    const opening = feedbackPanel.inert;
+    setExpanded(feedback, opening);
+    if (opening) feedbackPanel.querySelector('a').focus({ preventScroll: true });
+});
+for (const event of ['click', 'focusin']) {
+    document.addEventListener(event, e => {
+        if (!feedbackPanel.inert && !feedbackContainer.contains(e.target)) setExpanded(feedback, false);
+    });
+}
+feedbackContainer.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !feedbackPanel.inert) {
+        setExpanded(feedback, false);
+        feedback.focus({ preventScroll: true });
+    }
+});
+
 const fuzzy = $('[name="fuzzy-search"]');
 const similarity = $('#similarity');
 fuzzy.addEventListener('change', () => {
