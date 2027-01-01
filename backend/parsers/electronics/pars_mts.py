@@ -2,6 +2,7 @@ import re
 from urllib.parse import urljoin
 
 import requests
+from parsers.facts import product_facts
 from parsers.matching import matches_search
 
 from database.db_config import save_products
@@ -28,5 +29,12 @@ def parse_mts(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10)
         if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(price).strip().replace(' ', '')):
             continue
 
-        products.append(dict(shop_product_id=str(item['id']), title=item['name'], price=str(price), product_url=urljoin('https://shop.mts.by/', item['link']), img_url=api + '/media/' + str(media[0]) if media else None, shop_name='mts', currency='BYN'))
+        fields = {'Встроенная память (Гб)': 'storage', 'Оперативная память (Гб)': 'ram',
+                  'Цвет': 'color'}
+        attrs = {fields[x['specification_name']]: x.get('value')
+                 for x in item.get('display_specifications') or []
+                 if isinstance(x, dict) and x.get('specification_name') in fields}
+        facts = product_facts(categories=[item['category']] if isinstance(item.get('category'), str) else [],
+                              attributes=attrs)
+        products.append(dict(facts=facts, shop_product_id=str(item['id']), title=item['name'], price=str(price), product_url=urljoin('https://shop.mts.by/', item['link']), img_url=api + '/media/' + str(media[0]) if media else None, shop_name='mts', currency='BYN'))
     return save_products(products)
