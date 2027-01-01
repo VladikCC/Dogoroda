@@ -1,0 +1,501 @@
+query	title	expected
+лобзик	Лобзик электрический Deko DKJS850	1
+лобзик	Полотно для лобзика Deko DKJS850	0
+лобзик Deko	Лобзик электрический Deko DKJS850	1
+лобзик Deko	Полотно для лобзика Deko DKJS850	0
+DKJS850	Лобзик электрический Deko DKJS850	1
+DKJS850	Полотно для лобзика Deko DKJS850	0
+Deko DKJS850	Лобзик электрический Deko DKJS850	1
+Deko DKJS850	Полотно для лобзика Deko DKJS850	0
+лобзик электрический	Лобзик электрический Deko DKJS850	1
+лобзик электрический	Полотно для лобзика Deko DKJS850	0
+рубанок	Рубанок сетевой Kolner KEP 600	1
+рубанок	Нож для рубанка Kolner KEP 600	0
+сетевой рубанок	Рубанок сетевой Kolner KEP 600	1
+сетевой рубанок	Нож для рубанка Kolner KEP 600	0
+Kolner KEP 600	Рубанок сетевой Kolner KEP 600	1
+Kolner KEP 600	Нож для рубанка Kolner KEP 600	0
+рубанок Kolner	Рубанок сетевой Kolner KEP 600	1
+рубанок Kolner	Нож для рубанка Kolner KEP 600	0
+KEP 600	Рубанок сетевой Kolner KEP 600	1
+KEP 600	Нож для рубанка Kolner KEP 600	0
+тиски	Тиски слесарные Sparta 186255	1
+тиски	Струбцина Sparta 186256	0
+Sparta 186255	Тиски слесарные Sparta 186255	1
+Sparta 186255	Струбцина Sparta 186256	0
+186255	Тиски слесарные Sparta 186255	1
+186255	Струбцина Sparta 186256	0
+слесарные тиски	Тиски слесарные Sparta 186255	1
+слесарные тиски	Струбцина Sparta 186256	0
+тиски Sparta	Тиски слесарные Sparta 186255	1
+тиски Sparta	Струбцина Sparta 186256	0
+бетону	Сверло по бетону Irwin 8 мм	1
+бетону	Сверло по дереву Irwin 8 мм	0
+по бетону	Сверло по бетону Irwin 8 мм	1
+по бетону	Сверло по дереву Irwin 8 мм	0
+сверло по бетону	Сверло по бетону Irwin 8 мм	1
+сверло по бетону	Сверло по дереву Irwin 8 мм	0
+Irwin бетон	Сверло по бетону Irwin 8 мм	1
+Irwin бетон	Сверло по дереву Irwin 8 мм	0
+бетону 8 мм	Сверло по бетону Irwin 8 мм	1
+бетону 8 мм	Сверло по дереву Irwin 8 мм	0
+KHE 2860	Перфоратор Metabo KHE 2860 Quick	1
+KHE 2860	Перфоратор Metabo KHE 2660 Quick	0
+Metabo 2860	Перфоратор Metabo KHE 2860 Quick	1
+Metabo 2860	Перфоратор Metabo KHE 2660 Quick	0
+Metabo KHE 2860 Quick	Перфоратор Metabo KHE 2860 Quick	1
+Metabo KHE 2860 Quick	Перфоратор Metabo KHE 2660 Quick	0
+перфоратор 2860	Перфоратор Metabo KHE 2860 Quick	1
+перфоратор 2860	Перфоратор Metabo KHE 2660 Quick	0
+KHE2860	Перфоратор Metabo KHE 2860 Quick	1
+KHE2860	Перфоратор Metabo KHE 2660 Quick	0
+чемодан	Чемодан American Tourister Soundbox 67 см	1
+чемодан	Чехол на чемодан American Tourister Soundbox 67 см	0
+чемодан 67 см	Чемодан American Tourister Soundbox 67 см	1
+чемодан 67 см	Чехол на чемодан American Tourister Soundbox 67 см	0
+Soundbox 67 см	Чемодан American Tourister Soundbox 67 см	1
+Soundbox 67 см	Чехол на чемодан American Tourister Soundbox 67 см	0
+American Tourister	Чемодан American Tourister Soundbox 67 см	1
+American Tourister	Чехол на чемодан American Tourister Soundbox 67 см	0
+чемодан Soundbox	Чемодан American Tourister Soundbox 67 см	1
+чемодан Soundbox	Чехол на чемодан American Tourister Soundbox 67 см	0
+палатка	Палатка двухместная Tramp Lite Camp 2	1
+палатка	Дуга для палатки Tramp Lite Camp 2	0
+двухместная палатка	Палатка двухместная Tramp Lite Camp 2	1
+двухместная палатка	Дуга для палатки Tramp Lite Camp 2	0
+Tramp Lite Camp 2	Палатка двухместная Tramp Lite Camp 2	1
+Tramp Lite Camp 2	Дуга для палатки Tramp Lite Camp 2	0
+палатка Tramp	Палатка двухместная Tramp Lite Camp 2	1
+палатка Tramp	Дуга для палатки Tramp Lite Camp 2	0
+Camp 2	Палатка двухместная Tramp Lite Camp 2	1
+Camp 2	Дуга для палатки Tramp Lite Camp 2	0
+горелка	Горелка газовая Kovea KB-0408	1
+горелка	Газовый баллон для Kovea KB-0408	0
+газовая горелка	Горелка газовая Kovea KB-0408	1
+газовая горелка	Газовый баллон для Kovea KB-0408	0
+Kovea KB-0408	Горелка газовая Kovea KB-0408	1
+Kovea KB-0408	Газовый баллон для Kovea KB-0408	0
+KB0408	Горелка газовая Kovea KB-0408	1
+KB0408	Газовый баллон для Kovea KB-0408	0
+горелка Kovea	Горелка газовая Kovea KB-0408	1
+горелка Kovea	Газовый баллон для Kovea KB-0408	0
+термос	Термос Biostal NB-1000 1 л	1
+термос	Пробка термоса Biostal NB-1000	0
+термос 1 л	Термос Biostal NB-1000 1 л	1
+термос 1 л	Пробка термоса Biostal NB-1000	0
+Biostal NB-1000	Термос Biostal NB-1000 1 л	1
+Biostal NB-1000	Пробка термоса Biostal NB-1000	0
+NB1000	Термос Biostal NB-1000 1 л	1
+NB1000	Пробка термоса Biostal NB-1000	0
+термос Biostal	Термос Biostal NB-1000 1 л	1
+термос Biostal	Пробка термоса Biostal NB-1000	0
+сапоги 42	Сапоги резиновые Nordman 42 зеленые	1
+сапоги 42	Сапоги резиновые Nordman 41 зеленые	0
+Nordman 42	Сапоги резиновые Nordman 42 зеленые	1
+Nordman 42	Сапоги резиновые Nordman 41 зеленые	0
+сапоги резиновые 42	Сапоги резиновые Nordman 42 зеленые	1
+сапоги резиновые 42	Сапоги резиновые Nordman 41 зеленые	0
+зеленые 42	Сапоги резиновые Nordman 42 зеленые	1
+зеленые 42	Сапоги резиновые Nordman 41 зеленые	0
+42 сапоги Nordman	Сапоги резиновые Nordman 42 зеленые	1
+42 сапоги Nordman	Сапоги резиновые Nordman 41 зеленые	0
+8x42	Бинокль Veber Classic 8x42	1
+8x42	Бинокль Veber Classic 10x42	0
+Veber 8x42	Бинокль Veber Classic 8x42	1
+Veber 8x42	Бинокль Veber Classic 10x42	0
+бинокль 8x42	Бинокль Veber Classic 8x42	1
+бинокль 8x42	Бинокль Veber Classic 10x42	0
+Classic 8x42	Бинокль Veber Classic 8x42	1
+Classic 8x42	Бинокль Veber Classic 10x42	0
+бинокль Veber 8х42	Бинокль Veber Classic 8x42	1
+бинокль Veber 8х42	Бинокль Veber Classic 10x42	0
+глобус политический	Глобус политический Globen 320 мм	1
+глобус политический	Глобус физический Globen 320 мм	0
+Globen политический	Глобус политический Globen 320 мм	1
+Globen политический	Глобус физический Globen 320 мм	0
+политический 320 мм	Глобус политический Globen 320 мм	1
+политический 320 мм	Глобус физический Globen 320 мм	0
+политический глобус	Глобус политический Globen 320 мм	1
+политический глобус	Глобус физический Globen 320 мм	0
+Globen 320 политический	Глобус политический Globen 320 мм	1
+Globen 320 политический	Глобус физический Globen 320 мм	0
+маркеров 12 шт	Набор маркеров Copic Sketch 12 шт	1
+маркеров 12 шт	Набор маркеров Copic Sketch 6 шт	0
+Copic 12	Набор маркеров Copic Sketch 12 шт	1
+Copic 12	Набор маркеров Copic Sketch 6 шт	0
+Sketch 12	Набор маркеров Copic Sketch 12 шт	1
+Sketch 12	Набор маркеров Copic Sketch 6 шт	0
+набор 12 шт	Набор маркеров Copic Sketch 12 шт	1
+набор 12 шт	Набор маркеров Copic Sketch 6 шт	0
+Copic Sketch 12 шт	Набор маркеров Copic Sketch 12 шт	1
+Copic Sketch 12 шт	Набор маркеров Copic Sketch 6 шт	0
+акварель	Акварель художественная Сонет 24 цвета	1
+акварель	Кисть для акварели Сонет	0
+Сонет 24	Акварель художественная Сонет 24 цвета	1
+Сонет 24	Кисть для акварели Сонет	0
+акварель Сонет	Акварель художественная Сонет 24 цвета	1
+акварель Сонет	Кисть для акварели Сонет	0
+художественная акварель	Акварель художественная Сонет 24 цвета	1
+художественная акварель	Кисть для акварели Сонет	0
+акварель 24	Акварель художественная Сонет 24 цвета	1
+акварель 24	Кисть для акварели Сонет	0
+карандаш	Карандаш механический Pentel P205 0.5 мм	1
+карандаш	Грифели для Pentel P205 0.5 мм	0
+карандаш Pentel	Карандаш механический Pentel P205 0.5 мм	1
+карандаш Pentel	Грифели для Pentel P205 0.5 мм	0
+P205	Карандаш механический Pentel P205 0.5 мм	1
+P205	Грифели для Pentel P205 0.5 мм	0
+Pentel P205	Карандаш механический Pentel P205 0.5 мм	1
+Pentel P205	Грифели для Pentel P205 0.5 мм	0
+механический карандаш	Карандаш механический Pentel P205 0.5 мм	1
+механический карандаш	Грифели для Pentel P205 0.5 мм	0
+FX-991CW	Калькулятор инженерный Casio FX-991CW	1
+FX-991CW	Калькулятор Casio FX-991EX	0
+Casio 991CW	Калькулятор инженерный Casio FX-991CW	1
+Casio 991CW	Калькулятор Casio FX-991EX	0
+калькулятор FX-991CW	Калькулятор инженерный Casio FX-991CW	1
+калькулятор FX-991CW	Калькулятор Casio FX-991EX	0
+Casio FX991CW	Калькулятор инженерный Casio FX-991CW	1
+Casio FX991CW	Калькулятор Casio FX-991EX	0
+инженерный 991CW	Калькулятор инженерный Casio FX-991CW	1
+инженерный 991CW	Калькулятор Casio FX-991EX	0
+часы Orient	Часы Orient Bambino RA-AC0M03S	1
+часы Orient	Ремешок для Orient Bambino RA-AC0M03S	0
+Bambino	Часы Orient Bambino RA-AC0M03S	1
+Bambino	Ремешок для Orient Bambino RA-AC0M03S	0
+Orient Bambino	Часы Orient Bambino RA-AC0M03S	1
+Orient Bambino	Ремешок для Orient Bambino RA-AC0M03S	0
+RA-AC0M03S	Часы Orient Bambino RA-AC0M03S	1
+RA-AC0M03S	Ремешок для Orient Bambino RA-AC0M03S	0
+часы Bambino	Часы Orient Bambino RA-AC0M03S	1
+часы Bambino	Ремешок для Orient Bambino RA-AC0M03S	0
+диван серый	Диван угловой Лагуна Мадрид серый	1
+диван серый	Диван угловой Лагуна Мадрид синий	0
+серый Мадрид	Диван угловой Лагуна Мадрид серый	1
+серый Мадрид	Диван угловой Лагуна Мадрид синий	0
+Лагуна серый	Диван угловой Лагуна Мадрид серый	1
+Лагуна серый	Диван угловой Лагуна Мадрид синий	0
+серый угловой	Диван угловой Лагуна Мадрид серый	1
+серый угловой	Диван угловой Лагуна Мадрид синий	0
+диван Мадрид серый	Диван угловой Лагуна Мадрид серый	1
+диван Мадрид серый	Диван угловой Лагуна Мадрид синий	0
+кресло	Кресло офисное Chairman 696 черное	1
+кресло	Колеса для кресла Chairman 696	0
+офисное кресло	Кресло офисное Chairman 696 черное	1
+офисное кресло	Колеса для кресла Chairman 696	0
+Chairman 696	Кресло офисное Chairman 696 черное	1
+Chairman 696	Колеса для кресла Chairman 696	0
+кресло Chairman	Кресло офисное Chairman 696 черное	1
+кресло Chairman	Колеса для кресла Chairman 696	0
+кресло черное	Кресло офисное Chairman 696 черное	1
+кресло черное	Колеса для кресла Chairman 696	0
+матрас 160x200	Матрас пружинный Vegas X1 160x200	1
+матрас 160x200	Матрас Vegas X1 140x200	0
+Vegas 160х200	Матрас пружинный Vegas X1 160x200	1
+Vegas 160х200	Матрас Vegas X1 140x200	0
+X1 160x200	Матрас пружинный Vegas X1 160x200	1
+X1 160x200	Матрас Vegas X1 140x200	0
+матрас 160×200	Матрас пружинный Vegas X1 160x200	1
+матрас 160×200	Матрас Vegas X1 140x200	0
+Vegas X1 160x200	Матрас пружинный Vegas X1 160x200	1
+Vegas X1 160x200	Матрас Vegas X1 140x200	0
+стеллаж	Стеллаж металлический Практик MS 185	1
+стеллаж	Полка для стеллажа Практик MS 185	0
+металлический стеллаж	Стеллаж металлический Практик MS 185	1
+металлический стеллаж	Полка для стеллажа Практик MS 185	0
+Практик MS 185	Стеллаж металлический Практик MS 185	1
+Практик MS 185	Полка для стеллажа Практик MS 185	0
+MS 185	Стеллаж металлический Практик MS 185	1
+MS 185	Полка для стеллажа Практик MS 185	0
+Практик стеллаж	Стеллаж металлический Практик MS 185	1
+Практик стеллаж	Полка для стеллажа Практик MS 185	0
+смеситель	Смеситель для кухни Lemark LM0505C	1
+смеситель	Картридж для смесителя Lemark LM0505C	0
+Lemark LM0505C	Смеситель для кухни Lemark LM0505C	1
+Lemark LM0505C	Картридж для смесителя Lemark LM0505C	0
+LM0505C	Смеситель для кухни Lemark LM0505C	1
+LM0505C	Картридж для смесителя Lemark LM0505C	0
+кухни смеситель	Смеситель для кухни Lemark LM0505C	1
+кухни смеситель	Картридж для смесителя Lemark LM0505C	0
+смеситель Lemark	Смеситель для кухни Lemark LM0505C	1
+смеситель Lemark	Картридж для смесителя Lemark LM0505C	0
+зеркало	Зеркало с подсветкой Акватон Римини 80	1
+зеркало	Шкаф Акватон Римини 80	0
+зеркало 80	Зеркало с подсветкой Акватон Римини 80	1
+зеркало 80	Шкаф Акватон Римини 80	0
+зеркало Акватон	Зеркало с подсветкой Акватон Римини 80	1
+зеркало Акватон	Шкаф Акватон Римини 80	0
+Римини зеркало	Зеркало с подсветкой Акватон Римини 80	1
+Римини зеркало	Шкаф Акватон Римини 80	0
+зеркало с подсветкой	Зеркало с подсветкой Акватон Римини 80	1
+зеркало с подсветкой	Шкаф Акватон Римини 80	0
+настенная плитка	Плитка настенная Керамин Сакура белая	1
+настенная плитка	Плитка напольная Керамин Сакура серая	0
+Керамин белая	Плитка настенная Керамин Сакура белая	1
+Керамин белая	Плитка напольная Керамин Сакура серая	0
+Сакура белая	Плитка настенная Керамин Сакура белая	1
+Сакура белая	Плитка напольная Керамин Сакура серая	0
+настенная Сакура	Плитка настенная Керамин Сакура белая	1
+настенная Сакура	Плитка напольная Керамин Сакура серая	0
+плитка белая	Плитка настенная Керамин Сакура белая	1
+плитка белая	Плитка напольная Керамин Сакура серая	0
+лампа E27	Лампа светодиодная Jazzway E27 12 Вт	1
+лампа E27	Лампа Jazzway E14 12 Вт	0
+E27 12 Вт	Лампа светодиодная Jazzway E27 12 Вт	1
+E27 12 Вт	Лампа Jazzway E14 12 Вт	0
+Jazzway E27	Лампа светодиодная Jazzway E27 12 Вт	1
+Jazzway E27	Лампа Jazzway E14 12 Вт	0
+лампа е27	Лампа светодиодная Jazzway E27 12 Вт	1
+лампа е27	Лампа Jazzway E14 12 Вт	0
+E27	Лампа светодиодная Jazzway E27 12 Вт	1
+E27	Лампа Jazzway E14 12 Вт	0
+наушники	Наушники проводные Koss Porta Pro	1
+наушники	Амбушюры для Koss Porta Pro	0
+проводные наушники	Наушники проводные Koss Porta Pro	1
+проводные наушники	Амбушюры для Koss Porta Pro	0
+Koss Porta Pro	Наушники проводные Koss Porta Pro	1
+Koss Porta Pro	Амбушюры для Koss Porta Pro	0
+Porta Pro	Наушники проводные Koss Porta Pro	1
+Porta Pro	Амбушюры для Koss Porta Pro	0
+наушники Koss	Наушники проводные Koss Porta Pro	1
+наушники Koss	Амбушюры для Koss Porta Pro	0
+802S	Микшерный пульт Behringer Xenyx 802S	1
+802S	Пульт Behringer Xenyx 502S	0
+Xenyx 802S	Микшерный пульт Behringer Xenyx 802S	1
+Xenyx 802S	Пульт Behringer Xenyx 502S	0
+Behringer 802S	Микшерный пульт Behringer Xenyx 802S	1
+Behringer 802S	Пульт Behringer Xenyx 502S	0
+микшерный 802S	Микшерный пульт Behringer Xenyx 802S	1
+микшерный 802S	Пульт Behringer Xenyx 502S	0
+пульт 802S	Микшерный пульт Behringer Xenyx 802S	1
+пульт 802S	Пульт Behringer Xenyx 502S	0
+укулеле	Укулеле сопрано Flight TUS35	1
+укулеле	Чехол для укулеле Flight TUS35	0
+укулеле сопрано	Укулеле сопрано Flight TUS35	1
+укулеле сопрано	Чехол для укулеле Flight TUS35	0
+Flight TUS35	Укулеле сопрано Flight TUS35	1
+Flight TUS35	Чехол для укулеле Flight TUS35	0
+TUS35	Укулеле сопрано Flight TUS35	1
+TUS35	Чехол для укулеле Flight TUS35	0
+укулеле Flight	Укулеле сопрано Flight TUS35	1
+укулеле Flight	Чехол для укулеле Flight TUS35	0
+GO-61K	Синтезатор Roland GO-61K	1
+GO-61K	Синтезатор Roland GO-61P	0
+Roland GO-61K	Синтезатор Roland GO-61K	1
+Roland GO-61K	Синтезатор Roland GO-61P	0
+GO61K	Синтезатор Roland GO-61K	1
+GO61K	Синтезатор Roland GO-61P	0
+синтезатор GO61K	Синтезатор Roland GO-61K	1
+синтезатор GO61K	Синтезатор Roland GO-61P	0
+Roland GO61K	Синтезатор Roland GO-61K	1
+Roland GO61K	Синтезатор Roland GO-61P	0
+принтер	Принтер этикеток TSC TE200	1
+принтер	Термоголовка для принтера TSC TE200	0
+принтер этикеток	Принтер этикеток TSC TE200	1
+принтер этикеток	Термоголовка для принтера TSC TE200	0
+TE200	Принтер этикеток TSC TE200	1
+TE200	Термоголовка для принтера TSC TE200	0
+TSC TE200	Принтер этикеток TSC TE200	1
+TSC TE200	Термоголовка для принтера TSC TE200	0
+принтер TSC	Принтер этикеток TSC TE200	1
+принтер TSC	Термоголовка для принтера TSC TE200	0
+MikroTik ax3	Маршрутизатор MikroTik hAP ax3	1
+MikroTik ax3	Маршрутизатор MikroTik hAP ax2	0
+hAP ax3	Маршрутизатор MikroTik hAP ax3	1
+hAP ax3	Маршрутизатор MikroTik hAP ax2	0
+маршрутизатор ax3	Маршрутизатор MikroTik hAP ax3	1
+маршрутизатор ax3	Маршрутизатор MikroTik hAP ax2	0
+MikroTik hAP ax3	Маршрутизатор MikroTik hAP ax3	1
+MikroTik hAP ax3	Маршрутизатор MikroTik hAP ax2	0
+ax3	Маршрутизатор MikroTik hAP ax3	1
+ax3	Маршрутизатор MikroTik hAP ax2	0
+сканер	Сканер документов Plustek PS286 Plus	1
+сканер	Ролик для сканера Plustek PS286 Plus	0
+сканер документов	Сканер документов Plustek PS286 Plus	1
+сканер документов	Ролик для сканера Plustek PS286 Plus	0
+PS286 Plus	Сканер документов Plustek PS286 Plus	1
+PS286 Plus	Ролик для сканера Plustek PS286 Plus	0
+Plustek PS286	Сканер документов Plustek PS286 Plus	1
+Plustek PS286	Ролик для сканера Plustek PS286 Plus	0
+сканер Plustek	Сканер документов Plustek PS286 Plus	1
+сканер Plustek	Ролик для сканера Plustek PS286 Plus	0
+RTX 5070 Ti	Видеокарта Palit RTX 5070 Ti 16 ГБ	1
+RTX 5070 Ti	Видеокарта Palit RTX 5070 12 ГБ	0
+Palit 16 ГБ	Видеокарта Palit RTX 5070 Ti 16 ГБ	1
+Palit 16 ГБ	Видеокарта Palit RTX 5070 12 ГБ	0
+5070 Ti	Видеокарта Palit RTX 5070 Ti 16 ГБ	1
+5070 Ti	Видеокарта Palit RTX 5070 12 ГБ	0
+видеокарта 16 ГБ	Видеокарта Palit RTX 5070 Ti 16 ГБ	1
+видеокарта 16 ГБ	Видеокарта Palit RTX 5070 12 ГБ	0
+RTX5070 Ti	Видеокарта Palit RTX 5070 Ti 16 ГБ	1
+RTX5070 Ti	Видеокарта Palit RTX 5070 12 ГБ	0
+клавиатура	Клавиатура механическая Keychron K8 Pro	1
+клавиатура	Кейкапы для Keychron K8 Pro	0
+Keychron K8 Pro	Клавиатура механическая Keychron K8 Pro	1
+Keychron K8 Pro	Кейкапы для Keychron K8 Pro	0
+K8 Pro	Клавиатура механическая Keychron K8 Pro	1
+K8 Pro	Кейкапы для Keychron K8 Pro	0
+клавиатура Keychron	Клавиатура механическая Keychron K8 Pro	1
+клавиатура Keychron	Кейкапы для Keychron K8 Pro	0
+механическая клавиатура	Клавиатура механическая Keychron K8 Pro	1
+механическая клавиатура	Кейкапы для Keychron K8 Pro	0
+трекбол	Трекбол Logitech MX Ergo	1
+трекбол	Ремонт Logitech MX Ergo	0
+MX Ergo	Трекбол Logitech MX Ergo	1
+MX Ergo	Ремонт Logitech MX Ergo	0
+Logitech MX Ergo	Трекбол Logitech MX Ergo	1
+Logitech MX Ergo	Ремонт Logitech MX Ergo	0
+трекбол Logitech	Трекбол Logitech MX Ergo	1
+трекбол Logitech	Ремонт Logitech MX Ergo	0
+трекбол Ergo	Трекбол Logitech MX Ergo	1
+трекбол Ergo	Ремонт Logitech MX Ergo	0
+MatePad 128 ГБ	Планшет Huawei MatePad 11.5 128 ГБ	1
+MatePad 128 ГБ	Планшет Huawei MatePad 11.5 256 ГБ	0
+планшет 128гб	Планшет Huawei MatePad 11.5 128 ГБ	1
+планшет 128гб	Планшет Huawei MatePad 11.5 256 ГБ	0
+Huawei 128GB	Планшет Huawei MatePad 11.5 128 ГБ	1
+Huawei 128GB	Планшет Huawei MatePad 11.5 256 ГБ	0
+MatePad 11.5 128GB	Планшет Huawei MatePad 11.5 128 ГБ	1
+MatePad 11.5 128GB	Планшет Huawei MatePad 11.5 256 ГБ	0
+128 ГБ Huawei	Планшет Huawei MatePad 11.5 128 ГБ	1
+128 ГБ Huawei	Планшет Huawei MatePad 11.5 256 ГБ	0
+электронная книга	Электронная книга PocketBook Verse Pro	1
+электронная книга	Обложка для PocketBook Verse Pro	0
+PocketBook Verse Pro	Электронная книга PocketBook Verse Pro	1
+PocketBook Verse Pro	Обложка для PocketBook Verse Pro	0
+Verse Pro	Электронная книга PocketBook Verse Pro	1
+Verse Pro	Обложка для PocketBook Verse Pro	0
+книга PocketBook	Электронная книга PocketBook Verse Pro	1
+книга PocketBook	Обложка для PocketBook Verse Pro	0
+книга Verse	Электронная книга PocketBook Verse Pro	1
+книга Verse	Обложка для PocketBook Verse Pro	0
+молоко 3.2%	Молоко ультрапастеризованное 3.2% 1 л	1
+молоко 3.2%	Молоко 2.5% 1 л	0
+молоко 3,2%	Молоко ультрапастеризованное 3.2% 1 л	1
+молоко 3,2%	Молоко 2.5% 1 л	0
+3.2% 1 л	Молоко ультрапастеризованное 3.2% 1 л	1
+3.2% 1 л	Молоко 2.5% 1 л	0
+3,2 молоко	Молоко ультрапастеризованное 3.2% 1 л	1
+3,2 молоко	Молоко 2.5% 1 л	0
+молоко 3.2 1л	Молоко ультрапастеризованное 3.2% 1 л	1
+молоко 3.2 1л	Молоко 2.5% 1 л	0
+кофе зерновой	Кофе зерновой Lavazza Qualita Oro 1 кг	1
+кофе зерновой	Кофе молотый Lavazza Qualita Oro 250 г	0
+кофе 1 кг	Кофе зерновой Lavazza Qualita Oro 1 кг	1
+кофе 1 кг	Кофе молотый Lavazza Qualita Oro 250 г	0
+Lavazza 1 кг	Кофе зерновой Lavazza Qualita Oro 1 кг	1
+Lavazza 1 кг	Кофе молотый Lavazza Qualita Oro 250 г	0
+зерновой Oro	Кофе зерновой Lavazza Qualita Oro 1 кг	1
+зерновой Oro	Кофе молотый Lavazza Qualita Oro 250 г	0
+кофе 1000 г	Кофе зерновой Lavazza Qualita Oro 1 кг	1
+кофе 1000 г	Кофе молотый Lavazza Qualita Oro 250 г	0
+чай зеленый	Чай зеленый Ahmad 100 пакетиков	1
+чай зеленый	Чай черный Ahmad 100 пакетиков	0
+Ahmad зеленый	Чай зеленый Ahmad 100 пакетиков	1
+Ahmad зеленый	Чай черный Ahmad 100 пакетиков	0
+зелёный чай	Чай зеленый Ahmad 100 пакетиков	1
+зелёный чай	Чай черный Ahmad 100 пакетиков	0
+зеленый 100	Чай зеленый Ahmad 100 пакетиков	1
+зеленый 100	Чай черный Ahmad 100 пакетиков	0
+зеленый Ahmad 100	Чай зеленый Ahmad 100 пакетиков	1
+зеленый Ahmad 100	Чай черный Ahmad 100 пакетиков	0
+корм кошек	Корм для кошек Brit Care 2 кг	1
+корм кошек	Корм для собак Brit Care 2 кг	0
+Brit для кошек	Корм для кошек Brit Care 2 кг	1
+Brit для кошек	Корм для собак Brit Care 2 кг	0
+кошек 2 кг	Корм для кошек Brit Care 2 кг	1
+кошек 2 кг	Корм для собак Brit Care 2 кг	0
+корм для кошек	Корм для кошек Brit Care 2 кг	1
+корм для кошек	Корм для собак Brit Care 2 кг	0
+Brit Care кошек	Корм для кошек Brit Care 2 кг	1
+Brit Care кошек	Корм для собак Brit Care 2 кг	0
+древесный наполнитель	Наполнитель древесный Барсик 5 л	1
+древесный наполнитель	Наполнитель силикагелевый Барсик 5 л	0
+Барсик древесный	Наполнитель древесный Барсик 5 л	1
+Барсик древесный	Наполнитель силикагелевый Барсик 5 л	0
+древесный 5 л	Наполнитель древесный Барсик 5 л	1
+древесный 5 л	Наполнитель силикагелевый Барсик 5 л	0
+древесный Барсик	Наполнитель древесный Барсик 5 л	1
+древесный Барсик	Наполнитель силикагелевый Барсик 5 л	0
+наполнитель древесный 5л	Наполнитель древесный Барсик 5 л	1
+наполнитель древесный 5л	Наполнитель силикагелевый Барсик 5 л	0
+самокат	Самокат детский Globber Primo	1
+самокат	Колесо для самоката Globber Primo	0
+самокат детский	Самокат детский Globber Primo	1
+самокат детский	Колесо для самоката Globber Primo	0
+Globber Primo	Самокат детский Globber Primo	1
+Globber Primo	Колесо для самоката Globber Primo	0
+самокат Primo	Самокат детский Globber Primo	1
+самокат Primo	Колесо для самоката Globber Primo	0
+Globber самокат	Самокат детский Globber Primo	1
+Globber самокат	Колесо для самоката Globber Primo	0
+C61042W	Конструктор CaDA C61042W	1
+C61042W	Конструктор CaDA C61041W	0
+CaDA C61042W	Конструктор CaDA C61042W	1
+CaDA C61042W	Конструктор CaDA C61041W	0
+конструктор C61042W	Конструктор CaDA C61042W	1
+конструктор C61042W	Конструктор CaDA C61041W	0
+C61042W конструктор	Конструктор CaDA C61042W	1
+C61042W конструктор	Конструктор CaDA C61041W	0
+C61042W CaDA	Конструктор CaDA C61042W	1
+C61042W CaDA	Конструктор CaDA C61041W	0
+пазл 1500	Пазл Trefl 1500 деталей	1
+пазл 1500	Пазл Trefl 500 деталей	0
+Trefl 1500	Пазл Trefl 1500 деталей	1
+Trefl 1500	Пазл Trefl 500 деталей	0
+1500 деталей	Пазл Trefl 1500 деталей	1
+1500 деталей	Пазл Trefl 500 деталей	0
+пазл 1500 деталей	Пазл Trefl 1500 деталей	1
+пазл 1500 деталей	Пазл Trefl 500 деталей	0
+Trefl 1500 деталей	Пазл Trefl 1500 деталей	1
+Trefl 1500 деталей	Пазл Trefl 500 деталей	0
+блендер	Блендер погружной Braun MQ5235	1
+блендер	Венчик для блендера Braun MQ5235	0
+Braun MQ5235	Блендер погружной Braun MQ5235	1
+Braun MQ5235	Венчик для блендера Braun MQ5235	0
+MQ5235	Блендер погружной Braun MQ5235	1
+MQ5235	Венчик для блендера Braun MQ5235	0
+погружной блендер	Блендер погружной Braun MQ5235	1
+погружной блендер	Венчик для блендера Braun MQ5235	0
+блендер Braun	Блендер погружной Braun MQ5235	1
+блендер Braun	Венчик для блендера Braun MQ5235	0
+мясорубка	Мясорубка электрическая Moulinex ME688	1
+мясорубка	Шнек для мясорубки Moulinex ME688	0
+электрическая мясорубка	Мясорубка электрическая Moulinex ME688	1
+электрическая мясорубка	Шнек для мясорубки Moulinex ME688	0
+ME688	Мясорубка электрическая Moulinex ME688	1
+ME688	Шнек для мясорубки Moulinex ME688	0
+Moulinex ME688	Мясорубка электрическая Moulinex ME688	1
+Moulinex ME688	Шнек для мясорубки Moulinex ME688	0
+мясорубка Moulinex	Мясорубка электрическая Moulinex ME688	1
+мясорубка Moulinex	Шнек для мясорубки Moulinex ME688	0
+мойка	Мойка высокого давления Nilfisk Core 140	1
+мойка	Шланг для Nilfisk Core 140	0
+мойка высокого давления	Мойка высокого давления Nilfisk Core 140	1
+мойка высокого давления	Шланг для Nilfisk Core 140	0
+Nilfisk Core 140	Мойка высокого давления Nilfisk Core 140	1
+Nilfisk Core 140	Шланг для Nilfisk Core 140	0
+Core 140	Мойка высокого давления Nilfisk Core 140	1
+Core 140	Шланг для Nilfisk Core 140	0
+мойка Nilfisk	Мойка высокого давления Nilfisk Core 140	1
+мойка Nilfisk	Шланг для Nilfisk Core 140	0
+RKN-203	Ортез коленный Orlett RKN-203	1
+RKN-203	Ортез Orlett RKN-202	0
+RKN203	Ортез коленный Orlett RKN-203	1
+RKN203	Ортез Orlett RKN-202	0
+Orlett RKN-203	Ортез коленный Orlett RKN-203	1
+Orlett RKN-203	Ортез Orlett RKN-202	0
+ортез RKN203	Ортез коленный Orlett RKN-203	1
+ортез RKN203	Ортез Orlett RKN-202	0
+коленный RKN-203	Ортез коленный Orlett RKN-203	1
+коленный RKN-203	Ортез Orlett RKN-202	0
+ингалятор	Ингалятор компрессорный Omron NE-C28	1
+ингалятор	Маска для ингалятора Omron NE-C28	0
+компрессорный ингалятор	Ингалятор компрессорный Omron NE-C28	1
+компрессорный ингалятор	Маска для ингалятора Omron NE-C28	0
+NE-C28	Ингалятор компрессорный Omron NE-C28	1
+NE-C28	Маска для ингалятора Omron NE-C28	0
+Omron NE-C28	Ингалятор компрессорный Omron NE-C28	1
+Omron NE-C28	Маска для ингалятора Omron NE-C28	0
+ингалятор Omron	Ингалятор компрессорный Omron NE-C28	1
+ингалятор Omron	Маска для ингалятора Omron NE-C28	0

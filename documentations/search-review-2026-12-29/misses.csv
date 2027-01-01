@@ -1,0 +1,81 @@
+﻿kind;query;spelling;shop;title;expected;before;after;reason;assumed_category;assumed_brand;with_assumed_context
+original;bosch hbg536eb4;bosch hbg536eb4;shopby;Духовой шкаф Serie 6 HBG536EB4;True;False;False;В заголовке нет бренда;;bosch;True
+typo;bosch hbg536eb4;boch hbg536eb4;shopby;Духовой шкаф Serie 6 HBG536EB4;True;False;False;В заголовке нет бренда;;bosch;True
+typo;bosch hbg536eb4;bocsh hbg536eb4;shopby;Духовой шкаф Serie 6 HBG536EB4;True;False;False;В заголовке нет бренда;;bosch;True
+typo;canon;caon;fotomagazin;Фотоаппарат беззеркальный Canon EOS R50 Kit 18-45 IS STM Черный;True;False;True;Пропуск буквы короткого бренда;;;
+typo;краска белая;краска беая;21vek;Краска PaintFactory Texture фактурная для внутренних работ 1-1.5мм (1.3кг, белый);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беаля;21vek;Краска PaintFactory Texture фактурная для внутренних работ 1-1.5мм (1.3кг, белый);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла баби;detmir;Кукла модельная Barbie 65th Anniversary Dream;True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла бабри;detmir;Кукла модельная Barbie 65th Anniversary Dream;True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+original;манжета для тонометра;манжета для тонометра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;False;В заголовке нет категории;Комплектующие для тонометра;;True
+typo;манжета для тонометра;манета для тонометра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;False;В заголовке нет категории;Комплектующие для тонометра;;True
+typo;манжета для тонометра;манежта для тонометра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;False;В заголовке нет категории;Комплектующие для тонометра;;True
+typo;манжета для тонометра;манжета для тоноетра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;False;В заголовке нет категории;Комплектующие для тонометра;;True
+typo;манжета для тонометра;манжета для тоноемтра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;False;В заголовке нет категории;Комплектующие для тонометра;;True
+typo;монитор 27;монтор 27;21vek;Монитор AOC 27B36X;True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+typo;монитор 27;монтиор 27;21vek;Монитор AOC 27B36X;True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+typo;пушкин;пушин;belkniga;Сказки Пушкина в картинках. Виммельбух;True;False;True;Опечатка в сочетании с родительным падежом фамилии;;;
+typo;пушкин;пушикн;belkniga;Сказки Пушкина в картинках. Виммельбух;True;False;True;Опечатка в сочетании с родительным падежом фамилии;;;
+typo;телевизор 55;телеизор 55;5element;HAIER Телевизор Haier H55K85GUX;True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+typo;телевизор 55;телеивзор 55;5element;HAIER Телевизор Haier H55K85GUX;True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+original;холодильник атлант;холодильник атлант;1k;ATLANT ХМ 4008-022;True;False;False;В заголовке нет категории;Холодильники;;True
+typo;холодильник атлант;холодильник атлнт;1k;ATLANT ХМ 4008-022;True;False;False;В заголовке нет категории;Холодильники;;True
+typo;холодильник атлант;холодильник атлнат;1k;ATLANT ХМ 4008-022;True;False;False;В заголовке нет категории;Холодильники;;True
+typo;холодильник атлант;холодльник атлант;1k;ATLANT ХМ 4008-022;True;False;False;В заголовке нет категории;Холодильники;;True
+typo;холодильник атлант;холодлиьник атлант;1k;ATLANT ХМ 4008-022;True;False;False;В заголовке нет категории;Холодильники;;True
+typo;canon;caon;fotomagazin;Фотоаппарат зеркальный Canon EOS 2000D Kit 18-55 III;True;False;True;Пропуск буквы короткого бренда;;;
+typo;canon;caon;fotomagazin;Фотоаппарат цифровой Canon PowerShot G7 X Mark III Серебристый;True;False;True;Пропуск буквы короткого бренда;;;
+typo;краска белая;краска беая;onliner;Акриловая краска Decola Белая матовая 14328104 (50 мл);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беаля;onliner;Акриловая краска Decola Белая матовая 14328104 (50 мл);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беая;onliner;Автомобильная краска Kudo 1K эмаль автомобильная ремонтная алкидная KU-4012 (520 мл, Белая 233);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беаля;onliner;Автомобильная краска Kudo 1K эмаль автомобильная ремонтная алкидная KU-4012 (520 мл, Белая 233);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беая;onliner;Краска Condor Alpenweiss 15 кг (белая база);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беаля;onliner;Краска Condor Alpenweiss 15 кг (белая база);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беая;21vek;Краска Tytan Professional RAL 9003 (400мл, белый глянец);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беаля;21vek;Краска Tytan Professional RAL 9003 (400мл, белый глянец);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беая;21vek;Краска Sniezka Max White Latex (3л, белый);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;краска белая;краска беаля;21vek;Краска Sniezka Max White Latex (3л, белый);True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+original;чехол iphone 16;чехол iphone 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphne 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphnoe 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеол iphone 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеохл iphone 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+original;чехол iphone 16;чехол iphone 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphne 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphnoe 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеол iphone 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеохл iphone 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+original;чехол iphone 16;чехол iphone 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphne 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphnoe 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеол iphone 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеохл iphone 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+original;чехол iphone 16;чехол iphone 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphne 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чехол iphnoe 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеол iphone 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;чехол iphone 16;чеохл iphone 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;False;Эталон ожидает совместимость, но указан другой корпус Plus или Pro Max;;;
+typo;кукла барби;кукла баби;detmir;Кукла модельная Barbie Барби и ее собака;True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла бабри;detmir;Кукла модельная Barbie Барби и ее собака;True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла баби;oz;"Кукла ""Барби. Сияние моды""";True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла бабри;oz;"Кукла ""Барби. Сияние моды""";True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла баби;oz;"Кукла ""Барби в розовом платье""";True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла бабри;oz;"Кукла ""Барби в розовом платье""";True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла баби;detmir;Кукла модельная Barbie Малибу Кемпинг;True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;кукла барби;кукла бабри;detmir;Кукла модельная Barbie Малибу Кемпинг;True;False;True;Опечатка в слове с другим написанием после нормализации;;;
+typo;монитор 27;монтор 27;onliner;Игровой монитор Xiaomi Redmi Display 27 G Pro P27QBA-RGP (китайская версия);True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+typo;монитор 27;монтиор 27;onliner;Игровой монитор Xiaomi Redmi Display 27 G Pro P27QBA-RGP (китайская версия);True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+typo;монитор 27;монтор 27;5element;LG Монитор LG 27GX700A-B;True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+typo;монитор 27;монтиор 27;5element;LG Монитор LG 27GX700A-B;True;False;True;Опечатка в типе устройства, диагональ обозначена в индексе или явно;;;
+original;фен dyson;фен dyson;1k;Dyson HD16 Supersonic Nural Straight+Wavy (с переходником на евровилку, янтарный шелк);True;False;False;В заголовке нет категории;Фены;;True
+typo;фен dyson;фен dyon;1k;Dyson HD16 Supersonic Nural Straight+Wavy (с переходником на евровилку, янтарный шелк);True;False;False;В заголовке нет категории;Фены;;True
+typo;фен dyson;фен dyosn;1k;Dyson HD16 Supersonic Nural Straight+Wavy (с переходником на евровилку, янтарный шелк);True;False;False;В заголовке нет категории;Фены;;True
+original;часы casio;часы casio;1k;CASIO G-SHOCK GBA-800-1A;True;False;False;В заголовке нет категории;Часы;;True
+typo;часы casio;часы caio;1k;CASIO G-SHOCK GBA-800-1A;True;False;False;В заголовке нет категории;Часы;;True
+typo;часы casio;часы caiso;1k;CASIO G-SHOCK GBA-800-1A;True;False;False;В заголовке нет категории;Часы;;True
+original;часы casio;часы casio;1k;CASIO G-SHOCK GST-B100D-1A;True;False;False;В заголовке нет категории;Часы;;True
+typo;часы casio;часы caio;1k;CASIO G-SHOCK GST-B100D-1A;True;False;False;В заголовке нет категории;Часы;;True
+typo;часы casio;часы caiso;1k;CASIO G-SHOCK GST-B100D-1A;True;False;False;В заголовке нет категории;Часы;;True
+original;часы casio;часы casio;1k;CASIO EDIFICE ECB-900DB-1B;True;False;False;В заголовке нет категории;Часы;;True
+typo;часы casio;часы caio;1k;CASIO EDIFICE ECB-900DB-1B;True;False;False;В заголовке нет категории;Часы;;True
+typo;часы casio;часы caiso;1k;CASIO EDIFICE ECB-900DB-1B;True;False;False;В заголовке нет категории;Часы;;True

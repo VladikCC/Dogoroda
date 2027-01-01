@@ -1,0 +1,1805 @@
+﻿№;Запрос;Источник;Статус;Проверки названий;Отсев;Предложений;Подписи в ответе контрольного запроса;Совпали с названиями
+1;Lenovo;100nout;есть товары;15;1;14;137;7
+1;Lenovo;byki;есть товары;4;0;4;29;4
+2;samsung;1k;есть товары;20;0;20;105;20
+2;samsung;21vek;есть товары;60;1;59;78;60
+2;samsung;5element;есть товары;20;0;20;24;20
+2;samsung;mobistock;есть товары;10;0;10;43;10
+2;samsung;onliner;есть товары;10;0;10;32;10
+2;samsung;ozon;есть товары;240;37;203;0;0
+2;samsung;shopby;есть товары;18;5;13;123;18
+2;samsung;silaby;есть товары;15;0;15;463;15
+2;samsung;ttech;есть товары;2;0;2;63;2
+2;samsung;wildberries;есть товары;100;89;11;0;0
+2;samsung;xistore;есть товары;1;0;1;99;1
+2;samsung;foxstore;есть товары;8;0;8;14;0
+2;samsung;miramax;пусто;20;20;0;323;20
+2;samsung;mts;есть товары;175;18;157;186;175
+2;samsung;newton;есть товары;30;0;30;2995;30
+2;samsung;akro;пусто;0;0;0;51;0
+2;samsung;310;пусто;0;0;0;98;0
+2;samsung;bork;пусто;0;0;0;1;0
+2;samsung;220v;пусто;0;0;0;0;0
+2;samsung;600;пусто;0;0;0;7;0
+2;samsung;gefestshop;пусто;0;0;0;86;0
+2;samsung;btbu;есть товары;2;0;2;86;2
+2;samsung;holodilnik;есть товары;20;0;20;58;20
+2;samsung;magazingefest;пусто;0;0;0;35;0
+2;samsung;tecno;есть товары;50;3;47;50;50
+2;samsung;teono;пусто;0;0;0;0;0
+2;samsung;timeshop;есть товары;50;15;35;50;50
+2;samsung;ucenenka;есть товары;4;0;4;0;0
+2;samsung;tehnozorka;есть товары;11;0;11;65;11
+2;samsung;techno;пусто;0;0;0;0;0
+2;samsung;vtitechno;есть товары;6;0;6;66;6
+2;samsung;techshop;есть товары;12;2;10;39;12
+2;samsung;masterdom;есть товары;20;0;20;58;20
+2;samsung;delovoy;пусто;0;0;0;209;0
+2;samsung;marks;пусто;0;0;0;1;0
+2;samsung;manera;пусто;0;0;0;209;0
+2;samsung;tehnomir;есть товары;24;18;6;333;24
+2;samsung;inkomservis;есть товары;5;1;4;44;5
+2;samsung;officemag;пусто;2;2;0;129;2
+2;samsung;penbox;пусто;0;0;0;4;0
+2;samsung;chitatel;пусто;3;3;0;352;3
+2;samsung;office;пусто;2;0;0;284;2
+2;samsung;syndykznaniy;пусто;0;0;0;65;0
+2;samsung;areada;пусто;0;0;0;17;0
+2;samsung;seviar;есть товары;15;0;15;15;15
+2;samsung;brestonline;ConnectionError;0;0;0;0;0
+2;samsung;eurotechnika;есть товары;52;7;22;129;52
+2;samsung;officeton;есть товары;4;1;3;696;4
+2;samsung;store44;пусто;0;0;0;46;0
+2;samsung;bildshop;пусто;3;3;0;10;0
+2;samsung;elswi;пусто;0;0;0;0;0
+2;samsung;dveritut;пусто;0;0;0;0;0
+2;samsung;keramin;пусто;0;0;0;0;0
+2;samsung;gost;есть товары;5;4;1;8;5
+2;samsung;instrument;пусто;0;0;0;0;0
+2;samsung;officetonmarket;есть товары;16;13;3;689;16
+2;samsung;marketsveta;пусто;4;4;0;4;4
+2;samsung;laminado;пусто;0;0;0;76;0
+2;samsung;laminate;пусто;0;0;0;29;0
+2;samsung;belkniga;есть товары;11;10;1;208;11
+2;samsung;mmg;есть товары;30;5;25;351;30
+2;samsung;centrpol;пусто;0;0;0;1155;0
+2;samsung;oma;есть товары;6;3;3;65;0
+2;samsung;poolstore;пусто;0;0;0;114;0
+2;samsung;santime;пусто;0;0;0;0;0
+2;samsung;sdelaipokupki;пусто;0;0;0;29;0
+2;samsung;newdesign;пусто;0;0;0;0;0
+2;samsung;megaliner;пусто;9;0;0;194;9
+2;samsung;homelight;пусто;0;0;0;0;0
+2;samsung;redtool;пусто;0;0;0;209;0
+2;samsung;stroimaterial;ConnectionError;0;0;0;0;0
+2;samsung;svetilnik;пусто;0;0;0;0;0
+2;samsung;svetstudio;пусто;0;0;0;0;0
+2;samsung;smartlamp;пусто;0;0;0;0;0
+2;samsung;stroybaza;пусто;0;0;0;345;0
+2;samsung;santehnikaplus;пусто;0;0;0;0;0
+2;samsung;profdoors;пусто;0;0;0;0;0
+2;samsung;toras;пусто;0;0;0;0;0
+2;samsung;toolsbox;пусто;0;0;0;68;0
+2;samsung;vityaztools;пусто;0;0;0;14;0
+2;samsung;zasvetom;SSLError;0;0;0;0;0
+2;samsung;vanstrong;пусто;0;0;0;0;0
+2;samsung;vodopad;пусто;0;0;0;72;0
+2;samsung;santehall;пусто;20;20;0;143;20
+2;samsung;thedoors;пусто;0;0;0;118;0
+2;samsung;stmg;пусто;0;0;0;194;0
+2;samsung;totaltools;пусто;0;0;0;395;0
+2;samsung;yoo;пусто;0;0;0;227;0
+2;samsung;4pc;пусто;0;0;0;46;0
+2;samsung;a1;есть товары;20;0;20;0;0
+2;samsung;100nout;есть товары;15;4;11;65;15
+2;samsung;amd;пусто;20;20;0;71;20
+2;samsung;3db;пусто;0;0;0;0;0
+2;samsung;estet;пусто;0;0;0;66;0
+2;samsung;byki;есть товары;1;0;1;10;1
+2;samsung;cooler;пусто;2;2;0;65;2
+2;samsung;belm;есть товары;1;0;1;59;1
+2;samsung;asusshop;есть товары;10;0;10;98;10
+2;samsung;ebrest;пусто;1;1;0;139;1
+2;samsung;dogmacomp;есть товары;11;3;4;111;11
+2;samsung;224;есть товары;24;0;24;263;24
+2;samsung;bystore;есть товары;20;0;20;113;20
+2;samsung;impulsetrade;есть товары;7;1;6;93;7
+2;samsung;e2;есть товары;20;0;20;219;20
+2;samsung;veryby;пусто;0;0;0;276;0
+2;samsung;istore;пусто;14;14;0;172;14
+2;samsung;4mobile;есть товары;16;14;2;426;16
+2;samsung;ladybug;есть товары;12;0;12;52;12
+2;samsung;mobistore;есть товары;20;0;20;20;20
+2;samsung;mwi;пусто;0;0;0;0;0
+2;samsung;igadget;есть товары;48;0;48;722;48
+2;samsung;mystore;пусто;0;0;0;0;0
+2;samsung;mypc;есть товары;20;0;20;107;20
+2;samsung;comp1;есть товары;32;17;15;51;32
+2;samsung;dns;есть товары;20;0;20;157;0
+2;samsung;itmarket;есть товары;12;1;11;241;12
+2;samsung;gtx;есть товары;20;3;17;415;20
+2;samsung;mi;пусто;141;141;0;237;129
+2;samsung;pcmarket;пусто;0;0;0;24;0
+2;samsung;ram;есть товары;12;1;11;99;12
+2;samsung;life;есть товары;89;0;12;157;77
+2;samsung;mirpk;есть товары;32;7;25;598;0
+2;samsung;server;есть товары;15;6;9;133;15
+2;samsung;technobar;есть товары;16;0;9;0;0
+2;samsung;toptech;HTTPError;0;0;0;1;0
+2;samsung;texnomir;есть товары;48;0;48;64;48
+2;samsung;radiomarket;есть товары;24;0;11;916;24
+2;samsung;reton;есть товары;20;11;9;344;20
+2;samsung;rulez;есть товары;20;0;20;683;20
+2;samsung;nbparts;есть товары;20;0;20;520;20
+2;samsung;akshome;пусто;0;0;0;0;0
+2;samsung;uni;есть товары;20;1;19;118;20
+2;samsung;sfera;пусто;10;10;0;10;10
+2;samsung;ami;пусто;0;0;0;69;0
+2;samsung;belmebel;пусто;0;0;0;0;0
+2;samsung;theapple;есть товары;48;0;48;152;48
+2;samsung;askona;пусто;0;0;0;0;0
+2;samsung;xcore;есть товары;24;0;24;195;0
+2;samsung;tehnobars;есть товары;45;30;15;662;45
+2;samsung;mebio;пусто;0;0;0;0;0
+2;samsung;aksamit;пусто;0;0;0;137;0
+2;samsung;mebelblizko;пусто;0;0;0;1;0
+2;samsung;mersi;пусто;0;0;0;152;0
+2;samsung;vsedivany;пусто;2441;2441;0;0;0
+2;samsung;kushetkahome;пусто;80;80;0;86;74
+2;samsung;pinskdrev;пусто;0;0;0;0;0
+2;samsung;mismebel;пусто;0;0;0;0;0
+2;samsung;molodechnomebel;пусто;0;0;0;0;0
+2;samsung;digitalhouse;пусто;0;0;0;0;0
+2;samsung;gomeldrev;пусто;0;0;0;113;0
+2;samsung;belconsole;пусто;0;0;0;0;0
+2;samsung;matras;пусто;0;0;0;33;0
+2;samsung;gamepark;есть товары;1;0;1;4;1
+2;samsung;zmfshop;пусто;0;0;0;66;0
+2;samsung;gamestore;есть товары;1;0;1;146;1
+2;samsung;mystar;пусто;0;0;0;96;0
+2;samsung;netbox;есть товары;24;2;22;489;24
+2;samsung;4play;пусто;0;0;0;46;0
+2;samsung;ultra;есть товары;20;0;20;1091;20
+2;samsung;magicgames;пусто;0;0;0;0;0
+2;samsung;znaemigraem;пусто;0;0;0;261;0
+2;samsung;hobbygames;пусто;2;2;0;57;2
+2;samsung;ichiba;пусто;0;0;0;0;0
+2;samsung;kseon;ConnectTimeout;0;0;0;0;0
+2;samsung;deal;есть товары;58;18;40;0;0
+2;samsung;mydevice;пусто;0;0;0;163;0
+2;samsung;oz;пусто;3;3;0;5;3
+2;samsung;goldkapriz;пусто;0;0;0;78;0
+2;samsung;kramba;есть товары;2;0;2;150;0
+2;samsung;naskidke;есть товары;19;0;19;116;11
+2;samsung;septaria;пусто;0;0;0;0;0
+2;samsung;strelaonline;есть товары;20;0;20;226;20
+2;samsung;stylegold;пусто;536;536;0;0;0
+2;samsung;prozakaz;есть товары;50;14;36;269;50
+2;samsung;ashop;есть товары;6;4;2;216;6
+2;samsung;24shop;есть товары;20;5;15;15;0
+2;samsung;igromaster;пусто;20;20;0;285;20
+2;samsung;luch;пусто;5;5;0;113;0
+2;samsung;beluvelirtorg;пусто;0;0;0;18;0
+2;samsung;swisstime;пусто;0;0;0;170;0
+2;samsung;alltoys;пусто;0;0;0;0;0
+2;samsung;rtk;есть товары;20;19;1;598;20
+2;samsung;babylux;пусто;0;0;0;63;0
+2;samsung;isu;пусто;0;0;0;0;0
+2;samsung;tempus;пусто;0;0;0;93;0
+2;samsung;7d;пусто;6;6;0;48;6
+2;samsung;timy;пусто;0;0;0;86;0
+2;samsung;detmir;пусто;0;0;0;0;0
+2;samsung;vipbaby;пусто;24;24;0;33;24
+2;samsung;ergonomic;пусто;0;0;0;0;0
+2;samsung;mirdetstva;пусто;0;0;0;83;0
+2;samsung;towntoys;пусто;0;0;0;107;0
+2;samsung;beurerbelarus;пусто;0;0;0;184;0
+2;samsung;multimart;есть товары;60;0;60;592;60
+2;samsung;diamedicamed;пусто;0;0;0;7;0
+2;samsung;zhuzhu;пусто;20;20;0;178;6
+2;samsung;vovka;пусто;0;0;0;260;0
+2;samsung;oro;пусто;0;0;0;148;0
+2;samsung;medtehno;пусто;0;0;0;0;0
+2;samsung;medprostor;пусто;0;0;0;179;0
+2;samsung;medtehnika;пусто;0;0;0;22;0
+2;samsung;bymed;пусто;0;0;0;252;0
+2;samsung;da;пусто;0;0;0;202;0
+2;samsung;time;пусто;0;0;0;190;0
+2;samsung;audioshop;пусто;0;0;0;77;0
+2;samsung;guitarcity;пусто;0;0;0;0;0
+2;samsung;mamashop;пусто;1;1;0;621;1
+2;samsung;artshop;пусто;0;0;0;0;0
+2;samsung;hifi;есть товары;15;0;15;0;0
+2;samsung;tonometr;пусто;0;0;0;43;0
+2;samsung;klavisha;пусто;0;0;0;116;0
+2;samsung;muz;пусто;0;0;0;31;0
+2;samsung;muzforte;пусто;8;8;0;1;0
+2;samsung;musicpro;пусто;0;0;0;137;0
+2;samsung;crazysound;пусто;0;0;0;186;0
+2;samsung;globalsound;пусто;8;8;0;334;8
+2;samsung;musicmarket;пусто;2;2;0;610;2
+2;samsung;fotera;пусто;1;1;0;0;0
+2;samsung;muzshop;пусто;0;0;0;48;0
+2;samsung;pult;пусто;0;0;0;118;0
+2;samsung;sound;пусто;0;0;0;124;0
+2;samsung;audiohifi;пусто;0;0;0;0;0
+2;samsung;piano;пусто;0;0;0;53;0
+2;samsung;slavia;пусто;22;22;0;96;16
+2;samsung;fotosale;есть товары;12;11;1;29;12
+2;samsung;fotomagazin;есть товары;28;27;1;230;28
+2;samsung;sigmafoto;пусто;0;0;0;49;0
+2;samsung;interfoto;пусто;11;8;0;2;0
+2;samsung;musicshop;пусто;8;8;0;565;8
+2;samsung;technix;есть товары;30;29;1;245;30
+2;samsung;optizona;есть товары;3;1;2;39;3
+2;samsung;7meeples;ConnectionError;0;0;0;0;0
+2;samsung;muzzone;пусто;20;20;0;489;20
+2;samsung;fotomix;пусто;0;0;0;150;0
+3;IRSe;220v;есть товары;2;0;2;6;2
+4;ryzen;224;есть товары;24;0;24;263;24
+4;ryzen;4pc;есть товары;20;1;19;60;10
+4;ryzen;comp1;есть товары;32;0;11;46;31
+4;ryzen;ladybug;есть товары;12;0;12;52;12
+4;ryzen;pcmarket;есть товары;40;0;40;62;40
+4;ryzen;ram;есть товары;38;0;38;104;18
+4;ryzen;reton;есть товары;20;11;9;344;20
+4;ryzen;server;есть товары;15;0;15;125;15
+4;ryzen;uni;есть товары;20;0;20;117;20
+4;ryzen;xcore;есть товары;24;0;24;192;0
+4;ryzen;dogmacomp;есть товары;12;0;10;112;12
+5;iphone;24shop;есть товары;20;1;19;7;0
+5;iphone;a1;есть товары;20;0;20;0;0
+5;iphone;amd;есть товары;20;19;1;71;20
+5;iphone;bystore;есть товары;9;0;9;102;9
+5;iphone;deal;есть товары;57;49;8;0;0
+5;iphone;foxstore;пусто;0;0;0;2;0
+5;iphone;igadget;есть товары;48;0;48;723;48
+5;iphone;istore;пусто;20;20;0;178;20
+5;iphone;mobistock;есть товары;9;0;9;42;9
+5;iphone;mts;есть товары;81;6;75;90;81
+5;iphone;mystore;есть товары;30;11;11;114;30
+5;iphone;rulez;есть товары;20;0;20;683;19
+5;iphone;strelaonline;есть товары;20;0;20;207;20
+5;iphone;technobar;есть товары;7;0;6;0;0
+5;iphone;texnomir;есть товары;48;0;48;64;48
+5;iphone;theapple;есть товары;48;0;48;152;48
+5;iphone;ultra;есть товары;20;0;20;1091;20
+5;iphone;1k;есть товары;20;0;20;68;20
+5;iphone;21vek;есть товары;60;13;47;78;60
+5;iphone;5element;есть товары;20;0;20;24;12
+5;iphone;dns;есть товары;20;0;20;78;0
+5;iphone;mobistore;есть товары;20;0;20;20;20
+5;iphone;multimart;есть товары;2;1;1;520;2
+5;iphone;netbox;пусто;21;21;0;486;21
+5;iphone;onliner;есть товары;10;0;10;32;10
+5;iphone;ozon;есть товары;237;8;229;0;0
+5;iphone;shopby;есть товары;16;4;12;128;15
+5;iphone;silaby;есть товары;15;0;15;456;15
+5;iphone;wildberries;есть товары;100;19;81;0;0
+5;iphone;gefestshop;пусто;0;0;0;86;0
+5;iphone;holodilnik;пусто;0;0;0;38;0
+5;iphone;magazingefest;пусто;0;0;0;35;0
+5;iphone;akro;пусто;0;0;0;51;0
+5;iphone;eurotechnika;пусто;0;0;0;61;0
+5;iphone;btbu;пусто;0;0;0;84;0
+5;iphone;310;пусто;0;0;0;98;0
+5;iphone;220v;пусто;0;0;0;0;0
+5;iphone;tecno;есть товары;6;0;6;6;6
+5;iphone;teono;пусто;0;0;0;0;0
+5;iphone;bork;пусто;14;14;0;24;11
+5;iphone;600;пусто;0;0;0;7;0
+5;iphone;timeshop;есть товары;50;0;50;50;50
+5;iphone;techshop;есть товары;12;1;11;39;12
+5;iphone;newton;есть товары;30;0;30;128;30
+5;iphone;vtitechno;пусто;0;0;0;60;0
+5;iphone;delovoy;пусто;0;0;0;209;0
+5;iphone;chitatel;есть товары;2;1;1;351;2
+5;iphone;ucenenka;пусто;1;1;0;0;0
+5;iphone;marks;пусто;4;4;0;4;4
+5;iphone;techno;пусто;0;0;0;0;0
+5;iphone;manera;пусто;0;0;0;209;0
+5;iphone;miramax;пусто;20;20;0;323;20
+5;iphone;office;пусто;0;0;0;279;0
+5;iphone;penbox;пусто;0;0;0;4;0
+5;iphone;inkomservis;пусто;0;0;0;35;0
+5;iphone;syndykznaniy;пусто;0;0;0;65;0
+5;iphone;officeton;пусто;0;0;0;679;0
+5;iphone;seviar;пусто;1;1;0;1;1
+5;iphone;areada;пусто;0;0;0;17;0
+5;iphone;store44;пусто;0;0;0;46;0
+5;iphone;elswi;пусто;0;0;0;0;0
+5;iphone;dveritut;пусто;0;0;0;0;0
+5;iphone;officemag;пусто;0;0;0;125;0
+5;iphone;veryby;пусто;0;0;0;276;0
+5;iphone;bildshop;пусто;1;1;0;10;0
+5;iphone;officetonmarket;пусто;2;2;0;673;2
+5;iphone;centrpol;пусто;0;0;0;1155;0
+5;iphone;instrument;пусто;0;0;0;0;0
+5;iphone;keramin;пусто;0;0;0;0;0
+5;iphone;gost;есть товары;4;1;3;7;4
+5;iphone;marketsveta;пусто;1;1;0;1;1
+5;iphone;brestonline;ConnectionError;0;0;0;0;0
+5;iphone;tehnozorka;есть товары;15;0;15;45;15
+5;iphone;mmg;пусто;30;30;0;351;30
+5;iphone;laminado;пусто;0;0;0;76;0
+5;iphone;oma;пусто;6;6;0;60;0
+5;iphone;newdesign;пусто;0;0;0;0;0
+5;iphone;redtool;пусто;0;0;0;209;0
+5;iphone;santime;пусто;0;0;0;0;0
+5;iphone;poolstore;пусто;0;0;0;114;0
+5;iphone;profdoors;пусто;0;0;0;0;0
+5;iphone;laminate;пусто;0;0;0;29;0
+5;iphone;homelight;пусто;0;0;0;0;0
+5;iphone;stroimaterial;ConnectionError;0;0;0;0;0
+5;iphone;belkniga;есть товары;5;4;1;198;5
+5;iphone;svetilnik;пусто;0;0;0;0;0
+5;iphone;santehnikaplus;пусто;0;0;0;0;0
+5;iphone;sdelaipokupki;пусто;0;0;0;29;0
+5;iphone;smartlamp;пусто;0;0;0;0;0
+5;iphone;svetstudio;пусто;0;0;0;0;0
+5;iphone;toras;пусто;0;0;0;0;0
+5;iphone;sfera;пусто;15;15;0;15;15
+5;iphone;tehnomir;пусто;12;12;0;287;11
+5;iphone;megaliner;пусто;2;2;0;190;2
+5;iphone;stroybaza;пусто;0;0;0;345;0
+5;iphone;santehall;пусто;0;0;0;122;0
+5;iphone;zasvetom;SSLError;0;0;0;0;0
+5;iphone;toolsbox;пусто;0;0;0;67;0
+5;iphone;vodopad;пусто;0;0;0;72;0
+5;iphone;vanstrong;пусто;0;0;0;0;0
+5;iphone;thedoors;пусто;1;1;0;119;1
+5;iphone;stmg;пусто;0;0;0;194;0
+5;iphone;100nout;есть товары;15;3;12;82;15
+5;iphone;vityaztools;пусто;0;0;0;14;0
+5;iphone;estet;пусто;0;0;0;66;0
+5;iphone;4pc;пусто;0;0;0;46;0
+5;iphone;asusshop;есть товары;29;8;12;117;29
+5;iphone;yoo;пусто;0;0;0;227;0
+5;iphone;cooler;пусто;2;2;0;65;2
+5;iphone;totaltools;пусто;0;0;0;395;0
+5;iphone;dogmacomp;пусто;1;1;0;101;1
+5;iphone;belm;пусто;0;0;0;59;0
+5;iphone;ebrest;пусто;1;1;0;139;1
+5;iphone;224;есть товары;9;0;9;247;9
+5;iphone;3db;пусто;0;0;0;0;0
+5;iphone;impulsetrade;есть товары;20;0;20;103;20
+5;iphone;e2;пусто;0;0;0;174;0
+5;iphone;gtx;пусто;20;20;0;415;20
+5;iphone;ladybug;пусто;0;0;0;40;0
+5;iphone;byki;пусто;0;0;0;0;0
+5;iphone;pcmarket;пусто;0;0;0;17;0
+5;iphone;mi;пусто;141;141;0;237;129
+5;iphone;mypc;пусто;20;20;0;107;20
+5;iphone;itmarket;пусто;6;6;0;219;6
+5;iphone;ram;пусто;3;3;0;89;3
+5;iphone;life;есть товары;44;0;12;26;0
+5;iphone;nbparts;есть товары;20;0;20;484;20
+5;iphone;toptech;HTTPError;0;0;0;1;0
+5;iphone;server;пусто;0;0;0;107;0
+5;iphone;uni;пусто;3;3;0;102;3
+5;iphone;reton;пусто;20;20;0;344;20
+5;iphone;mwi;пусто;0;0;0;0;0
+5;iphone;xcore;есть товары;24;0;24;191;0
+5;iphone;masterdom;есть товары;10;0;10;48;10
+5;iphone;akshome;пусто;0;0;0;0;0
+5;iphone;ttech;пусто;0;0;0;57;0
+5;iphone;belmebel;пусто;0;0;0;0;0
+5;iphone;askona;пусто;0;0;0;0;0
+5;iphone;ami;пусто;0;0;0;69;0
+5;iphone;aksamit;пусто;0;0;0;137;0
+5;iphone;tehnobars;есть товары;45;18;27;632;45
+5;iphone;mirpk;пусто;7;7;0;575;0
+5;iphone;xistore;есть товары;20;0;20;118;20
+5;iphone;comp1;есть товары;32;2;30;46;32
+5;iphone;kushetkahome;пусто;80;80;0;86;74
+5;iphone;mebio;пусто;0;0;0;0;0
+5;iphone;mebelblizko;пусто;0;0;0;1;0
+5;iphone;mersi;пусто;0;0;0;152;0
+5;iphone;pinskdrev;пусто;0;0;0;0;0
+5;iphone;molodechnomebel;пусто;0;0;0;0;0
+5;iphone;gomeldrev;пусто;0;0;0;113;0
+5;iphone;zmfshop;пусто;0;0;0;66;0
+5;iphone;belconsole;пусто;0;0;0;0;0
+5;iphone;digitalhouse;пусто;1;1;0;0;0
+5;iphone;matras;пусто;0;0;0;33;0
+5;iphone;radiomarket;пусто;24;24;0;940;24
+5;iphone;mystar;пусто;0;0;0;96;0
+5;iphone;gamepark;пусто;0;0;0;0;0
+5;iphone;gamestore;пусто;1;1;0;146;1
+5;iphone;4play;пусто;1;1;0;56;1
+5;iphone;znaemigraem;пусто;0;0;0;261;0
+5;iphone;hobbygames;пусто;3;3;0;58;3
+5;iphone;ichiba;пусто;0;0;0;0;0
+5;iphone;ashop;пусто;9;9;0;219;9
+5;iphone;mismebel;пусто;0;0;0;0;0
+5;iphone;magicgames;пусто;0;0;0;0;0
+5;iphone;oz;пусто;4;4;0;7;4
+5;iphone;mydevice;пусто;0;0;0;163;0
+5;iphone;prozakaz;есть товары;50;0;50;269;50
+5;iphone;luch;пусто;0;0;0;108;0
+5;iphone;septaria;пусто;0;0;0;0;0
+5;iphone;kramba;есть товары;6;1;5;152;0
+5;iphone;igromaster;пусто;20;19;0;286;20
+5;iphone;goldkapriz;пусто;0;0;0;78;0
+5;iphone;swisstime;пусто;0;0;0;170;0
+5;iphone;beluvelirtorg;пусто;0;0;0;18;0
+5;iphone;tempus;пусто;0;0;0;93;0
+5;iphone;rtk;есть товары;20;18;2;598;20
+5;iphone;7meeples;пусто;165;165;0;47;0
+5;iphone;alltoys;пусто;0;0;0;0;0
+5;iphone;kseon;ConnectTimeout;0;0;0;0;0
+5;iphone;babylux;пусто;0;0;0;63;0
+5;iphone;detmir;пусто;0;0;0;0;0
+5;iphone;time;пусто;0;0;0;190;0
+5;iphone;7d;пусто;6;6;0;48;6
+5;iphone;ergonomic;пусто;0;0;0;0;0
+5;iphone;towntoys;пусто;0;0;0;107;0
+5;iphone;vipbaby;пусто;24;24;0;33;24
+5;iphone;vovka;пусто;0;0;0;260;0
+5;iphone;4mobile;пусто;16;16;0;426;16
+5;iphone;zhuzhu;пусто;20;20;0;178;6
+5;iphone;slavia;пусто;22;22;0;96;16
+5;iphone;diamedicamed;пусто;0;0;0;7;0
+5;iphone;beurerbelarus;пусто;1;1;0;187;1
+5;iphone;da;пусто;0;0;0;202;0
+5;iphone;mamashop;пусто;2;2;0;622;2
+5;iphone;bymed;пусто;1;1;0;253;1
+5;iphone;mirdetstva;пусто;0;0;0;83;0
+5;iphone;medprostor;пусто;0;0;0;179;0
+5;iphone;medtehno;пусто;0;0;0;0;0
+5;iphone;medtehnika;пусто;0;0;0;22;0
+5;iphone;audioshop;пусто;0;0;0;77;0
+5;iphone;guitarcity;пусто;0;0;0;0;0
+5;iphone;crazysound;пусто;0;0;0;186;0
+5;iphone;globalsound;пусто;30;30;0;387;30
+5;iphone;hifi;пусто;0;0;0;0;0
+5;iphone;audiohifi;пусто;0;0;0;0;0
+5;iphone;klavisha;пусто;3;3;0;119;3
+5;iphone;tonometr;пусто;0;0;0;43;0
+5;iphone;vsedivany;пусто;2441;2441;0;2792;2293
+5;iphone;musicpro;пусто;12;12;0;160;12
+5;iphone;muz;пусто;24;24;0;56;24
+5;iphone;artshop;пусто;0;0;0;0;0
+5;iphone;musicmarket;пусто;24;24;0;641;24
+5;iphone;muzforte;пусто;8;8;0;1;0
+5;iphone;muzshop;пусто;0;0;0;48;0
+5;iphone;pult;пусто;3;3;0;134;3
+5;iphone;piano;пусто;4;4;0;57;4
+5;iphone;fotera;пусто;5;5;0;0;0
+5;iphone;sound;пусто;9;9;0;149;9
+5;iphone;fotomagazin;пусто;28;28;0;229;28
+5;iphone;naskidke;пусто;0;0;0;102;0
+5;iphone;sigmafoto;пусто;0;0;0;49;0
+5;iphone;fotosale;есть товары;13;7;6;30;13
+5;iphone;optizona;пусто;0;0;0;30;0
+5;iphone;isu;пусто;0;0;0;0;0
+5;iphone;interfoto;есть товары;20;18;2;3;0
+5;iphone;technix;пусто;20;20;0;235;20
+5;iphone;fotomix;пусто;6;6;0;158;6
+5;iphone;muzzone;пусто;20;20;0;489;20
+5;iphone;musicshop;пусто;20;20;0;577;20
+5;iphone;timy;пусто;0;0;0;86;0
+5;iphone;oro;пусто;0;0;0;148;0
+5;iphone;stylegold;пусто;536;536;0;0;0
+6;Mitsubishi;310;есть товары;4;0;2;103;4
+7;Bambu;3db;есть товары;24;10;13;42;20
+8;xiaomi;4mobile;есть товары;16;0;16;426;16
+8;xiaomi;teono;пусто;0;0;0;0;0
+8;xiaomi;foxstore;есть товары;7;0;7;21;0
+8;xiaomi;mi;есть товары;12;0;12;120;12
+8;xiaomi;miramax;есть товары;20;8;12;322;19
+8;xiaomi;multimart;есть товары;60;0;60;593;60
+8;xiaomi;xistore;есть товары;20;0;20;118;20
+9;playstation;4play;есть товары;20;17;2;80;20
+9;playstation;belconsole;есть товары;5;0;5;11;5
+9;playstation;gamepark;есть товары;12;0;12;40;12
+9;playstation;gamestore;есть товары;81;21;60;226;81
+9;playstation;mydevice;есть товары;15;1;14;169;15
+10;Jura;600;есть товары;17;0;5;30;0
+11;Cybex;7d;есть товары;36;9;27;79;30
+12;коляска;7d;есть товары;36;7;29;79;31
+12;коляска;zhuzhu;есть товары;12;0;12;171;0
+12;коляска;babylux;есть товары;60;1;59;123;60
+13;котята;7meeples;есть товары;165;162;3;47;0
+13;котята;znaemigraem;есть товары;11;3;7;274;11
+14;akpo;akro;есть товары;100;52;48;152;100
+15;диван;aksamit;есть товары;18;0;18;157;18
+15;диван;ami;есть товары;4;1;3;73;0
+15;диван;belmebel;есть товары;100;0;100;81;1
+15;диван;pinskdrev;есть товары;24;0;24;28;24
+15;диван;vsedivany;есть товары;2441;439;2002;2792;2293
+15;диван;kramba;есть товары;12;0;12;155;0
+15;диван;kushetkahome;есть товары;80;27;53;86;74
+15;диван;mebelblizko;есть товары;20;0;20;1;0
+15;диван;mebio;есть товары;5;0;5;0;0
+15;диван;mersi;есть товары;30;29;1;207;30
+15;диван;zmfshop;есть товары;8;0;8;83;8
+16;стул;akshome;есть товары;5;2;3;11;0
+17;lego;alltoys;есть товары;10;0;10;10;0
+17;lego;towntoys;пусто;14;14;0;121;14
+17;lego;detmir;есть товары;25;0;25;32;25
+18;плитка;areada;есть товары;3;1;2;20;3
+18;плитка;keramin;есть товары;20;0;20;38;20
+18;плитка;sdelaipokupki;есть товары;3;0;3;31;3
+19;гитара;artshop;есть товары;20;2;18;0;0
+19;гитара;crazysound;есть товары;24;0;24;211;24
+19;гитара;guitarcity;есть товары;5;0;5;5;5
+19;гитара;musicmarket;есть товары;24;9;15;653;24
+19;гитара;musicpro;есть товары;16;7;9;166;16
+19;гитара;muz;есть товары;24;0;24;56;24
+19;гитара;muzforte;есть товары;8;0;8;0;0
+19;гитара;muzshop;есть товары;50;0;50;99;50
+19;гитара;muzzone;есть товары;20;0;20;489;20
+20;маска;ashop;есть товары;8;0;7;219;8
+21;фен;ashop;есть товары;9;8;1;219;9
+21;фен;multimart;есть товары;60;0;60;590;60
+22;матрас;askona;есть товары;20;0;20;26;20
+22;матрас;matras;есть товары;24;0;24;59;24
+23;ROG Strix;asusshop;есть товары;47;0;23;135;47
+24;denon;audiohifi;пусто;0;0;0;0;0
+25;yamaha;audiohifi;пусто;0;0;0;0;0
+25;yamaha;globalsound;есть товары;30;0;30;385;30
+25;yamaha;guitarcity;есть товары;5;0;5;5;5
+25;yamaha;hifi;есть товары;16;0;16;0;0
+25;yamaha;klavisha;есть товары;7;0;7;123;7
+25;yamaha;musicmarket;есть товары;24;0;24;639;24
+25;yamaha;musicpro;есть товары;16;0;16;166;16
+25;yamaha;muz;есть товары;24;0;24;56;24
+25;yamaha;muzforte;есть товары;8;0;8;0;0
+25;yamaha;muzshop;есть товары;3;0;3;52;3
+25;yamaha;muzzone;есть товары;20;1;19;489;20
+25;yamaha;piano;есть товары;200;0;200;250;197
+25;yamaha;pult;есть товары;15;0;15;150;15
+25;yamaha;artshop;есть товары;16;6;10;1;0
+26;кабель;audiohifi;пусто;0;0;0;0;0
+26;кабель;radiomarket;есть товары;24;19;5;0;0
+26;кабель;sound;есть товары;48;1;47;202;48
+26;кабель;oma;есть товары;24;8;16;70;0
+27;Electronics;audiohifi;есть товары;3;0;3;25;3
+28;kef;audioshop;есть товары;15;0;15;92;15
+29;cybex;babylux;есть товары;60;2;58;123;60
+30;Пушкин;belkniga;есть товары;100;45;55;286;77
+30;Пушкин;oz;есть товары;4;0;4;7;4
+30;Пушкин;chitatel;есть товары;51;6;45;393;43
+31;ноутбук;belm;есть товары;10;0;10;59;10
+31;ноутбук;kseon;ConnectTimeout;0;0;0;0;0
+32;кольцо;beluvelirtorg;есть товары;500;0;500;519;500
+32;кольцо;goldkapriz;есть товары;39;0;39;74;1
+32;кольцо;oro;есть товары;30;0;30;282;24
+32;кольцо;septaria;есть товары;24;0;24;12;12
+32;кольцо;slavia;есть товары;30;0;30;95;7
+32;кольцо;stylegold;есть товары;536;322;214;0;0
+33;BM;beurerbelarus;есть товары;20;5;15;209;20
+34;штукатурка;bildshop;есть товары;3;0;3;10;0
+35;V810;bork;есть товары;5;4;1;11;5
+36;Bosch;brestonline;есть товары;24;0;24;0;0
+36;Bosch;naskidke;пусто;0;0;0;107;0
+36;Bosch;newton;есть товары;30;0;30;940;30
+36;Bosch;tecno;есть товары;50;0;50;50;50
+36;Bosch;ucenenka;есть товары;7;0;7;0;0
+36;Bosch;rtk;есть товары;20;1;19;597;19
+36;Bosch;teono;есть товары;3;0;3;3;3
+36;Bosch;timeshop;есть товары;48;0;48;48;48
+37;bosch;btbu;есть товары;16;0;16;97;13
+37;bosch;instrument;есть товары;20;0;20;0;0
+37;bosch;mmg;есть товары;30;5;25;351;30
+37;bosch;eurotechnika;есть товары;60;3;21;147;60
+37;bosch;gost;есть товары;24;0;24;40;24
+37;bosch;masterdom;есть товары;20;0;20;58;20
+38;HP;byki;есть товары;3;0;3;27;3
+39;mobilerapid;bymed;есть товары;1;0;1;253;1
+40;дуб;centrpol;есть товары;600;51;549;1180;0
+40;дуб;estet;пусто;8;8;0;77;8
+41;тетрадь;chitatel;есть товары;51;8;43;398;48
+41;тетрадь;syndykznaniy;есть товары;12;0;12;77;12
+42;Компьютер;cooler;есть товары;2;0;2;65;2
+43;jbl;crazysound;есть товары;3;1;2;191;3
+44;тонометр;da;есть товары;20;7;13;249;20
+44;тонометр;medprostor;есть товары;20;4;14;240;20
+44;тонометр;medtehno;есть товары;3;0;1;0;0
+45;степлер;delovoy;есть товары;50;0;50;295;49
+45;степлер;manera;есть товары;27;6;21;235;26
+45;степлер;office;есть товары;32;14;18;316;31
+45;степлер;officemag;есть товары;32;13;19;159;32
+45;степлер;officetonmarket;есть товары;24;13;11;697;24
+45;степлер;inkomservis;есть товары;24;20;4;64;24
+46;ручка;delovoy;есть товары;50;0;50;306;48
+46;ручка;officeton;есть товары;51;1;50;720;24
+46;ручка;thedoors;есть товары;48;4;44;166;48
+46;ручка;dveritut;есть товары;24;0;24;41;8
+46;ручка;veryby;есть товары;188;27;161;463;187
+47;карандаш;delovoy;есть товары;50;0;50;293;49
+47;карандаш;marks;пусто;8;8;0;8;8
+48;кукла;detmir;есть товары;25;0;25;39;25
+48;кукла;mirdetstva;есть товары;30;1;29;118;30
+48;кукла;alltoys;есть товары;10;1;9;10;0
+48;кукла;vovka;есть товары;20;4;14;299;20
+49;медицинский;diamedicamed;есть товары;1;0;1;9;1
+50;PlayStation;digitalhouse;пусто;5;5;0;0;0
+51;Samsung Galaxy;dns;есть товары;20;0;20;79;0
+51;Samsung Galaxy;life;есть товары;89;1;12;140;77
+52;БУ Компьютер RYZEN 3 1200/8Gb/240Gb/RX570 8Gb/600W;dogmacomp;пусто;0;0;0;99;0
+53;дверь;dveritut;есть товары;24;1;23;39;24
+53;дверь;profdoors;есть товары;24;0;24;96;24
+54;Ryzen;e2;есть товары;22;0;22;221;22
+54;Ryzen;gtx;есть товары;20;10;10;415;20
+54;Ryzen;impulsetrade;есть товары;15;0;15;112;15
+54;Ryzen;amd;есть товары;20;0;20;71;20
+55;canon;ebrest;пусто;7;7;0;145;7
+55;canon;interfoto;есть товары;20;0;19;3;0
+55;canon;optizona;есть товары;30;25;5;67;30
+55;canon;technix;есть товары;30;16;14;245;30
+55;canon;fotomagazin;есть товары;28;2;26;229;28
+55;canon;fotomix;есть товары;50;4;46;203;50
+55;canon;fotosale;есть товары;24;22;2;64;23
+55;canon;sigmafoto;есть товары;6;0;2;57;6
+56;розетка;elswi;есть товары;40;0;40;90;40
+57;кресло;ergonomic;пусто;9;9;0;163;9
+57;кресло;kramba;есть товары;1;0;1;138;0
+57;кресло;kushetkahome;есть товары;80;76;4;86;74
+57;кресло;vsedivany;есть товары;2441;2334;107;0;0
+58;ламинат;estet;есть товары;8;0;8;76;8
+58;ламинат;laminado;есть товары;20;0;20;97;20
+58;ламинат;laminate;есть товары;20;0;20;78;20
+58;ламинат;sdelaipokupki;есть товары;15;0;15;71;15
+58;ламинат;yoo;есть товары;12;0;12;239;12
+59;Индукционная панель Bosch PIB375FB1E;eurotechnika;есть товары;1;0;1;73;1
+60;Sony Alpha;fotera;есть товары;5;4;1;0;0
+61;Sony;fotomagazin;есть товары;28;5;23;229;28
+61;Sony;technix;есть товары;30;17;13;245;30
+62;Адаптер Canon Mount Adapter EF-EOS R;fotomix;есть товары;1;0;1;153;1
+63;sony;fotosale;есть товары;24;21;3;74;23
+63;sony;interfoto;есть товары;20;1;18;4;0
+63;sony;optizona;есть товары;24;23;1;67;24
+64;6100;gefestshop;есть товары;71;38;19;157;71
+64;6100;magazingefest;есть товары;20;3;13;55;20
+65;кровать;gomeldrev;есть товары;21;5;16;135;21
+65;кровать;mebelblizko;есть товары;20;0;20;1;0
+65;кровать;mebio;есть товары;5;0;5;0;0
+65;кровать;mismebel;есть товары;4;1;3;4;4
+65;кровать;molodechnomebel;есть товары;24;0;24;78;24
+65;кровать;mystar;есть товары;13;0;13;110;13
+65;кровать;zmfshop;есть товары;8;0;8;83;8
+65;кровать;aksamit;есть товары;18;0;18;157;18
+65;кровать;ami;есть товары;37;0;37;106;0
+65;кровать;belmebel;есть товары;27;0;27;24;2
+65;кровать;pinskdrev;есть товары;24;0;24;29;24
+66;milwaukee;gost;есть товары;24;3;21;46;24
+66;milwaukee;redtool;есть товары;24;5;18;273;24
+67;Манчкин;hobbygames;есть товары;20;1;19;79;20
+68;ATLANT;holodilnik;есть товары;20;0;20;58;20
+69;люстра;homelight;есть товары;24;0;24;185;24
+69;люстра;smartlamp;есть товары;24;0;24;334;24
+69;люстра;svetilnik;есть товары;20;1;19;112;20
+69;люстра;svetstudio;есть товары;12;0;12;0;0
+69;люстра;zasvetom;есть товары;40;6;34;87;40
+69;люстра;marketsveta;есть товары;6;0;6;6;6
+70;платье;ichiba;есть товары;3;2;1;3;3
+71;монополия;igromaster;есть товары;20;0;10;289;20
+72;бумага;inkomservis;есть товары;24;1;23;83;24
+72;бумага;veryby;есть товары;87;48;39;365;87
+72;бумага;delovoy;есть товары;50;0;50;288;50
+72;бумага;manera;есть товары;90;7;83;299;89
+72;бумага;office;есть товары;27;0;27;312;26
+72;бумага;officemag;есть товары;32;7;25;159;32
+72;бумага;officeton;есть товары;33;0;33;726;20
+72;бумага;officetonmarket;есть товары;24;13;11;697;24
+73;игра;isu;есть товары;50;5;45;0;0
+73;игра;seviar;пусто;15;15;0;15;15
+73;игра;vovka;есть товары;20;14;6;318;20
+73;игра;znaemigraem;есть товары;60;15;45;325;60
+74;ASUS;itmarket;есть товары;12;4;8;246;12
+74;ASUS;kseon;ConnectTimeout;0;0;0;0;0
+74;ASUS;mypc;есть товары;20;0;20;107;20
+74;ASUS;techshop;есть товары;12;0;12;39;12
+75;hp;kseon;ConnectTimeout;0;0;0;0;0
+76;iPhone 16;life;есть товары;49;31;9;19;0
+77;механика;luch;есть товары;8;0;8;116;0
+78;PS5;magicgames;есть товары;16;0;16;25;14
+79;Nintendo;magicgames;есть товары;13;6;7;33;13
+80;шампунь;mamashop;есть товары;20;1;19;642;20
+80;шампунь;ashop;есть товары;5;1;1;215;5
+81;бра;marketsveta;есть товары;5;0;5;5;5
+81;бра;homelight;есть товары;24;7;17;188;24
+81;бра;newdesign;пусто;6;6;0;44;6
+81;бра;smartlamp;есть товары;24;0;24;283;24
+81;бра;svetstudio;есть товары;2;0;2;0;0
+81;бра;zasvetom;есть товары;40;5;35;0;0
+82;Коробка;marks;есть товары;5;3;2;5;5
+83;Холодильник Bosch Serie 4 KGN39VLEB;masterdom;есть товары;1;0;1;39;1
+84;Action Classic;matras;есть товары;6;0;6;41;6
+85;prolife;medprostor;есть товары;20;4;14;233;20
+86;СолаВита;medtehnika;есть товары;2;0;1;23;1
+87;ходунки;medtehno;есть товары;3;0;3;0;0
+88;шуруповерт;megaliner;есть товары;20;0;20;211;20
+88;шуруповерт;totaltools;есть товары;16;0;16;410;4
+88;шуруповерт;redtool;есть товары;24;5;19;292;24
+88;шуруповерт;sfera;есть товары;15;12;3;15;15
+88;шуруповерт;vityaztools;есть товары;21;0;21;36;21
+89;тахта;mersi;есть товары;30;29;1;196;30
+90;Смартфон Xiaomi 18 Pro;mi;есть товары;2;0;2;108;2
+91;Очиститель воздуха Xiaomi Mi Smart Air Purifier 4 Lite, белый CN;miramax;есть товары;2;0;2;305;2
+92;apple;miramax;есть товары;20;17;1;323;20
+93;G.Skill;mirpk;есть товары;32;0;32;580;0
+94;Apple iPhone 18 Pro Max eSim 1TB;mobistore;есть товары;1;0;1;1;1
+95;Samsung;multimart;есть товары;60;0;60;592;60
+95;Samsung;prozakaz;есть товары;50;14;36;269;50
+95;Samsung;rtk;есть товары;20;19;1;598;20
+95;Samsung;tehnozorka;есть товары;11;0;11;65;11
+95;Samsung;teono;пусто;0;0;0;0;0
+95;Samsung;timeshop;есть товары;50;15;35;50;50
+95;Samsung;a1;есть товары;20;0;20;0;0
+95;Samsung;brestonline;есть товары;24;0;24;0;0
+95;Samsung;naskidke;есть товары;19;0;19;116;11
+95;Samsung;rulez;есть товары;20;0;20;683;20
+95;Samsung;tecno;есть товары;50;3;47;50;50
+95;Samsung;toptech;HTTPError;0;0;0;1;0
+95;Samsung;ucenenka;есть товары;4;0;4;0;0
+96;Yamaha;musicshop;есть товары;20;2;18;577;20
+97;bambu;mwi;есть товары;24;2;22;207;20
+98;пылесос;naskidke;есть товары;95;0;94;163;44
+99;"Lenovo A5000. Тач скрин 7"", Black";nbparts;есть товары;1;0;1;453;1
+100;Xiaomi;netbox;есть товары;24;0;24;488;24
+100;Xiaomi;toptech;HTTPError;0;0;0;1;0
+101;Накладка;newdesign;есть товары;24;0;24;90;24
+102;краска;oma;есть товары;24;0;24;70;0
+102;краска;stroimaterial;ConnectionError;0;0;0;0;0
+103;staedtler;penbox;есть товары;16;2;6;14;10
+104;bestway;poolstore;есть товары;14;6;3;122;10
+105;Grohe;santehall;есть товары;20;2;18;143;20
+106;смеситель;santehnikaplus;есть товары;24;0;24;188;23
+106;смеситель;santime;есть товары;24;0;24;24;24
+106;смеситель;toras;есть товары;24;0;24;407;24
+107;дрель;sfera;есть товары;15;11;4;15;15
+107;дрель;vityaztools;есть товары;9;0;9;24;9
+107;дрель;totaltools;есть товары;16;0;16;410;12
+108;sigma;sigmafoto;есть товары;16;0;16;67;16
+109;цемент;stmg;есть товары;10;8;2;204;10
+109;цемент;stroimaterial;ConnectionError;0;0;0;0;0
+109;цемент;stroybaza;есть товары;48;46;2;346;1
+109;цемент;bildshop;есть товары;3;2;1;10;0
+110;літаратурныя;store44;есть товары;1;0;1;48;1
+111;кирпич;stroimaterial;ConnectionError;0;0;0;0;0
+112;tissot;swisstime;есть товары;20;0;20;187;0
+112;tissot;tempus;есть товары;58;0;18;142;0
+113;TECHNO;techno;есть товары;24;0;24;788;23
+114;Холодильник;techshop;есть товары;12;0;12;39;12
+115;ippon;tehnobars;есть товары;45;25;20;606;45
+116;Indesit;tehnomir;есть товары;24;12;12;335;24
+117;casio;tempus;есть товары;63;0;63;116;0
+117;casio;time;есть товары;24;0;24;216;24
+117;casio;timy;есть товары;20;0;20;124;0
+117;casio;klavisha;есть товары;11;0;11;127;11
+117;casio;piano;есть товары;93;2;91;145;92
+118;LG;teono;пусто;0;0;0;0;0
+119;аэрогриль;teono;пусто;0;0;0;0;0
+120;omron;tonometr;есть товары;10;0;8;54;10
+120;omron;da;есть товары;20;10;10;246;20
+121;сверло;toolsbox;есть товары;24;0;12;117;0
+122;valfex;vanstrong;есть товары;24;5;18;91;2
+123;relax;vipbaby;есть товары;24;22;2;33;24
+124;ванна;vodopad;есть товары;30;0;30;124;30
+124;ванна;santehnikaplus;есть товары;24;0;24;125;22
+124;ванна;toras;есть товары;24;0;24;78;7
+125;dexp;vtitechno;есть товары;14;0;14;74;14
+126;Dell;100nout;есть товары;15;0;15;97;7
+127;LWR98165NXE;220v;есть товары;1;0;1;12;1
+128;Процессор AMD Ryzen 5 5600;224;есть товары;4;3;1;242;4
+129;Телефон Apple iPhone 17 Pro 256GB (глубокий синий);24shop;есть товары;2;0;2;5;0
+130;Lossnay;310;есть товары;3;0;2;102;3
+131;Creality;3db;есть товары;24;12;10;54;23
+131;Creality;mwi;пусто;2;2;0;12;2
+132;Xiaomi Зубная нить D1, 50 штук, фиолетовый;4mobile;есть товары;1;0;1;411;1
+133;Core i5;4pc;есть товары;20;10;10;65;15
+133;Core i5;ram;есть товары;40;0;40;93;7
+134;Sony PlayStation 5 DualSense Ice;4play;есть товары;1;0;1;56;1
+135;DeLonghi;600;есть товары;14;1;2;31;0
+136;Doona;7d;есть товары;19;7;12;63;15
+137;автокресло;7d;есть товары;36;11;25;79;31
+138;королевы;7meeples;есть товары;165;164;1;0;0
+139;Вытяжка AKPO Classic 50 WK-4 ECO (белая) white;akro;есть товары;1;0;1;53;1
+140;стол;akshome;есть товары;5;1;4;11;0
+140;стол;ergonomic;пусто;5;5;0;63;5
+140;стол;gomeldrev;есть товары;36;20;16;150;36
+140;стол;molodechnomebel;есть товары;24;2;22;90;24
+141;забор;areada;есть товары;6;2;3;23;6
+142;блендер;ashop;есть товары;1;0;1;211;1
+143;подушка;askona;есть товары;20;1;19;25;20
+144;Vivobook;asusshop;есть товары;48;0;19;138;48
+145;dali;audiohifi;пусто;0;0;0;0;0
+146;акустика;audiohifi;пусто;0;0;0;0;0
+146;акустика;sound;есть товары;48;9;32;194;48
+147;Chord;audiohifi;есть товары;3;0;3;25;3
+148;Focal;audiohifi;есть товары;24;0;24;118;24
+149;ventura;audioshop;есть товары;2;0;2;79;2
+150;xbox;belconsole;есть товары;5;0;5;11;5
+150;xbox;digitalhouse;есть товары;5;4;1;0;0
+150;xbox;gamestore;есть товары;150;6;144;294;149
+151;Гарри Поттер;belkniga;есть товары;89;43;46;318;85
+152;Gigabyte;belm;есть товары;4;0;4;59;4
+153;серьги;beluvelirtorg;есть товары;500;0;500;519;500
+153;серьги;goldkapriz;есть товары;39;4;35;78;0
+153;серьги;oro;есть товары;30;0;30;287;22
+153;серьги;septaria;есть товары;24;0;24;14;14
+153;серьги;slavia;есть товары;30;0;30;90;5
+153;серьги;stylegold;есть товары;536;446;90;0;0
+153;серьги;time;есть товары;24;1;23;217;24
+154;BF;beurerbelarus;есть товары;20;0;19;210;20
+155;V852;bork;есть товары;1;0;1;2;1
+156;Bosch WFC 1600;btbu;есть товары;2;0;2;85;1
+157;щиток;bymed;есть товары;3;1;1;265;3
+158;Apple iPhone 17 Pro Max 256GB оранжевый eSIM;bystore;есть товары;1;0;1;94;1
+159;tarkett;centrpol;есть товары;301;50;251;1191;0
+159;tarkett;laminado;есть товары;20;0;20;97;20
+159;tarkett;laminate;есть товары;20;0;20;87;20
+160;Процессор AMD Ryzen 3 Pro 4355G oem;comp1;пусто;1;0;0;14;1
+161;Carbide;cooler;есть товары;2;1;1;65;2
+162;Оснастка для телефонного бампера iPhone 5/5S;deal;есть товары;4;3;1;0;0
+163;папка;delovoy;есть товары;50;0;50;275;47
+164;клей;diamedicamed;есть товары;1;0;1;9;1
+165;intel;dogmacomp;есть товары;12;0;9;112;12
+166;Asus;e2;есть товары;22;0;22;219;22
+166;Asus;impulsetrade;есть товары;6;0;6;93;6
+166;Asus;prozakaz;есть товары;50;0;50;269;50
+167;картридж;ebrest;есть товары;14;0;14;152;14
+168;провод;elswi;есть товары;40;0;40;46;40
+169;Tulesna;estet;есть товары;8;0;8;76;8
+170;Canon EOS;fotera;есть товары;48;4;44;0;0
+171;Игровая приставка Sony PlayStation 5 PRO (2 ревизия, без дисковода, 2 геймпада);gamepark;есть товары;1;0;1;6;1
+172;6500;gefestshop;есть товары;38;19;9;124;38
+172;6500;magazingefest;есть товары;20;1;17;55;20
+173;shure;globalsound;есть товары;30;0;30;378;30
+174;Intel;gtx;есть товары;20;5;15;415;20
+175;Yamaha A-S;hifi;пусто;15;15;0;0;0
+176;Каркассон;hobbygames;есть товары;20;1;19;84;20
+177;Торговый холодильник Atlant ХТ 1002;holodilnik;есть товары;1;0;1;39;1
+178;футболка;ichiba;есть товары;24;10;14;24;24
+179;Apple iPhone 17 Pro Max 1Tb Deep Blue;igadget;есть товары;1;0;1;671;1
+180;манчкин;igromaster;есть товары;20;0;20;290;20
+181;makita;instrument;есть товары;20;2;18;0;0
+181;makita;megaliner;есть товары;20;0;20;233;20
+182;IPHONE AIR TRANSPARENT;istore;пусто;3;3;0;161;3
+183;пазл;isu;есть товары;50;1;49;0;0
+184;Kingston;itmarket;есть товары;12;0;12;229;12
+185;унитаз;keramin;есть товары;20;0;20;24;20
+186;lenovo;kseon;ConnectTimeout;0;0;0;0;0
+186;lenovo;nbparts;есть товары;20;14;6;501;20
+187;Процессор AMD Ryzen 5 4500;ladybug;есть товары;1;0;1;41;1
+188;Casual;luch;есть товары;9;0;9;117;0
+189;Геймпад DualSense (PS5) 007 First Light;magicgames;пусто;0;0;0;0;0
+190;крем;mamashop;есть товары;20;11;9;642;20
+191;галоингалятор;medtehnika;есть товары;4;0;2;24;2
+192;робот;miramax;есть товары;20;2;18;323;20
+193;Hasbro;mirdetstva;есть товары;30;1;29;115;30
+194;DDR IV 16Gb KiTof2 PC-32000 4000MHz G.Skill Trident Z RGB (F4-4000C18D-16GTZRB) CL18;mirpk;есть товары;1;0;1;569;0
+195;шкаф;mismebel;есть товары;4;0;4;4;4
+196;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch GBA 12В (12В/3 Ah);mmg;есть товары;1;0;1;322;1
+197;Apple iPhone 13 Pro 128GB Sierra Blue, Model A2638, Не Китайский Реф!;mobistock;пусто;0;0;0;32;0
+198;телевизор;multimart;есть товары;60;0;60;591;60
+198;телевизор;teono;пусто;0;0;0;0;0
+199;Roland;musicshop;есть товары;20;0;20;577;20
+200;Xbox;mydevice;есть товары;15;0;12;169;15
+201;Wi-Fi система ASUS ZenWiFi BT10 2xAP (2 шт., белый);mypc;есть товары;1;0;1;88;1
+202;1600;mystar;есть товары;2;0;2;99;2
+203;iPhone 18 Pro Max;mystore;есть товары;3;2;1;27;3
+204;лампа;oma;есть товары;24;3;21;70;0
+205;Толстой;oz;есть товары;4;2;2;6;3
+206;Ryzen 5 5600G;pcmarket;есть товары;9;0;9;30;9
+207;Ручки;penbox;есть товары;14;2;4;14;10
+208;фильтр;poolstore;есть товары;17;3;6;122;10
+209;Межкомнатная;profdoors;есть товары;24;0;24;96;24
+210;Denon;pult;есть товары;20;0;18;159;20
+211;"Кабель-переходник USB-&gt;COM Gembird UAS111";radiomarket;пусто;2;2;0;869;2
+212;Процессор AMD Ryzen 5 8600G (BOX);reton;есть товары;1;0;1;325;1
+213;Cersanit;santehall;есть товары;4;0;3;127;4
+214;кухни;santime;пусто;24;24;0;24;24
+215;Процессор AMD Ryzen 7 3700X;server;есть товары;1;0;1;109;1
+216;книга;seviar;есть товары;15;0;15;15;15
+217;гипсокартон;stmg;пусто;2;2;0;196;2
+218;трибунала;store44;есть товары;1;0;1;48;1
+219;Телефон Apple iPhone 15 128GB воcстановленный by ELNU, грейд A (черный);strelaonline;есть товары;20;18;2;207;20
+220;арматура;stroimaterial;ConnectionError;0;0;0;0;0
+221;шпаклевка;stroybaza;есть товары;34;12;22;345;0
+222;NewRgy;svetilnik;есть товары;20;0;20;85;20
+223;longines;swisstime;есть товары;20;0;20;185;0
+224;прописи;syndykznaniy;есть товары;12;2;10;77;12
+225;холодильник;techno;есть товары;20;1;19;488;19
+225;холодильник;teono;есть товары;1;0;1;2;1
+226;Apple iPhone 16;technobar;есть товары;1;0;1;0;0
+227;IPPON Innova TBE 1000 2050426;tehnobars;есть товары;24;23;1;576;23
+228;Ariston;tehnomir;есть товары;24;16;8;331;24
+229;iPhone;tehnozorka;есть товары;15;0;15;45;15
+230;MAF462B0;teono;пусто;2;2;0;2;2
+231;Apple iPhone 13 512GB (синий);texnomir;есть товары;1;0;1;17;1
+232;Смартфон Apple iPhone 16 128GB (бирюзовый);theapple;есть товары;2;0;2;105;2
+233;punto;thedoors;есть товары;37;4;33;155;37
+234;orient;timy;есть товары;20;0;19;124;10
+235;microlife;tonometr;есть товары;12;4;7;56;12
+236;maykestag;toolsbox;есть товары;24;0;12;104;0
+237;конструктор;towntoys;есть товары;100;3;97;207;100
+238;Робот-пылесос Б/У Samsung VR20M7070;ttech;есть товары;5;4;1;65;3
+239;Смартфон Apple iPhone 15 128GB (голубой);ultra;есть товары;3;0;1;1074;3
+240;Процессор AMD Ryzen 5 3400G;uni;есть товары;1;0;1;98;1
+241;кран;vanstrong;есть товары;24;1;23;83;0
+241;кран;vodopad;есть товары;30;0;30;114;26
+242;milan;vipbaby;есть товары;24;20;4;33;24
+243;Атлант;vtitechno;есть товары;5;0;5;65;5
+244;Процессор AMD Ryzen 5 5500;xcore;есть товары;4;3;1;190;0
+245;сайдинг;yoo;есть товары;12;0;12;239;12
+246;pituso;zhuzhu;есть товары;12;0;10;172;2
+247;nothing phone 3a;onliner;есть товары;10;1;9;34;10
+247;nothing phone 3a;21vek;есть товары;22;19;2;28;22
+247;nothing phone 3a;5element;есть товары;9;6;3;15;9
+247;nothing phone 3a;shopby;есть товары;45;20;25;86;30
+247;nothing phone 3a;1k;есть товары;11;3;7;58;11
+247;nothing phone 3a;mts;пусто;0;0;0;0;0
+247;nothing phone 3a;xistore;пусто;0;0;0;97;0
+248;iphone 16;onliner;есть товары;10;0;10;32;10
+248;iphone 16;21vek;есть товары;60;48;12;77;60
+248;iphone 16;5element;есть товары;20;1;19;25;20
+248;iphone 16;shopby;есть товары;17;7;10;119;16
+248;iphone 16;1k;есть товары;20;0;20;70;20
+248;iphone 16;mts;есть товары;81;65;16;90;81
+248;iphone 16;xistore;есть товары;20;12;8;118;20
+249;samsung galaxy a56;onliner;есть товары;10;0;10;32;10
+249;samsung galaxy a56;21vek;пусто;49;49;0;56;49
+249;samsung galaxy a56;5element;есть товары;20;12;8;26;20
+249;samsung galaxy a56;shopby;есть товары;29;0;29;85;25
+249;samsung galaxy a56;1k;есть товары;7;1;6;51;7
+249;samsung galaxy a56;mts;пусто;176;176;0;186;176
+249;samsung galaxy a56;xistore;пусто;0;0;0;97;0
+250;lego 42197;onliner;есть товары;10;9;1;32;10
+250;lego 42197;21vek;есть товары;1;0;1;4;1
+250;lego 42197;5element;пусто;20;20;0;24;20
+250;lego 42197;shopby;есть товары;3;0;3;44;1
+250;lego 42197;1k;есть товары;1;0;1;42;1
+250;lego 42197;mts;пусто;0;0;0;0;0
+250;lego 42197;xistore;пусто;0;0;0;97;0
+251;чехол iphone 16;onliner;есть товары;10;8;2;35;10
+251;чехол iphone 16;21vek;есть товары;60;45;15;73;60
+251;чехол iphone 16;5element;есть товары;20;18;2;24;20
+251;чехол iphone 16;shopby;есть товары;49;44;5;85;40
+251;чехол iphone 16;1k;есть товары;20;19;1;68;20
+251;чехол iphone 16;mts;пусто;87;87;0;90;87
+251;чехол iphone 16;xistore;есть товары;14;9;5;112;14
+252;iphone 16 pro;onliner;есть товары;10;0;10;32;10
+252;iphone 16 pro;21vek;есть товары;60;53;7;75;44
+252;iphone 16 pro;5element;есть товары;20;8;12;25;20
+252;iphone 16 pro;shopby;есть товары;17;6;11;112;16
+252;iphone 16 pro;1k;есть товары;20;0;20;68;20
+252;iphone 16 pro;mts;есть товары;81;74;7;90;81
+252;iphone 16 pro;xistore;есть товары;20;12;8;118;20
+253;iphone 16 128gb;onliner;есть товары;10;0;10;32;10
+253;iphone 16 128gb;21vek;есть товары;53;38;12;64;53
+253;iphone 16 128gb;5element;есть товары;12;0;12;16;12
+253;iphone 16 128gb;shopby;есть товары;26;3;23;119;25
+253;iphone 16 128gb;1k;есть товары;20;0;20;62;20
+253;iphone 16 128gb;mts;есть товары;81;76;5;90;81
+253;iphone 16 128gb;xistore;есть товары;8;0;8;118;8
+254;sony wh-1000xm5;onliner;есть товары;10;6;4;32;10
+254;sony wh-1000xm5;21vek;есть товары;2;1;1;6;2
+254;sony wh-1000xm5;5element;есть товары;7;6;1;11;7
+254;sony wh-1000xm5;shopby;есть товары;43;0;43;73;11
+254;sony wh-1000xm5;1k;есть товары;4;0;4;44;4
+254;sony wh-1000xm5;mts;пусто;4;4;0;9;4
+254;sony wh-1000xm5;xistore;пусто;0;0;0;97;0
+255;SAMSUNG Смартфон Samsung;5element;есть товары;20;0;20;0;0
+256;Samsung Galaxy S25;1k;есть товары;20;0;20;67;20
+257;Смартфон Samsung Galaxy;21vek;есть товары;60;0;60;0;0
+258;Проветриватель Mitsubishi Electric;310;есть товары;2;0;1;101;2
+259;Компьютер на базе;4pc;есть товары;20;0;20;69;19
+260;Вытяжка AKPO Classic;akro;есть товары;8;0;8;60;8
+261;Ноутбук Lenovo ThinkPad;100nout;есть товары;15;0;15;0;0
+262;IRSe 1784-PB;220v;есть товары;1;0;1;0;0
+263;Смартфон Apple iPhone;a1;есть товары;20;0;20;0;0
+264;Катушка TPU-AMS пластика;3db;есть товары;1;0;1;0;0
+265;Детский игровой конструктор;alltoys;есть товары;10;0;10;0;0
+266;Кофемашина JURA ENA;600;есть товары;11;9;1;31;0
+267;Стул KING KF;akshome;есть товары;5;0;2;6;3
+268;Компьютер SkySystems модель;amd;есть товары;20;0;20;71;20
+269;Матрас анатомический Serta;askona;есть товары;13;3;10;0;0
+270;Процессор AMD Ryzen;224;есть товары;24;0;24;263;24
+271;"Диван-кровать угловой ""Николетти";ami;есть товары;2;0;2;71;0
+272;Sony PlayStation 5;4play;есть товары;4;1;2;62;4
+273;Маска для снорклинга;ashop;есть товары;9;8;1;219;9
+274;Автокресло детское Cybex;7d;есть товары;36;6;30;79;36
+275;Плитка Черепашка;areada;есть товары;1;0;1;18;1
+276;Диван Сити Комбо-2;belmebel;есть товары;1;0;1;0;0
+277;Прогулочная коляска Cybex;babylux;есть товары;14;0;14;77;14
+278;Телефон Apple iPhone;24shop;есть товары;15;0;15;5;0
+279;Игровая приставка Sony;belconsole;есть товары;5;0;5;6;5
+280;Asus ROG Strix;asusshop;есть товары;47;0;23;135;47
+281;Диван-кровать Лортон 2;aksamit;есть товары;10;0;10;148;10
+282;Игровой ноутбук Gigabyte;belm;есть товары;4;0;4;59;4
+283;KEF Ci100.2QR;audioshop;есть товары;1;0;1;78;1
+284;BOSCH WFC 2060;btbu;есть товары;3;0;3;85;1
+285;Штукатурка гипсовая Praktik;bildshop;есть товары;3;2;1;0;0
+286;Тонометр плечевой Beurer;beurerbelarus;есть товары;20;19;1;210;20
+287;Xiaomi Термокружка-термос Moka;4mobile;есть товары;1;0;1;411;1
+288;Компьютер игровой Carbide;cooler;есть товары;2;1;1;65;2
+289;Моющий пылесос BORK;bork;пусто;337;337;0;402;292
+290;Apple iPhone Duo;bystore;есть товары;1;0;1;94;1
+291;Polarwood Дуб Elara;centrpol;есть товары;1;0;1;1156;0
+292;кольцо обруч. артикул;beluvelirtorg;пусто;0;0;0;18;0
+293;Биология. 8 класс.;chitatel;есть товары;6;2;4;355;6
+294;Chord Electronics Symphonic;audiohifi;есть товары;1;0;1;0;0
+295;Тонометр автоматический PIC;bymed;пусто;9;5;0;267;9
+296;РазноцветСтран\Сказки. А. С.;belkniga;есть товары;2;1;1;190;2
+297;Степлер Berlingo, скобы;delovoy;есть товары;20;0;20;237;18
+298;Замена дисплейного модуля;deal;есть товары;57;10;47;0;0
+299;JBL 104-BT Black;crazysound;есть товары;1;0;1;188;1
+300;Межкомнатная дверь Antique;dveritut;есть товары;6;0;6;0;0
+301;Розетка стационарная наружная;elswi;есть товары;3;0;3;0;0
+302;Hp Victus 16-d1004nw;byki;есть товары;1;0;1;0;0
+303;Кожный клей медицинский;diamedicamed;есть товары;1;0;1;9;1
+304;Кукла классическая Demi;detmir;есть товары;25;21;4;0;0
+305;Фотоаппарат Sony Alpha;fotera;есть товары;4;3;1;0;0
+306;Фотоаппарат беззеркальный Sony;fotomagazin;есть товары;28;0;28;229;28
+307;LEGO 72306 Sony;gamepark;есть товары;1;0;1;0;0
+308;Fotokvant TF-334 (адаптер;fotosale;есть товары;1;0;1;0;0
+309;PlayStation 5 Pro;gamestore;есть товары;8;1;7;153;8
+310;Газовая плита ПГ;gefestshop;есть товары;135;0;79;221;135
+311;Yamaha C40;globalsound;есть товары;3;1;2;324;3
+312;Гитара Yamaha С40;artshop;есть товары;4;0;4;0;0
+313;Автоматический тонометр для;da;есть товары;20;4;16;244;20
+314;Материнская плата ASUS;e2;есть товары;22;0;22;174;0
+315;Электрический духовой шкаф;brestonline;ConnectionError;0;0;0;0;0
+316;Кольцо с изумрудом;goldkapriz;есть товары;39;33;6;91;1
+317;Адаптер Canon Mount;fotomix;есть товары;1;0;1;153;1
+318;"6.9"" Смартфон Samsung";dns;есть товары;18;0;18;102;0
+319;Автоподача Milwaukee 4932471993;gost;есть товары;24;23;1;0;0
+320;Наушники Yamaha YH-5000SE;hifi;есть товары;1;0;1;0;0
+321;Шёлковая рубашка-платье L.G.B.;ichiba;есть товары;1;0;1;0;0
+322;Индукционная панель Bosch;eurotechnika;есть товары;60;21;9;134;59
+323;Торговый холодильник Atlant;holodilnik;есть товары;5;0;5;43;5
+324;Мини-ПК Ninkear M6;gtx;есть товары;1;0;1;396;1
+325;Подушка балансировочная массажная;isu;есть товары;16;15;1;0;0
+326;Блок питания Yamaha;guitarcity;есть товары;2;0;2;0;0
+327;ПЭВМ-308644/Ryzen 5 5600/6-core/16GB/SSD-500GB/RXT;impulsetrade;пусто;0;0;0;80;0
+328;BOSCH diy Сверло;instrument;есть товары;4;0;4;0;0
+329;Кровать ГМ 8421;gomeldrev;пусто;3;3;0;139;3
+330;Манчкин: Мемы;hobbygames;есть товары;10;9;1;66;10
+331;Видеокамера Canon EOS;interfoto;есть товары;18;2;6;3;0
+332;Синтезатор Yamaha PSR-SX600;klavisha;есть товары;1;0;1;117;1
+333;Керамическая плитка Керамин;keramin;есть товары;20;0;20;0;0
+334;Кресло ТЕDDY;kushetkahome;есть товары;80;79;1;0;0
+335;Ламинат Tulesna Selene;estet;есть товары;8;0;8;76;8
+336;Часы Ретро Механика;luch;есть товары;8;0;8;116;0
+337;Подвесная люстра Cloyd;homelight;есть товары;24;0;24;0;0
+338;Процессор Ryzen 5;ladybug;есть товары;12;2;10;52;12
+339;Газовая плита GEFEST;magazingefest;есть товары;20;0;10;55;20
+340;Ламинат EGGER Home;laminate;есть товары;20;0;20;58;20
+341;Коробка с карандашами;marks;есть товары;2;1;1;0;0
+342;Бархатная бумага A4;inkomservis;есть товары;1;0;1;40;1
+343;Hasbro Монополия классическая;igromaster;есть товары;19;18;1;287;19
+344;Настенное светодиодное бра;marketsveta;есть товары;6;0;6;0;0
+345;Hollow Knight: Silksong;magicgames;есть товары;1;0;1;3;1
+346;Степлер - Скобосшиватель;manera;есть товары;11;0;11;219;10
+347;Диван Айпетри Люкс;kramba;есть товары;3;0;3;137;0
+348;Диван-кровать Тойво Malmo;mebelblizko;есть товары;4;0;4;0;0
+349;Ламинат Ideal Look;laminado;есть товары;20;4;16;97;20
+350;Тонометр Prolife PX7;medprostor;пусто;0;0;0;179;0
+351;Ходунки трехфункциональные;medtehno;есть товары;1;0;1;0;0
+352;Холодильник Bosch Serie;masterdom;есть товары;9;0;9;47;9
+353;Экомебель тахта Алиса;mersi;пусто;12;12;0;171;12
+354;Беспружинный матрас Action;matras;есть товары;6;0;6;41;6
+355;Кровать с ортопедом;mebio;есть товары;5;1;4;0;0
+356;Смартфон Xiaomi 18;mi;есть товары;2;0;2;108;2
+357;Apple iPhone 18;mobistore;есть товары;16;0;16;0;0
+358;Мясорубки Bosch MFW68640;mmg;есть товары;1;0;1;322;1
+359;Apple iPhone 12;mobistock;есть товары;5;3;2;38;5
+360;Кровать SIGNAL ASPEN;mismebel;есть товары;3;0;3;0;0
+361;Apple iPhone 15;mts;есть товары;129;112;17;0;0
+362;Домашний солевой галоингалятор;medtehnika;есть товары;2;0;1;23;1
+363;Apple iPhone 17;igadget;есть товары;48;5;43;724;48
+364;Кровать Франческа ММ-446-02/18М;molodechnomebel;есть товары;1;0;1;0;0
+365;Интерактивная кукла Baby;mirdetstva;есть товары;2;0;2;88;2
+366;Очиститель воздуха Xiaomi;miramax;есть товары;20;12;8;323;20
+367;Yamaha полироль Yamaha;muz;есть товары;3;2;1;34;3
+368;Дрель-шуруповерт Wortex DR;megaliner;есть товары;7;0;3;194;7
+369;KERASYS HAIR CLINIC;mamashop;есть товары;18;0;18;638;18
+370;3D-сканер Bambu Lab;mwi;есть товары;1;0;1;0;0
+371;Электроакустическая гитара Yamaha;muzforte;есть товары;8;0;8;0;0
+372;Гитара классическая C40;muzshop;есть товары;1;0;1;50;1
+373;Yamaha FG800NT Гитара;musicpro;пусто;10;10;0;151;10
+374;Скрипка Yamaha V5SA;muzzone;есть товары;4;0;4;473;4
+375;Видеокарта Asus RTX;itmarket;есть товары;12;1;11;224;12
+376;iPhone Duo;mystore;есть товары;2;1;1;0;0
+377;PlayStation 5 Slim;mydevice;есть товары;7;5;2;161;7
+378;Гитара классическая Yamaha;musicmarket;есть товары;9;6;3;636;9
+379;Сушильная машина Bosch;newton;есть товары;15;0;15;0;0
+380;"Кровать 1600 ""Грейсон""";mystar;есть товары;1;0;1;98;1
+381;Ноутбук ASUS ExpertBook;mypc;есть товары;20;0;20;107;20
+382;Накладка LOCKSTYLE ET;newdesign;есть товары;21;0;21;0;0
+383;Степлер Attache Economy;office;есть товары;4;0;2;288;4
+384;Телефон Samsung Galaxy;onliner;есть товары;10;0;10;0;0
+385;Степлер до 20;officemag;есть товары;7;6;1;134;7
+386;Монитор Samsung S32D604UAI;multimart;есть товары;60;59;1;590;60
+387;Краска FLAGMAN 38;oma;есть товары;9;5;4;65;0
+388;А. С. Пушкин.;oz;есть товары;4;0;4;0;0
+389;DDR IV 16Gb;mirpk;есть товары;4;0;4;572;0
+390;Ручки шариковые STAEDTLER;penbox;есть товары;16;3;6;14;10
+391;"Ручка гелевая ""Go";officeton;есть товары;9;6;3;703;9
+392;Угловой диван «Куби;pinskdrev;есть товары;5;0;5;0;0
+393;Степлер скобозабивной Deli;officetonmarket;есть товары;3;2;1;674;3
+394;YAMAHA PACIFICA 012;piano;есть товары;3;0;3;56;3
+395;Кольцо переходное M42;optizona;есть товары;4;0;4;45;4
+396;Моющий пылесос Kitfort;naskidke;есть товары;23;0;22;121;13
+397;Yamaha PA-300 C;musicshop;есть товары;20;19;1;577;20
+398;Компьютер AMD Ryzen;pcmarket;есть товары;40;0;40;62;40
+399;Кондиционер Samsung AR09TXHQASINUA;prozakaz;есть товары;50;49;1;269;50
+400;Lenovo A5000. Тач;nbparts;есть товары;20;19;1;483;20
+401;Усилитель интегрированный Yamaha;pult;есть товары;6;1;5;137;6
+402;Xiaomi 10000mAh pocket;netbox;есть товары;5;0;5;470;5
+403;Смеситель для умывальника;santime;есть товары;24;0;24;0;0
+404;Аккумуляторный многофункциональный привод;redtool;есть товары;4;0;4;232;4
+405;Кольцо с бирюзой;septaria;есть товары;1;0;1;0;0
+406;Смеситель для кухни;santehnikaplus;есть товары;24;0;24;0;0
+407;Покрытие под бассейн;poolstore;есть товары;16;4;5;121;10
+408;Межкомнатная дверь Исток;profdoors;есть товары;24;0;24;0;0
+409;Кабель-адаптер USB-RS232;radiomarket;есть товары;1;0;1;866;1
+410;Ламинат EGGER Pro;sdelaipokupki;есть товары;15;0;15;50;15
+411;Мини-ПК Ninkear M7;reton;есть товары;1;0;1;325;1
+412;Компьютер игровой RAMBY;ram;есть товары;42;0;42;104;18
+413;SIGMA MOUNT CONVERTER;sigmafoto;есть товары;2;0;2;53;2
+414;Citilux Витра-1 CL442530;smartlamp;есть товары;1;0;1;0;0
+415;Телевизор SAMSUNG UE50M70HAUXPY;silaby;есть товары;1;0;1;426;1
+416;FELIMAХ ДА-13/20В(282100100)FELIMAX ДА-13/20В;sfera;есть товары;1;0;1;1;1
+417;Оперативная память Samsung;rtk;есть товары;20;3;17;597;19
+418;Люстра потолочная светодиодная;svetilnik;есть товары;20;0;20;0;0
+419;Люстра потолочная YW333/6;svetstudio;есть товары;2;0;2;0;0
+420;Микроволновая печь Samsung;rulez;есть товары;20;0;20;683;20
+421;Комплект инсталляции GROHE;santehall;есть товары;14;4;10;137;14
+422;iPhone 17 PRO;technobar;есть товары;1;0;1;0;0
+423;Літаратурныя гнёзды Беларусі;store44;есть товары;1;0;1;48;1
+424;Tissot Tradition;swisstime;есть товары;6;0;6;174;0
+425;Мясорубка Bosch MFW68640;tecno;есть товары;50;49;1;0;0
+426;Сетевое зарядное Samsung;shopby;есть товары;25;2;23;94;24
+427;Акустический кабель Van;sound;есть товары;9;2;2;146;9
+428;Штукатурка Бергауф Бау;stroybaza;есть товары;1;0;1;345;0
+429;Штукатурка Люкс 25кг;stmg;есть товары;1;0;1;195;1
+430;Биология. 10 класс.;syndykznaniy;есть товары;5;0;5;70;5
+431;Холодильник TECHNO FF2-55N;techno;есть товары;1;0;1;0;0
+432;"Кольцо ""Змея"" с";oro;есть товары;30;28;2;282;24
+433;Apple iPhone 13;texnomir;есть товары;2;0;2;18;2
+434;Саундбар Samsung HW-B450;timeshop;есть товары;47;46;1;0;0
+435;IPPON Innova RTB;tehnobars;есть товары;21;15;6;559;21
+436;Fujimi FJAR-EOSNEXAP переходник;technix;есть товары;1;0;1;216;1
+437;Золотое кольцо с;slavia;есть товары;30;0;30;81;1
+438;Смеситель Shevanik S9952;toras;есть товары;5;4;1;0;0
+439;Холодильник ATLANT ХМ-4425-000-N;techshop;есть товары;1;0;1;28;1
+440;Casio Collection MTP-1375D-7A2;timy;есть товары;1;0;1;97;1
+441;Циркуляционный насос посудомоечной;tehnomir;есть товары;20;7;11;318;20
+442;ТОНОМЕТР OMRON M2;tonometr;есть товары;3;0;2;47;3
+443;Стиральная машина Samsung;tehnozorka;есть товары;2;0;2;0;0
+444;"Конструктор ""Макси""";towntoys;есть товары;100;80;20;207;100
+445;Ручки для раздвижных;thedoors;есть товары;4;0;4;122;4
+446;Бумага туалетная Yanka;veryby;есть товары;1;0;1;278;1
+447;Акриловая ванна Asten;vodopad;есть товары;4;0;4;80;4
+448;Casio A-159WA-N1;tempus;есть товары;25;24;1;113;1
+449;E0162 Аккумуляторная дрель;vityaztools;есть товары;1;0;1;16;1
+450;Диван Федеро 1-2;vsedivany;есть товары;2441;2438;3;0;0
+451;Ноутбук Б/У Samsung;ttech;есть товары;23;22;1;71;11
+452;Наручные часы Casio;time;пусто;0;0;0;190;0
+453;Аэрогриль DEXP DAF-1807;vtitechno;есть товары;1;0;1;61;1
+454;Гайковерт-ударный шуруповерт TOTAL;totaltools;есть товары;1;0;1;395;1
+455;Сверло центровочное MAYKESTAG;toolsbox;есть товары;24;0;12;117;0
+456;Robux Roblox на;digitalhouse;есть товары;1;0;1;0;0
+457;Холодильник Bosch KGN39VIEB;ucenenka;есть товары;1;0;1;0;0
+458;Монитор Samsung Essential;foxstore;пусто;0;0;0;0;0
+459;302002/8 / потолочная;zasvetom;есть товары;1;0;1;44;1
+460;Монитор Samsung LS27D804UAIXCI;xistore;есть товары;1;0;1;99;1
+461;Чаша Bosch MUZ5KR1;teono;есть товары;4;3;1;0;0
+462;Настольная карточная игра;vovka;есть товары;9;2;4;275;9
+463;Картридж Hi-Black (HB-FX-10/9/Q2612A);ebrest;есть товары;14;13;1;152;14
+464;Кровать «Николь» (сп.место;zmfshop;пусто;0;0;0;66;0
+465;БУ Компьютер RYZEN;dogmacomp;есть товары;1;0;1;101;1
+466;Смартфон Samsung Galaxy A57 5G;21vek;есть товары;26;14;12;0;0
+467;"Книга канцелярская ""Office";seviar;есть товары;1;0;1;1;1
+468;Сырные мышки (игра-головоломка);znaemigraem;есть товары;1;0;1;264;1
+469;Прогулочная коляска Pituso;zhuzhu;есть товары;12;0;12;171;0
+470;Ламинат Kastamonu Floorpan;yoo;есть товары;12;0;12;239;12
+471;Ноутбук Lenovo ThinkPad T570 (FHD;100nout;есть товары;14;0;14;0;0
+472;Samsung Galaxy S26 Ultra SM-S948B;1k;есть товары;20;0;20;62;20
+473;IRSe 1780-PB;220v;есть товары;1;0;1;0;0
+474;SAMSUNG Смартфон Samsung Galaxy S25;5element;есть товары;20;0;20;0;0
+475;PE-RT труба 16х2,0;vanstrong;есть товары;1;0;1;0;0
+476;Бюджетный игровой ПК на базе;4pc;есть товары;17;0;17;53;4
+477;Bambu lab PETG Basic (без;3db;есть товары;1;0;1;0;0
+478;Смартфон Apple iPhone 15 128GB;a1;есть товары;2;0;2;0;0
+479;Приточно-вытяжная установка Mitsubishi Electric Lossnay;310;есть товары;1;0;1;100;1
+480;Телефон Apple iPhone 17 Pro;24shop;есть товары;10;0;10;5;0
+481;Вытяжка AKPO Classic 50 WK-4;akro;есть товары;3;0;3;55;3
+482;Детский игровой конструктор Lego Minecraft;alltoys;есть товары;3;0;3;0;0
+483;Стул KORD HOKER, белый/дерево;akshome;есть товары;1;0;1;2;0
+484;Плитка Калифорния;areada;есть товары;1;0;1;18;1
+485;Процессор AMD Ryzen 5 5600G;224;есть товары;2;1;1;240;2
+486;Кофемашина JURA E8 б/у;600;есть товары;11;9;1;31;0
+487;Матрас анатомический PurEnergy Ultra 80x200;askona;есть товары;2;1;1;0;0
+488;Гитара Yamaha С40 Mate;artshop;есть товары;1;0;1;0;0
+489;"Диван-кровать угловой ""Николетти Люкс 2700""";ami;есть товары;1;0;1;70;0
+490;Sony PlayStation 5 DualSense White;4play;есть товары;1;0;1;56;1
+491;Asus ROG Strix B860-F Gaming;asusshop;есть товары;1;0;1;89;1
+492;Компьютер SkySystems модель Sky-A, AMD;amd;есть товары;20;0;20;71;20
+493;Прогулочная коляска Cybex Coya Rosegold;7d;есть товары;15;5;10;57;15
+494;Диван Бристоль 22-140, 171см;belmebel;пусто;0;0;0;0;0
+495;Игровая приставка Sony Playstation 5;belconsole;есть товары;5;0;5;6;5
+496;Прогулочная коляска Cybex Orfeo 2026;babylux;есть товары;1;0;1;64;1
+497;KEF Ci100QS;audioshop;есть товары;1;0;1;78;1
+498;Тренировочная маска Training Mask 2.0;ashop;есть товары;9;8;1;219;9
+499;BM 28 Тонометр плечевой (с;beurerbelarus;пусто;0;0;0;184;0
+500;Штукатурка цементная Ceresit 25 кг;bildshop;есть товары;4;3;1;0;0
+501;Chord Electronics Suzi Pre;audiohifi;есть товары;1;0;1;0;0
+502;Hp 15-bw0xx;byki;есть товары;1;0;1;0;0
+503;Bosch WFC 2063OE;btbu;есть товары;1;0;1;85;1
+504;Xiaomi Беспроводная клавиатура и мышь;4mobile;есть товары;1;0;1;411;1
+505;Автономная станция очистки дома BORK;bork;пусто;337;337;0;402;292
+506;Компьютер игровой Film Handmade;cooler;есть товары;2;1;1;65;2
+507;Диван-кровать Клик-кляк 8 ДК Регина-45.1;aksamit;есть товары;18;0;18;157;18
+508;Apple iPhone 17 Pro Max;bystore;есть товары;1;0;1;94;1
+509;Замена дисплейного модуля iPhone 7;deal;есть товары;53;50;3;0;0
+510;кольцо артикул: СC44200226773;beluvelirtorg;пусто;0;0;0;18;0
+511;Тетрадь для лабораторных и практических;chitatel;есть товары;17;2;15;361;12
+512;Ламинат Kastamonu 952 Дуб Жемчужный;centrpol;есть товары;1;0;1;1156;0
+513;Кожный клей медицинский хирургический Dermabond;diamedicamed;есть товары;1;0;1;9;1
+514;Степлер №24 OfficeSpace, скобы №24;delovoy;есть товары;7;6;1;221;7
+515;Щиток защитный лицевой Prolife;bymed;есть товары;1;0;1;254;1
+516;JBL 104-BT White Matte;crazysound;есть товары;1;0;1;188;1
+517;Кукла классическая Demi Star Агата;detmir;есть товары;25;24;1;0;0
+518;Розетка стационарная наружная 114 3Р+РЕ;elswi;есть товары;1;0;1;0;0
+519;Межкомнатная дверь Antique Luxe 2;dveritut;есть товары;2;0;2;0;0
+520;Видеокамера Canon EOS C70;fotera;есть товары;1;0;1;0;0
+521;Индукционная панель Bosch PIF673FB1E;eurotechnika;есть товары;1;0;1;73;1
+522;Варочная панель Bosch PUE611BB5E;brestonline;ConnectionError;0;0;0;0;0
+523;Спящие королевы (картон);7meeples;есть товары;165;164;1;47;0
+524;Sony PlayStation Portal (Black) (PS5);gamepark;есть товары;1;0;1;0;0
+525;Газовая плита ПГ 6100-02;gefestshop;есть товары;20;0;11;106;20
+526;Sony PlayStation 5 Slim (2;gamestore;есть товары;2;0;2;147;2
+527;Автоматический тонометр для измерения артериального;da;есть товары;20;1;19;244;20
+528;Фотоаппарат цифровой Sony ZV-1F Черный;fotomagazin;есть товары;1;0;1;202;1
+529;Тросик Sony Meike S1;fotosale;есть товары;1;0;1;0;0
+530;Yamaha CS655A;globalsound;есть товары;2;1;1;323;2
+531;Адаптер Milwaukee 48660061;gost;есть товары;20;19;1;0;0
+532;Кольцо с сапфиром и бриллиантами;goldkapriz;есть товары;39;32;7;91;1
+533;Canon EOS C80 полнокадровая кинокамера;fotomix;есть товары;1;0;1;153;1
+534;Акустическая гитара Yamaha F310 NT;guitarcity;есть товары;1;0;1;0;0
+535;Наушники Yamaha TW-E7B Beige;hifi;есть товары;1;0;1;0;0
+536;Процессор AMD Ryzen 5 8600G;gtx;есть товары;6;3;3;401;6
+537;Процессор AMD Ryzen 7 7700;e2;есть товары;7;5;2;174;0
+538;Торговый холодильник Atlant ХТ 1000;holodilnik;есть товары;1;0;1;39;1
+539;Футболка KLTR «RECIPE» белая;ichiba;есть товары;1;0;1;0;0
+540;"6.7"" Смартфон Samsung Galaxy A56";dns;есть товары;13;0;13;108;0
+541;Игровой ноутбук Gigabyte Gaming A16;belm;есть товары;4;0;4;59;4
+542;Процессор AMD Ryzen 9 9950X3D;impulsetrade;есть товары;2;1;1;80;0
+543;BOSCH Нож запасной для кустов;instrument;есть товары;1;0;1;0;0
+544;Процессор AMD Ryzen 5 5600XT;comp1;есть товары;1;0;1;14;1
+545;Кровать из массива березы и;gomeldrev;пусто;3;3;0;160;3
+546;Керамическая плитка Керамин Хармони 4;keramin;есть товары;1;0;1;0;0
+547;Потолочная люстра Cloyd Herbary 11308;homelight;есть товары;1;0;1;0;0
+548;Canon IVY REC Dragon Fruit;interfoto;есть товары;1;0;1;3;0
+549;Монополия: Гарри Поттер. Магическое приключение;igromaster;есть товары;1;0;1;266;1
+550;Манчкин Делюкс;hobbygames;есть товары;10;9;1;69;10
+551;Эмоции и чувства - умные;isu;есть товары;50;49;1;0;0
+552;Кресло АМСТЕРДАМ;kushetkahome;есть товары;80;79;1;0;0
+553;Синтезатор Yamaha NP-32WH;klavisha;есть товары;1;0;1;117;1
+554;Ламинат Tulesna Selene Parquet 12;estet;есть товары;8;0;8;76;8
+555;Ламинат Tarkett ANGLETERRE Ричмонд (Планка;laminate;пусто;0;0;0;29;0
+556;Процессор AMD Ryzen 5 8400F;ladybug;есть товары;1;0;1;41;1
+557;Ламинат Ideal Look Дуб Лонч;laminado;есть товары;20;18;2;97;20
+558;Часы Ретро Механика - 77390270;luch;есть товары;1;0;1;109;0
+559;Благодарность А4 (гос.символика), бумага мелованная;inkomservis;есть товары;1;0;1;40;1
+560;Больше, чем коробка. О безграничном;marks;есть товары;2;1;1;0;0
+561;Kingdom Come Deliverance Royal Edition;magicgames;есть товары;1;0;1;2;1
+562;Газовая плита GEFEST ПГ 6100-02;magazingefest;есть товары;20;0;6;55;20
+563;Настенное бра Maytoni Parma C191-WL-02-W;marketsveta;есть товары;6;5;1;0;0
+564;Степлер - скобосшиватель №24/6, 26/6;manera;есть товары;1;0;1;210;1
+565;Угловой диван-кровать Тилаус (короткий подлокотник);mebelblizko;есть товары;4;0;4;0;0
+566;Диван и два кресла;kramba;есть товары;1;0;1;135;0
+567;Встраиваемая посудомоечная машина Bosch Serie;masterdom;есть товары;20;0;20;58;20
+568;Ходунки складные трехколесные, стальные АТ51004;medtehno;есть товары;1;0;1;0;0
+569;Смартфон Apple iPhone 16 128GB;life;есть товары;84;74;5;19;0
+570;Беспружинный матрас Action Classic 140;matras;пусто;1;1;0;36;1
+571;Apple iPhone 18 Pro Max;igadget;есть товары;16;0;16;686;16
+572;Небулайзер Prolife PN Mesh;medprostor;пусто;0;0;0;179;0
+573;Сказки Пушкин А.С.;belkniga;есть товары;100;75;25;279;77
+574;Галоингалятор сухой солевой аэрозольтерапии индивидуальный;medtehnika;есть товары;2;0;1;23;1
+575;Кровать с подъем.мех. 1,6 м;mebio;есть товары;5;4;1;0;0
+576;БелВисконти Угловой Диван Лика-1;mersi;пусто;12;12;0;170;12
+577;Apple iPhone 18 Pro eSim;mobistore;есть товары;8;0;8;0;0
+578;Кровать Франческа ММ-446-02/16М;molodechnomebel;есть товары;1;0;1;0;0
+579;Кровать SIGNAL ASPEN Velvet Bluvel;mismebel;есть товары;3;0;3;0;0
+580;Apple iPhone 18 Pro 256GB;mts;есть товары;129;121;8;0;0
+581;Миксеры Bosch MFQ4020 Styline;mmg;есть товары;1;0;1;322;1
+582;Apple iPhone 12 Mini 128GB;mobistock;есть товары;1;0;1;34;1
+583;Кукла Barbie на пижамной вечеринке;mirdetstva;есть товары;2;0;2;87;2
+584;Монитор Xiaomi Mi Gaming Monitor;mi;есть товары;12;3;8;117;12
+585;Очиститель воздуха Xiaomi Mi Smart;miramax;есть товары;6;3;3;309;6
+586;Ключ Yamaha DK15;muz;есть товары;1;0;1;32;1
+587;Дрель-шуруповерт Makita DF333DYX14 (с 2-мя;megaliner;есть товары;1;0;1;188;1
+588;BIODERMA Node shampooing fluide Шампунь;mamashop;пусто;0;0;0;617;0
+589;Электроакустическая гитара Yamaha FGX-820CN;muzforte;есть товары;1;0;1;0;0
+590;Скрипка Yamaha V5SA 1/2;muzzone;есть товары;1;0;1;470;1
+591;Материнская плата ASUS Prime B650M-A;itmarket;есть товары;4;0;4;213;4
+592;3D принтер Bambu Lab P3C;mwi;есть товары;1;0;1;0;0
+593;Гитара классическая CGS103A Yamaha;muzshop;есть товары;1;0;1;50;1
+594;iPhone 18 Pro;mystore;есть товары;7;5;2;0;0
+595;Гитара классическая Yamaha C40M;musicmarket;пусто;6;6;0;641;6
+596;PlayStation 5 Slim Digital Edition;mydevice;пусто;0;0;0;162;0
+597;YAMAHA P5000S Усилитель мощности;musicpro;пусто;10;10;0;151;10
+598;Yamaha Shoulder Strap with carabiner;musicshop;есть товары;1;0;1;558;1
+599;Монитор ASUS Eye Care VA27AQ;mypc;есть товары;1;0;1;88;1
+600;"Кровать 900 ""Венто"" ИВ-126.12.00";mystar;есть товары;1;0;1;98;1
+601;Электрический духовой шкаф Bosch Serie;newton;есть товары;30;0;30;0;0
+602;Накладка LOCKSTYLE ET Q цвет;newdesign;есть товары;2;0;2;0;0
+603;Телефон Samsung Galaxy S26 SM-S942B;onliner;есть товары;10;0;10;0;0
+604;Степлер мощный Attache Selechion до;office;есть товары;1;0;1;285;1
+605;Краска Sniezka Эко белая 10л;oma;есть товары;1;0;1;58;0
+606;Монитор Samsung ViewFinity S8 LS32B800PXIXCI;multimart;есть товары;60;59;1;590;60
+607;Пушкин. Избранная лирика с иллюстрациями;oz;есть товары;4;3;1;0;0
+608;Ручки шариковые STAEDTLER stick 430F;penbox;есть товары;2;0;1;5;1
+609;Компьютер AMD Ryzen 5 5500;pcmarket;есть товары;10;1;9;31;10
+610;3-х местный диван «Куби А»;pinskdrev;есть товары;1;0;1;0;0
+611;Степлер до 100 листов черный;officemag;есть товары;1;0;1;128;1
+612;"Lenovo A2107/A2207. Тач скрин 7""";nbparts;есть товары;1;0;1;453;1
+613;Yamaha FG800М;piano;есть товары;1;0;1;54;1
+614;"Ручка гелевая ""Go Glide""";officeton;есть товары;3;0;3;696;3
+615;"Степлер скобозабивной MILES ""TS-5585K/Y""";officetonmarket;есть товары;1;0;1;672;1
+616;Кольцо переходное Pentax 645 на;optizona;есть товары;1;0;1;37;1
+617;Межкомнатная дверь Исток Дорс Некст;profdoors;есть товары;12;0;12;0;0
+618;DDR IV 16Gb KiTof2 PC-32000;mirpk;есть товары;1;0;1;569;0
+619;Кондиционер Samsung AR12TXHQASINUA;prozakaz;есть товары;50;49;1;269;50
+620;Мини-ПК Ninkear M7 (AMD Ryzen;reton;пусто;0;0;0;317;0
+621;Аккумуляторный многофункциональный привод Milwaukee M18;redtool;есть товары;4;0;4;232;4
+622;Смеситель для кухни Ledeme L4195;santime;есть товары;1;0;1;0;0
+623;Усилитель интегрированный Yamaha A-S2200 Black;pult;есть товары;1;0;1;129;1
+624;Кольцо с опалом;septaria;есть товары;8;0;8;0;0
+625;Подложка листовая solid 5 мм;sdelaipokupki;есть товары;1;0;1;29;1
+626;Компьютер игровой RAMBY Gamer на;ram;есть товары;42;0;42;94;8
+627;Смеситель с гигиеническим душем Raglo;santehnikaplus;есть товары;1;0;1;0;0
+628;Интеграция TRASSIR со Bosch FSM-5000;rtk;есть товары;1;0;1;579;1
+629;Детский надувной бассейн Bestway 57241;poolstore;есть товары;2;0;1;115;1
+630;Кабель-переходник USB->COM Gembird UAS111;radiomarket;есть товары;1;0;1;866;1
+631;Сетевое зарядное Samsung 45W USB-C;shopby;есть товары;3;0;3;43;3
+632;SIGMA MOUNT CONVERTER MC-21;sigmafoto;есть товары;1;0;1;52;1
+633;FELIMAХ ДА-16В(280100100)FELIMAX ДА-16В Дрель аккумуляторная;sfera;есть товары;1;0;1;1;1
+634;Citilux ORTON CL202163 Люстра каскадная;smartlamp;есть товары;1;0;1;0;0
+635;"Кольцо ""Змея"" с цитрином и";oro;есть товары;30;29;1;282;24
+636;Телефон Apple iPhone 17 256GB;rulez;есть товары;18;2;16;681;18
+637;Комплект инсталляции GROHE Rapid SL;santehall;есть товары;10;4;6;133;10
+638;Xiaomi 33W 10000mah pocket edition;netbox;есть товары;3;0;3;468;3
+639;Процессор AMD Ryzen 5 5600X;server;есть товары;2;1;1;110;2
+640;Смартфон SAMSUNG Galaxy A08 SM-A085F;silaby;есть товары;9;0;9;434;9
+641;Вплоть до трибунала;store44;есть товары;1;0;1;48;1
+642;Люстра подвесная NewRgy NW038-ф1000*H250 CHROME;svetilnik;есть товары;3;2;1;0;0
+643;Люстра потолочная YW333/6 золото;svetstudio;есть товары;1;0;1;0;0
+644;Штукатурка Люкс 5кг цемент.защит.отдел.***;stmg;есть товары;2;1;1;196;2
+645;Apple iPhone 18 Pro;technobar;есть товары;2;0;2;0;0
+646;Кабель межблочный Nordost Leif Series;sound;есть товары;4;0;1;139;4
+647;Мясорубка Bosch MFW68680;tecno;есть товары;50;49;1;0;0
+648;География Беларуси. 9 класс. Тетрадь;syndykznaniy;есть товары;2;0;2;67;2
+649;Цемент ПЦ 500 Д0 25;stroybaza;пусто;1;1;0;345;0
+650;Tissot Supersport 42 mm;swisstime;есть товары;1;0;1;171;0
+651;Смартфон Samsung Galaxy S24 Ultra;tehnozorka;есть товары;1;0;1;0;0
+652;Apple iPhone 14 128GB (синий);texnomir;есть товары;1;0;1;17;1
+653;Пружина крышки люка к стиральным;tehnomir;есть товары;1;0;1;258;1
+654;Холодильник ATLANT МХМ 2826-90;techshop;есть товары;1;0;1;28;1
+655;Саундбар Samsung HW-B650;timeshop;есть товары;47;46;1;0;0
+656;Холодильник TECHNO FN2-52 S IX;techno;есть товары;2;0;2;0;0
+657;Смартфон Apple iPhone 16 256GB;theapple;есть товары;16;2;14;119;16
+658;Casio Collection MTP-1375D-1A;timy;есть товары;1;0;1;97;1
+659;Смеситель Shevanik S9952G;toras;есть товары;1;0;1;0;0
+660;Модуль Ippon NMC SNMP III;tehnobars;есть товары;24;23;1;578;24
+661;Casio EFR-S108D-1A;tempus;есть товары;25;24;1;113;1
+662;Телефон Apple iPhone 15 Pro;strelaonline;есть товары;20;0;20;207;20
+663;Ручки для раздвижных дверей Punto;thedoors;есть товары;4;0;4;122;4
+664;Золотое кольцо с фианитом;slavia;есть товары;30;0;30;80;1
+665;"Детский конструктор серии ""Классик"" ""Армия-2.3""";towntoys;есть товары;4;3;1;111;4
+666;Электрический духовой шкаф Bosch HQG572EB3;ucenenka;есть товары;1;0;1;0;0
+667;Наручные часы Casio / DW-5900UBB-1DR;time;пусто;0;0;0;190;0
+668;Моющий пылесос Kitfort KT-5530;naskidke;есть товары;2;0;2;103;1
+669;Дрель - шуруповерт электрическая Витязь;vityaztools;есть товары;2;0;2;17;2
+670;Диван Колизей Уют В2 прямой;vsedivany;есть товары;2441;2437;4;0;0
+671;Футорка Valfex НР 3/4″ —;vanstrong;пусто;0;0;0;0;0
+672;Процессор AMD Ryzen 3 3200G;uni;есть товары;1;0;1;98;1
+673;Бумага туалетная НОВАЯ СОТКА со;veryby;есть товары;1;0;1;278;1
+674;Акриловая ванна Asten Readle Orion;vodopad;есть товары;2;0;2;78;2
+675;Аэрогриль DEXP FamilyFry DAF-2208D;vtitechno;есть товары;1;0;1;61;1
+676;Процессор AMD Ryzen 5 7500F;xcore;есть товары;1;0;1;190;0
+677;Сверло центровочное MAYKESTAG HSS DIN;toolsbox;есть товары;24;0;12;87;0
+678;"Настольная карточная игра ""Мафия. Ночное";vovka;есть товары;1;0;1;267;1
+679;Robux Roblox на Xbox Series;digitalhouse;есть товары;1;0;1;0;0
+680;6537/6C MODERNI LN23 112 золотой;zasvetom;есть товары;1;0;1;44;1
+681;Прогулочная коляска BubaGo Cross City;zhuzhu;есть товары;2;0;2;159;0
+682;Дрель-шуруповерт TOTAL TDLI12206;totaltools;есть товары;2;1;1;396;2
+683;Кровать «Аура» (сп. место 160х200см);zmfshop;пусто;0;0;0;66;0
+684;Монитор Samsung Essential S3 LS27D300GAIXCI;foxstore;пусто;0;0;0;0;0
+685;Камера видеонаблюдения Xiaomi C500;xistore;есть товары;1;0;1;100;1
+686;Насадка-мороженица Bosch MUZ5EB2;teono;есть товары;4;3;1;0;0
+687;БУ Компьютер RYZEN 3 1200/8Gb/240Gb/A380;dogmacomp;есть товары;1;0;1;101;1
+688;Смартфон Samsung Galaxy A37 5G 8GB/128GB (черный);21vek;есть товары;4;3;1;0;0
+689;"Игра-путешествие ""Зимняя сказка""";znaemigraem;есть товары;1;0;1;264;1
+690;Книга канцелярская А4, 96л, клетка;seviar;есть товары;6;0;6;6;6
+691;Ноутбук Lenovo ThinkPad T570 (FHD IPS/i5-7gen/8GB/SSD 256GB);100nout;есть товары;13;0;13;0;0
+692;Картридж Hi-Black (HB-CF283X) для HP;ebrest;есть товары;40;39;1;179;40
+693;Samsung Galaxy A57 5G SM-A576B 8/128GB (синий);1k;есть товары;1;0;1;43;1
+694;Ламинат Kastamonu Floorpan Amber Дуб;yoo;есть товары;6;0;6;233;6
+695;Ноутбук Б/У Samsung RV515;ttech;есть товары;23;22;1;72;12
+696;Смартфон Apple iPhone 15 Pro;ultra;есть товары;20;0;1;1091;20
+697;SAMSUNG Смартфон Samsung Galaxy A56 SM-A566 8GB/256GB (розовый);5element;есть товары;7;6;1;0;0
+698;Проветриватель Mitsubishi Electric Lossnay VL-100EU-E;310;есть товары;1;0;1;100;1
+699;Вытяжка AKPO Classic 60 WK-4 ECO (нерж) inox;akro;есть товары;1;0;1;53;1
+700;Бюджетный игровой ПК на базе AMD Ryzen 3;4pc;есть товары;3;0;3;50;1
+701;Детский игровой конструктор Lego Minecraft \ Лего Майнкрафт;alltoys;пусто;0;0;0;0;0
+702;Стул поворотный GRACE, (розовый) ECONOM;akshome;есть товары;1;0;1;2;0
+703;Телефон Apple iPhone 17 Pro Max 512GB (космический;24shop;есть товары;1;0;1;5;0
+704;Смартфон Apple iPhone 17 Pro Max 256GB космический;a1;есть товары;1;0;1;0;0
+705;Компьютер SkySystems модель Sky-A, AMD Ryzen 3 3200G/A520M/DDR4;amd;есть товары;3;0;3;54;3
+706;Евроограждение 3d забор (1,23м);areada;есть товары;1;0;1;18;1
+707;Bambu lab PLA Silk+ 1.75 мм 1кг., розовый;3db;есть товары;1;0;1;0;0
+708;Процессор AMD Ryzen 7 9800X3D;224;есть товары;1;0;1;239;1
+709;Матрас анатомический BALANCE 2Sides 80x200;askona;есть товары;5;4;1;0;0
+710;Диван Лацио;ami;есть товары;1;0;1;70;0
+711;Кофемашина Jura IMPRESSA J9 One Touch б/у;600;пусто;10;10;0;31;0
+712;KEF Ci130.2CR;audioshop;есть товары;1;0;1;78;1
+713;Asus ROG Strix G16 2025 G614FH-RV057W;asusshop;есть товары;1;0;1;89;1
+714;Детское автокресло Cybex Cloud G3 i-Size Comfort;babylux;есть товары;1;0;1;64;1
+715;Гитара классическая Stagg C440 M;artshop;есть товары;2;0;2;0;0
+716;Диван модульный Бристоль;belmebel;пусто;0;0;0;0;0
+717;Игровая приставка Sony Playstation 5 Slim (с дисководом);belconsole;есть товары;3;0;3;3;3
+718;Увлажняющие перчатки маска для рук RolanJona, 1 пара;ashop;есть товары;10;9;1;218;9
+719;Ноутбук Samsung Galaxy Book4 Edge 15.6 NP750XQB-KA1HK;belm;есть товары;1;0;1;59;1
+720;BM 28 Тонометр плечевой (без сетевого адаптера);beurerbelarus;есть товары;2;1;1;187;2
+721;Bosch WFL 1601;btbu;есть товары;1;0;1;85;1
+722;Штукатурка для печей и каминов UNIPROX, 25кг.;bildshop;есть товары;4;3;1;0;0
+723;Автокресло детское Cybex Solution G2 Comfort Magic Black;7d;есть товары;7;6;1;49;7
+724;Моющий пылесос BORK V810 Neuron;bork;пусто;337;337;0;402;292
+725;Hp ProBook 450;byki;есть товары;1;0;1;0;0
+726;Chord Electronics Huei;audiohifi;есть товары;1;0;1;0;0
+727;Apple iPhone 17 Pro 256GB оранжевый eSIM;bystore;есть товары;2;0;2;95;2
+728;Xiaomi Портативная колонка Speaker XMYX04WM, серый;4mobile;есть товары;1;0;1;411;1
+729;кольцо артикул: СC44300226773;beluvelirtorg;пусто;0;0;0;18;0
+730;Тетрадь для лабораторных и практических работ по биолог...;chitatel;пусто;0;0;0;347;0
+731;Ламинат Kastamonu 32-Дуб Джонсон;centrpol;есть товары;1;0;1;1156;0
+732;"Пушкин в жизни; Спутники Пушкина";belkniga;есть товары;1;0;1;188;1
+733;Кукла мини L.O.L. Surprise! Mermaids Baby Sisters Tots;detmir;есть товары;5;4;1;0;0
+734;Степлер Berlingo, скобы №24/6-26/6, 25 л., 130 мм;delovoy;есть товары;2;0;2;211;1
+735;Замена дисплейного модуля iPhone 6 Plus;deal;есть товары;57;56;1;0;0
+736;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл);diamedicamed;есть товары;1;0;1;9;1
+737;Розетка стационарная наружная 124 3Р+РЕ 32А 380В IP44;elswi;есть товары;1;0;1;0;0
+738;Межкомнатная дверь Antique Luxe 1 ДГ Белая эмаль;dveritut;есть товары;1;0;1;0;0
+739;Автоматический тонометр для измерения артериального давления Omron/Омрон M2;da;есть товары;7;4;3;225;7
+740;Встраиваемая посудомоечная машина Bosch Serie 4 SPV4HMX10E;brestonline;ConnectionError;0;0;0;0;0
+741;Акустическая гитара Joie J-38AC (SB);crazysound;есть товары;1;0;1;188;1
+742;Микроволновая печь встраиваемая Bosch BFL634GW1;eurotechnika;есть товары;1;0;1;73;1
+743;Fujimi FJAR-EOSSE переходник с Canon;technix;есть товары;1;0;1;216;1
+744;Адаптер Canon EF-EOS R;fotera;есть товары;5;2;3;0;0
+745;Фотоаппарат беззеркальный Sony Alpha A6400 Body (ILCE-6400) Черный;fotomagazin;есть товары;1;0;1;202;1
+746;Игровая приставка Sony PlayStation 5 PRO (2 ревизия;gamepark;есть товары;3;0;3;0;0
+747;Газовая плита ПГ 6100-02 0010;gefestshop;есть товары;1;0;1;87;1
+748;EOS/Sony Nex Yongnuo с поддержкой автофокуса;fotosale;есть товары;1;0;1;0;0
+749;"6.7"" Смартфон Samsung Galaxy A56 256 ГБ черный";dns;есть товары;3;0;3;96;0
+750;Кольцо помолвочное с бриллиантом;goldkapriz;есть товары;39;0;39;77;2
+751;Yamaha TF1;globalsound;пусто;8;8;0;334;8
+752;Sony PlayStation 5 Slim + EA Sports FC;gamestore;есть товары;1;0;1;146;1
+753;Адаптер Milwaukee 4932367166;gost;есть товары;24;23;1;0;0
+754;Адаптер Viltrox EF-NEX IV (Canon EF - Sony;fotomix;есть товары;1;0;1;153;1
+755;Акустическая гитара Yamaha F310 TBS;guitarcity;есть товары;1;0;1;0;0
+756;Процессор AMD Ryzen Threadripper Pro 7995WX;gtx;есть товары;1;0;1;396;1
+757;Футболка KLTR «DARK KINDNESS» черная;ichiba;есть товары;1;0;1;0;0
+758;Кровать ГМ 8804;gomeldrev;есть товары;5;3;2;119;5
+759;Наушники Yamaha TW-E7B Blue;hifi;есть товары;1;0;1;0;0
+760;Холодильник Atlant ХМ-4423-060-N;holodilnik;есть товары;1;0;1;39;1
+761;Процессор AMD Ryzen 5 3600;e2;есть товары;2;0;2;174;0
+762;ПЭВМ-309268/Ryzen 5-7500F/16GB/SSD-1000GB/RTX-5060 8GB;impulsetrade;есть товары;1;0;1;80;0
+763;BOSCH diy SDS-plus Бур 8-460/400 (2609255515) Bosch;instrument;есть товары;1;0;1;0;0
+764;Процессор AMD Ryzen 5 7500F OEM;comp1;есть товары;1;0;1;14;1
+765;Фотоаппарат Canon EOS R1 Body;interfoto;есть товары;3;2;1;3;0
+766;Apple iPhone 17 Pro Max 1Tb Silver;igadget;есть товары;1;0;1;671;1
+767;Вампирский Манчкин;hobbygames;есть товары;10;9;1;69;10
+768;Керамическая плитка Керамин Стоунхендж 7 600х300;keramin;есть товары;2;1;1;0;0
+769;Монополия: Биткоин;igromaster;есть товары;1;0;1;265;1
+770;Мозаика шестигранная - игра Stellar 01034, 2399619;isu;есть товары;50;49;1;0;0
+771;Цифровое пианино Yamaha DGX-670B;klavisha;есть товары;1;0;1;117;1
+772;Ламинат Tulesna Selene Parquet 12 Патагония LF504-30;estet;есть товары;2;1;1;71;2
+773;Подвесная люстра Cloyd Apolliner 11537;homelight;есть товары;1;0;1;0;0
+774;Диван-кресло БАТЕРФЛЯЙ;kushetkahome;есть товары;80;79;1;0;0
+775;Ламинат Ideal Look Сосна Шик ID08;laminado;HTTPError;0;0;0;1;0
+776;Часы Ретро Механика - 77390264;luch;есть товары;1;0;1;109;0
+777;Процессор Ryzen 5 5500;ladybug;есть товары;3;2;1;43;3
+778;Ламинат Tarkett ANGLETERRE Ричмонд (Планка А);laminate;есть товары;2;1;1;40;2
+779;Газовая плита GEFEST ПГ 6100-01 0301;magazingefest;есть товары;1;0;1;36;1
+780;Бланк А4 с гос.символикой Почетная грамота, бумага мелованная;inkomservis;есть товары;1;0;1;40;1
+781;Коробка с карандашами: тексты, рисунки, дизайн;marks;есть товары;2;1;1;0;0
+782;Настенное бра Odeon Light Kasali 4990/1W;marketsveta;есть товары;1;0;1;0;0
+783;Диван-тахта б/у;kramba;есть товары;1;0;1;135;0
+784;Степлер - скобосшиватель №10 до 12 листов Deli;manera;есть товары;2;0;2;210;1
+785;Смартфон Apple iPhone 16 128GB зелёный;life;есть товары;66;64;1;0;0
+786;Gothic 1 Classic (PS5);magicgames;есть товары;1;0;1;3;1
+787;Видеокарта Asus RTX 5070 Prime OC Edition (PRIME-RTX5070-O12G);itmarket;есть товары;1;0;1;210;1
+788;Беспружинный матрас Action Classic 160 x 200;matras;есть товары;1;0;1;36;1
+789;Диван-кровать Тойво Malmo 81 (turquoise);mebelblizko;есть товары;1;0;1;0;0
+790;Опоры ходунки RO510;medtehno;есть товары;1;0;1;0;0
+791;Небулайзер компрессорный Prolife PN Compact;medprostor;пусто;2;2;0;207;2
+792;Экомебель тахта Алиса 4 В.1;mersi;пусто;12;12;0;169;11
+793;Домашний солевой галоингалятор СолаВита;medtehnika;есть товары;2;0;1;23;1
+794;Монитор Xiaomi Mi Gaming Monitor G25i 2026 ELA6734EU;mi;есть товары;1;0;1;105;1
+795;Посудомоечная машина Bosch SPV2IKX10E;masterdom;есть товары;1;0;1;39;1
+796;Кукла Barbie на пижамной вечеринке, BHV06 Mattel;mirdetstva;есть товары;1;0;1;86;1
+797;Кровать SIGNAL ASPEN Velvet Bluvel 14 серый/дуб 180/200;mismebel;есть товары;1;0;1;0;0
+798;Apple iPhone 18 Pro Max eSim 512GB;mobistore;есть товары;1;0;1;0;0
+799;Apple iPhone 18 Pro 256GB (черный);mts;есть товары;129;127;2;0;0
+800;Кофемолки Bosch MKM 6000;mmg;есть товары;1;0;1;322;1
+801;Apple iPhone 14 Pro Max 128GB Space Black;mobistock;есть товары;1;0;1;34;1
+802;Зонт RiSETIME Golf Automatic Umbrella Apple Green (Зеленое;miramax;пусто;0;0;0;295;0
+803;Шампунь-пенка для смягчения себорейных корочек 150 мл Biolane;mamashop;пусто;0;0;0;617;0
+804;Шуруповерт Makita DTD153Z (без АКБ);megaliner;есть товары;1;0;1;188;1
+805;Кровать Фелиция ММ-444-02/18М;molodechnomebel;есть товары;1;0;1;0;0
+806;Масло Yamaha KEY OIL MEDIUM;muz;есть товары;1;0;1;32;1
+807;Тонометр автоматический PIC Solution mobileRAPID;bymed;есть товары;1;0;1;253;1
+808;Электроакустическая гитара Yamaha FGX-820CBLK;muzforte;есть товары;1;0;1;0;0
+809;Скрипка Yamaha V3SKA 1/2;muzzone;есть товары;1;0;1;470;1
+810;3D принтер Bambu Lab H3C Combo;mwi;есть товары;1;0;1;0;0
+811;"Диван-кровать Финка ДК на НПБ ""Регина-45.2"" (Siesta Grey)";aksamit;пусто;18;18;0;157;18
+812;ТОНОМЕТР OMRON RS1;tonometr;есть товары;1;0;1;45;1
+813;Гитара классическая CS40 Yamaha;muzshop;есть товары;1;0;1;50;1
+814;Кровать 2-х ярусная Мийа А -Дуб молочный/Венге (МК;mebio;есть товары;1;0;1;0;0
+815;Yamaha MG06X Микшерный пульт;musicpro;пусто;10;10;0;151;10
+816;iPhone 17e;mystore;есть товары;2;1;1;0;0
+817;Материнская плата ASUS B850 Max Gaming WiFi;mypc;есть товары;3;1;2;90;3
+818;God of War (Хиты PlayStation) [PS4, русские субтитры];mydevice;пусто;0;0;0;154;0
+819;Варочная панель Bosch PIE631HB1E;newton;есть товары;1;0;1;0;0
+820;Yamaha SC-KB851 Softcase;musicshop;есть товары;1;0;1;558;1
+821;Кровать Норсан ИВ-125.04;mystar;пусто;0;0;0;96;0
+822;Гитара акустическая Yamaha FG800 NT;musicmarket;пусто;6;6;0;630;6
+823;Телефон Samsung Galaxy S25 Ultra SM-S938B 12GB/256GB (черный;onliner;есть товары;3;1;2;0;0
+824;Накладка LOCKSTYLE ET R цвет BBN (графит);newdesign;есть товары;1;0;1;0;0
+825;Степлер №10 15л Nowa-10/S Kangaro розовый;office;есть товары;1;0;1;285;1
+826;А. С. Пушкин. Комплект из 5 книг;oz;есть товары;2;0;2;0;0
+827;Монитор Samsung ViewFinity S8 LS27B800PXIXCI;multimart;есть товары;60;59;1;590;60
+828;Краска Luxium Окна и Двери п/мат BW 0,75л;oma;пусто;0;0;0;58;0
+829;Маркеры перманентные STAEDTLER Lumocolor 314;penbox;есть товары;5;3;1;8;4
+830;Степлер №10 до 12 листов FORPUS;officemag;есть товары;1;0;1;128;1
+831;Компьютер AMD Ryzen 7 5700G ( 1N2113 );pcmarket;пусто;0;0;0;23;0
+832;Диван «Беллини» (15EL15ER), ткань, 19 группа, выдвижной электрический;pinskdrev;есть товары;1;0;1;0;0
+833;"Степлер скобозабивной Kangaro ""TS-414R/Z""";officetonmarket;есть товары;1;0;1;671;1
+834;"Ручка-роллер ""EnerGel BLN15""";officeton;есть товары;3;0;3;696;3
+835;Кольцо переходное Pentax 67 на Canon EOS;optizona;есть товары;1;0;1;37;1
+836;Yamaha FG800;piano;есть товары;4;1;3;57;4
+837;Межкомнатная дверь Исток Дорс Некст 601;profdoors;есть товары;1;0;1;0;0
+838;"Lenovo A3300. Тач скрин 7"", Black AP070207 207011100025";nbparts;есть товары;1;0;1;453;1
+839;Лестница Bestway 58395/58336/58097 (4 ступ.);poolstore;есть товары;2;0;1;115;1
+840;Кондиционер Samsung AR18BXHQASINUA;prozakaz;есть товары;50;49;1;269;50
+841;DDR IV 32Gb KiTof2 PC-32000 4000MHz G.Skill Ripjaws;mirpk;есть товары;1;0;1;569;0
+842;Усилитель интегрированный Yamaha A-S701 Black;pult;есть товары;1;0;1;129;1
+843;Смеситель для кухни Ledeme L4395;santime;есть товары;1;0;1;0;0
+844;Ламинат EGGER Pro Large Aqua+ 4V EPL185 Дуб;sdelaipokupki;есть товары;1;0;1;29;1
+845;Смеситель для умывальника высокий Raglo R20.15.03, золотой сатин;santehnikaplus;есть товары;1;0;1;0;0
+846;Компьютер игровой RAMBY Gamer на базе процессора AMD;ram;есть товары;42;0;42;92;6
+847;Кольцо с лунным камнем и шпинелью;septaria;есть товары;3;0;3;0;0
+848;Мини-ПК Ninkear M7 (AMD Ryzen 5 7430U, 16GB/512GB);reton;есть товары;1;0;1;325;1
+849;FELIMAХ ДУ-16/1050Э(462100000)FELIMAX ДУ-16/1050Э FELIMAX, Дрель ударная, 220 В/50;sfera;пусто;1;1;0;1;1
+850;Пильный диск по дереву Milwaukee CSB P W;redtool;есть товары;22;0;22;253;22
+851;Сушильная машина Bosch WQG1417EPL;rtk;есть товары;1;0;1;579;1
+852;Sigma USB Dock;sigmafoto;есть товары;1;0;1;52;1
+853;Кабель акустический, 2х0.25мм, красно-черный, 100м PROCONNECT;radiomarket;есть товары;1;0;1;866;1
+854;Процессор AMD Ryzen 7 5800X;server;есть товары;3;1;2;111;3
+855;Citilux Гера-1 CL444130 Люстра подвесная витражная Бронза;smartlamp;есть товары;1;0;1;0;0
+856;"Кольцо ""Клевер"" с бриллиантами и танзанитом из белого";oro;есть товары;30;29;1;282;24
+857;Смартфон SAMSUNG Galaxy S25 Ultra SM-S938B 1TB (черный;silaby;есть товары;1;0;1;426;0
+858;Наушники Samsung Galaxy Buds 3 Pro (серебристый);shopby;есть товары;23;3;20;78;5
+859;Комплект инсталляции GROHE Rapid SL 3 в 1;santehall;есть товары;4;0;4;127;4
+860;Телефон Apple iPhone 17 Pro 256GB (серебристый);rulez;есть товары;19;15;4;682;19
+861;Штукатурка Люкс 25кг цемент.защит.отдел.***;stmg;есть товары;1;0;1;195;1
+862;Xiaomi 33W 10000mah pocket edition Pro Pale (синий);netbox;есть товары;1;0;1;464;1
+863;Кабель межблочный Van Den Hul The Second RCA;sound;есть товары;2;1;1;137;2
+864;География. География Беларуси. 9 класс. Тетрадь для практических;syndykznaniy;есть товары;1;0;1;66;1
+865;Люстра потолочная YW301/6 золото;svetstudio;есть товары;1;0;1;0;0
+866;Миксер Bosch MFQ 3010;tecno;есть товары;50;49;1;0;0
+867;Люстра подвесная NewRgy 8775/12CR CHROME+WHITE, 12×40 Вт, хромированная;svetilnik;есть товары;3;2;1;0;0
+868;iPhone 17 PRO MAX;technobar;есть товары;1;0;1;0;0
+869;Шпаклевка КНАУФ Фуген, 10 кг, гипсовая, шт.;stroybaza;есть товары;3;2;1;345;0
+870;Tissot Pr 100;swisstime;есть товары;20;0;20;188;0
+871;Смартфон Samsung Galaxy S25 Ultra 12GB/256GB (SM-S938BZKBCAU) черный;tehnozorka;есть товары;1;0;1;0;0
+872;Холодильник ATLANT ХМ 6024-031;techshop;есть товары;1;0;1;28;1
+873;Холодильник TECHNO FN2-47S SS;techno;есть товары;1;0;1;0;0
+874;Кондиционер Samsung AR24BXHQASINUA;timeshop;есть товары;49;48;1;0;0
+875;Щиток в морозильную камеру холодильника широкая Indesit, Ariston;tehnomir;есть товары;1;0;1;257;1
+876;Apple iPhone 14 512GB (полуночный);texnomir;есть товары;1;0;1;17;1
+877;Аккумулятор Canon BP-709;technix;есть товары;1;0;1;216;1
+878;Телефон Apple iPhone 15 Pro Max 256GB воcстановленный;strelaonline;есть товары;8;0;8;199;8
+879;Смеситель с гигиеническим душем Shevanik S9905T;toras;есть товары;2;0;2;0;0
+880;Смартфон Apple iPhone 16 128GB (розовый);theapple;есть товары;2;0;2;105;2
+881;Стиральная машина с фронтальной загрузкой Bosch WGE03209PL;ucenenka;есть товары;1;0;1;0;0
+882;Модуль Ippon 1180662 Dry Contacts card Innova RT33;tehnobars;есть товары;24;23;1;578;24
+883;Casio Collection MTP-VD01D-1E2;timy;есть товары;1;0;1;97;1
+884;Серебряное кольцо с фианитом;slavia;есть товары;30;0;30;88;1
+885;Процессор AMD Ryzen 9 3900X;uni;есть товары;1;0;1;98;1
+886;E0250 Аккумуляторная дрель-шуруповерт Profipower MKBL-18BM;vityaztools;есть товары;1;0;1;16;1
+887;Футорка Valfex НР 1″ — ВР 3/4″ (180/10);vanstrong;пусто;0;0;0;0;0
+888;Ручки для раздвижных дверей Punto - Soft LINE;thedoors;есть товары;4;0;4;122;4
+889;Диван-кровать Cтелла прямой 195 см коричневый;vsedivany;есть товары;2441;2440;1;0;0
+890;Casio PRW-B1000-1E;tempus;есть товары;25;24;1;114;1
+891;Бумага для записей (блок для заметок) 85мм*85мм*90мм ЭКО;veryby;есть товары;1;0;1;278;1
+892;"Детский конструктор ""Классик"" ""Город. Пожарная часть-1.6"" (187 элементов)";towntoys;есть товары;61;60;1;168;61
+893;Акриловая ванна Asten Readle Weber AR0420-15070 (150x70);vodopad;есть товары;1;0;1;77;1
+894;ТОНОМЕТР OMRON M1 Basic (HEM-7121-J-AF);tonometr;есть товары;1;0;1;45;1
+895;Вертикальный беспроводной моющий пылесос Kitfort KT-5232;naskidke;есть товары;2;0;2;105;1
+896;Блендер стационарный DEXP SB-1800A;vtitechno;есть товары;1;0;1;61;1
+897;Процессор AMD Ryzen 7 5700X;xcore;есть товары;1;0;1;190;0
+898;Robux Roblox на Xbox Series X/S;digitalhouse;есть товары;1;0;1;0;0
+899;Наручные часы Casio / BMS-500D-1ADF;time;пусто;0;0;0;190;0
+900;Кровать «Мия» (сп. место 160х200см);zmfshop;пусто;0;0;0;66;0
+901;Монитор Samsung Essential S3 LS27F320GAIXCI;foxstore;пусто;0;0;0;0;0
+902;Сверло центровочное MAYKESTAG HSS DIN 333, форма A;toolsbox;есть товары;31;9;11;87;0
+903;Холодильник Bosch Serie 4 KIN86VFE0;teono;есть товары;4;3;1;0;0
+904;"Настольная карточная игра ""Мафия. Вся семья в сборе""";vovka;есть товары;1;0;1;267;1
+905;6537/8C MODERNI LN23 112 золотой Люстра потолочная G9;zasvetom;есть товары;1;0;1;44;1
+906;Компактная игра в дорогу Бархатные Раскраски (Арт. ВВ2182);znaemigraem;есть товары;1;0;1;264;1
+907;Дрель-шуруповерт TOTAL TDLI122061;totaltools;есть товары;1;0;1;395;1
+908;Детская коляска Pituso Mayla Plus 2 в 1;zhuzhu;есть товары;1;0;1;158;0
+909;Книга канцелярская А4, 96л, клетка, твердый переплет, офсет;seviar;есть товары;5;0;5;5;5
+910;БУ процессор AMD Ryzen 5 5600G (Socket AM4);dogmacomp;есть товары;1;0;1;101;1
+911;Картридж Hi-Black (HB-CB435A/ CB436A/ CE285A) для HP LJ;ebrest;есть товары;40;39;1;179;40
+912;Игровой ноутбук Lenovo LOQ;100nout;есть товары;1;0;1;0;0
+913;Ламинат Kastamonu Floorpan Amber Дуб Неман (FP1106);yoo;есть товары;1;0;1;228;1
+914;Смартфон Samsung Galaxy S26;21vek;есть товары;60;28;32;0;0
+915;Камера Xiaomi Smart Camera C302;xistore;есть товары;1;0;1;99;1
+916;Смартфон Apple iPhone 16 128GB (белый);ultra;есть товары;4;0;1;1075;4
+917;Samsung Galaxy S26 FE;1k;есть товары;20;0;20;56;12
+918;Вытяжка AKPO Classic 50;akro;есть товары;3;0;3;55;3
+919;SAMSUNG Смартфон Samsung Galaxy;5element;есть товары;20;0;20;0;0
+920;Приточно-вытяжная установка Mitsubishi Electric;310;есть товары;1;0;1;100;1
+921;Смартфон Apple iPhone 18;a1;есть товары;20;0;20;0;0
+922;Детский игровой конструктор Lego;alltoys;есть товары;7;0;7;0;0
+923;Компьютер на базе AMD;4pc;есть товары;20;0;20;58;8
+924;Стол журнальный FLIP, орех/черный;akshome;есть товары;1;0;1;2;0
+925;Евроограждение 3d забор (1,73;areada;пусто;1;1;0;18;1
+926;Телефон Apple iPhone 17;24shop;есть товары;15;0;15;5;0
+927;Bambu lab PLA Silk+;3db;есть товары;2;0;2;0;0
+928;Компьютер SkySystems модель Sky-A;amd;есть товары;20;3;17;71;20
+929;Матрас анатомический PurEnergy Support;askona;есть товары;2;1;1;0;0
+930;Гитара электроакустическая Cort AD810E-OP;artshop;есть товары;1;0;1;0;0
+931;Люлька Cybex Cot S;7d;есть товары;36;23;13;79;36
+932;Кофемашина Jura Impressa S9;600;есть товары;11;9;1;31;0
+933;Кровать «Монако» с подъемным;ami;есть товары;4;0;4;73;0
+934;Процессор AMD Ryzen 5;224;есть товары;22;9;13;260;22
+935;Asus ROG Strix G16;asusshop;есть товары;18;0;6;106;18
+936;Диван угловой Бристоль 261-169см;belmebel;пусто;0;0;0;0;0
+937;Sony PlayStation 5 DualSense;4play;есть товары;2;0;2;57;2
+938;Увлажняющие перчатки маска для;ashop;есть товары;9;6;3;219;9
+939;Игровая приставка Sony Playstation;belconsole;есть товары;5;0;5;6;5
+940;Cybex Gazelle S Cot;babylux;есть товары;1;0;1;64;1
+941;KEF Ci130.2CS;audioshop;есть товары;1;0;1;78;1
+942;Игровой ноутбук ASUS TUF;belm;есть товары;2;0;2;59;2
+943;Lenovo IdeaPad 520-15IKB;byki;есть товары;1;0;1;0;0
+944;BM 40 Тонометр плечевой;beurerbelarus;есть товары;3;1;2;189;3
+945;Bosch WLF 16261;btbu;есть товары;1;0;1;85;1
+946;Диван-кровать Клик-кляк 8 ДК;aksamit;есть товары;18;0;18;157;18
+947;Портландцемент М500 Д20 25;bildshop;пусто;5;5;0;10;0
+948;Ламинат Tarkett Дуб светлый;centrpol;есть товары;2;0;2;1157;0
+949;Apple iPhone Air 256GB;bystore;есть товары;1;0;1;94;1
+950;Focal Access 130 AC;audiohifi;есть товары;1;0;1;0;0
+951;Замена дисплейного модуля iPhone;deal;есть товары;58;26;32;0;0
+952;Xiaomi Портативная колонка Speaker;4mobile;есть товары;4;0;4;414;4
+953;кольцо артикул: С930400226773;beluvelirtorg;пусто;0;0;0;18;0
+954;English Vocabulary. Тетрадь-словарь по;chitatel;есть товары;2;0;2;351;2
+955;Степлер Berlingo, скобы №24/6-26/6;delovoy;есть товары;7;0;7;220;6
+956;Кожный клей медицинский хирургический;diamedicamed;есть товары;1;0;1;9;1
+957;Тонометр автоматический PIC Solution;bymed;есть товары;5;0;1;263;5
+958;Розетка переносная 213 2Р+РЕ;elswi;есть товары;1;0;1;0;0
+959;Александр Сергеевич Пушкин. Биография;belkniga;есть товары;6;3;3;199;6
+960;Акустическая гитара Joie J-38AC;crazysound;есть товары;2;0;2;189;2
+961;Моющий пылесос BORK V810;bork;пусто;337;337;0;402;292
+962;Межкомнатная дверь Antique Luxe;dveritut;есть товары;6;0;6;0;0
+963;Фотоаппарат Canon EOS 2000D;fotera;есть товары;1;0;1;0;0
+964;Кукла модельная Demi Star;detmir;есть товары;25;0;25;0;0
+965;Автоматический тонометр для измерения;da;есть товары;20;1;19;244;20
+966;Sony PlayStation Portal (Black);gamepark;есть товары;1;0;1;0;0
+967;Фотоаппарат беззеркальный Sony Alpha;fotomagazin;есть товары;28;0;23;229;28
+968;Fotokvant TF-334 (адаптер 1/4;fotosale;есть товары;1;0;1;0;0
+969;Газовая плита ПГ 6100-03;gefestshop;есть товары;6;0;4;92;6
+970;PlayStation 5 Pro c;gamestore;есть товары;1;0;1;146;1
+971;Кольцо с бриллиантами;goldkapriz;есть товары;39;0;39;91;0
+972;Адаптер Milwaukee 4932430465;gost;есть товары;24;23;1;0;0
+973;Акустическая гитара Yamaha FG720SL;guitarcity;есть товары;1;0;1;0;0
+974;Yamaha TF3;globalsound;пусто;8;8;0;334;8
+975;Процессор AMD Ryzen 3;e2;есть товары;13;1;12;174;0
+976;Микроволновая печь встраиваемая Bosch;eurotechnika;есть товары;53;34;15;130;53
+977;Встраиваемая посудомоечная машина Bosch;brestonline;ConnectionError;0;0;0;0;0
+978;"6.7"" Смартфон Samsung Galaxy";dns;есть товары;20;0;20;118;0
+979;Футболка KLTR «KINDNESS» черная;ichiba;есть товары;1;0;1;0;0
+980;Кровать ГМ 6581-1;gomeldrev;есть товары;2;1;1;116;2
+981;Холодильник Atlant ХМ 4421-069;holodilnik;есть товары;1;0;1;39;1
+982;ПЭВМ-303784/Ryzen 5 5600X/16GB/SSD-1000GB/RTX-5050 8GB;impulsetrade;пусто;0;0;0;80;0
+983;Легендарный Манчкин;hobbygames;есть товары;10;9;1;69;10
+984;BOSCH Круг отрезной SfM;instrument;есть товары;3;0;3;0;0
+985;Адаптер Viltrox EF-NEX IV;fotomix;есть товары;1;0;1;153;1
+986;Керамическая плитка Керамин Морена;keramin;есть товары;2;0;2;0;0
+987;Объектив Canon RF 20mm;interfoto;есть товары;5;2;3;3;0
+988;Дракончик - логическая игра;isu;есть товары;50;49;1;0;0
+989;Процессор AMD Ryzen 7;comp1;пусто;0;0;0;10;0
+990;Кресло-кровать АККОРД;kushetkahome;есть товары;80;79;1;0;0
+991;Цифровое пианино Yamaha Arius;klavisha;есть товары;10;0;7;127;10
+992;Процессор AMD Ryzen 9;gtx;пусто;20;20;0;415;20
+993;Ламинат Tulesna Selene Parquet;estet;есть товары;8;0;8;76;8
+994;Люстра на штанге Cloyd;homelight;есть товары;24;0;24;0;0
+995;Бланк А4 с гос.символикой;inkomservis;есть товары;2;0;2;41;2
+996;Ламинат Ideal Look Дуб;laminado;есть товары;20;14;6;97;20
+997;Часы Casual - 71650548;luch;есть товары;1;0;1;109;0
+998;Ламинат Tarkett ANGLETERRE Белгравия;laminate;есть товары;1;0;1;40;1
+999;Диван Ганновер 2 угловой;kramba;есть товары;3;0;3;137;0
+1000;Процессор Ryzen 5 5600;ladybug;есть товары;5;4;1;45;5
+1001;Газовая плита GEFEST ПГ;magazingefest;есть товары;20;0;10;55;20
+1002;Коробка с карандашами: тексты;marks;есть товары;2;1;1;0;0
+1003;Наушники Yamaha TW-E7B Black;hifi;есть товары;1;0;1;0;0
+1004;Tomb Raider I-III Remastered;magicgames;есть товары;2;0;2;4;2
+1005;Степлер Kangaro HS-J10 (20;manera;есть товары;1;0;1;210;1
+1006;Бра настенное Axel Loft;marketsveta;пусто;6;6;0;6;6
+1007;Диван-кровать Тойво Malmo 72;mebelblizko;есть товары;1;0;1;0;0
+1008;Посудомоечная машина Bosch SMS25AI05E;masterdom;есть товары;1;0;1;39;1
+1009;Тонометр механический Microlife AG1-30;medtehno;есть товары;2;0;1;0;0
+1010;Галоингалятор сухой солевой аэрозольтерапии;medtehnika;есть товары;2;0;1;23;1
+1011;Беспружинный матрас Action Classic;matras;есть товары;6;0;6;41;6
+1012;Кровать с под. мех.;mebio;есть товары;5;4;1;0;0
+1013;Экомебель тахта Алиса 4;mersi;пусто;12;12;0;168;10
+1014;Apple iPhone 17 Pro;igadget;есть товары;21;0;21;692;21
+1015;Электронный термометр PROLIFE PDT500;medprostor;пусто;8;8;0;211;8
+1016;Миксеры Bosch MFQ 3010;mmg;есть товары;1;0;1;322;1
+1017;Шкаф 2-х дверный модульная;mismebel;есть товары;3;1;2;0;0
+1018;Apple iPhone Duo 1TB;mobistore;есть товары;1;0;1;0;0
+1019;Apple iPhone 14 Pro;mobistock;есть товары;2;0;2;35;2
+1020;Смартфон Xiaomi Redmi Note;mi;есть товары;12;0;12;119;12
+1021;Дрель-шуруповерт Makita DDF482Z (без;megaliner;есть товары;1;0;1;188;1
+1022;Кровать Лоренцо ММ-438-02/18М;molodechnomebel;есть товары;1;0;1;0;0
+1023;Смартфон Apple iPhone 17;mts;есть товары;576;559;17;0;0
+1024;Кукла Hasbro Baby Alive;mirdetstva;есть товары;3;0;3;88;3
+1025;Видеокарта Asus RTX 5070Ti;itmarket;есть товары;4;0;4;213;4
+1026;KERASYS ADVANCED KERATIN BOND;mamashop;есть товары;6;0;6;626;6
+1027;Монополия: Рик и Морти;igromaster;есть товары;1;0;1;266;1
+1028;Сменные насадки Xiaomi MiJia;miramax;есть товары;20;19;1;323;20
+1029;Масло Yamaha ROTOR Oil;muz;есть товары;2;0;2;33;2
+1030;Скрипка Yamaha V3SKA 3/4;muzzone;есть товары;1;0;1;470;1
+1031;Лазерный станок Bambu Lab;mwi;есть товары;1;0;1;0;0
+1032;Гитара классическая R65S Kremona;muzshop;есть товары;1;0;1;50;1
+1033;Гитара акустическая Yamaha F310;musicmarket;есть товары;1;0;1;608;1
+1034;Wi-Fi система ASUS ZenWiFi;mypc;есть товары;4;1;3;91;4
+1035;Yamaha MG10XU Микшерный пульт;musicpro;пусто;10;10;0;151;10
+1036;Акустическая гитара Yamaha FS-820;muzforte;есть товары;5;2;3;0;0
+1037;Кровать 900 3я Сноули;mystar;есть товары;1;0;1;98;1
+1038;iPhone Air;mystore;есть товары;12;11;1;0;0
+1039;God of War (Хиты;mydevice;есть товары;5;0;5;159;5
+1040;Электрический чайник Bosch TWK8611P;newton;есть товары;1;0;1;0;0
+1041;Смартфон Apple iPhone 16;life;есть товары;51;33;9;0;0
+1042;Степлер №24 25л. Nowa-35/S-Pink;office;есть товары;1;0;1;285;1
+1043;Накладка LOCKSTYLE ET R;newdesign;есть товары;2;0;2;0;0
+1044;Телефон Samsung Galaxy A57;onliner;есть товары;10;0;10;0;0
+1045;Краска FLAGMAN 38 обои;oma;есть товары;4;0;4;60;0
+1046;"Ручка-роллер ""Think""";officeton;есть товары;1;0;1;694;1
+1047;"Степлер скобозабивной Miles ""M53110/T""";officetonmarket;есть товары;1;0;1;671;1
+1048;Монитор Samsung ViewFinity S7;multimart;есть товары;60;58;2;590;60
+1049;А. С. Пушкин. Стихи;oz;есть товары;4;1;3;0;0
+1050;Thomann Cover Yamaha MG10XU;musicshop;есть товары;1;0;1;558;1
+1051;Степлер KANEX NR-10, цвета;officemag;есть товары;2;1;1;129;2
+1052;Угловой диван «Адалон 1»;pinskdrev;есть товары;1;0;1;0;0
+1053;Кольцо переходное Veber T2;optizona;есть товары;1;0;1;39;1
+1054;Lenovo A3300. Тач скрин;nbparts;есть товары;20;19;1;483;20
+1055;Ручки шариковые STAEDTLER ball;penbox;есть товары;14;4;4;14;10
+1056;Yamaha C-40M;piano;есть товары;1;0;1;54;1
+1057;Саундбар Samsung HW-B650F;prozakaz;есть товары;50;49;1;269;50
+1058;Вертикальный беспроводной моющий пылесос;naskidke;есть товары;6;0;6;109;4
+1059;Фильтр песочный Aquaviva HS1050;poolstore;есть товары;3;1;1;116;2
+1060;Компьютер AMD Ryzen 5;pcmarket;есть товары;40;11;29;62;40
+1061;Усилитель интегрированный Yamaha A-S3200;pult;есть товары;1;0;1;129;1
+1062;Межкомнатная дверь Исток Дорс;profdoors;есть товары;24;0;24;0;0
+1063;Смеситель для кухни Ledeme;santime;есть товары;24;0;24;0;0
+1064;Смеситель для умывальника Raglo;santehnikaplus;есть товары;5;0;5;0;0
+1065;Компьютер игровой RAMBY Storm;ram;есть товары;42;0;42;92;6
+1066;Пильный диск по алюминию;redtool;есть товары;8;0;8;244;8
+1067;Мини-ПК Ninkear M6 (AMD;reton;пусто;0;0;0;317;0
+1068;Кабель ШГЭС-2, 2 жилы;radiomarket;есть товары;1;0;1;866;1
+1069;Стиральная машина Bosch Serie;rtk;есть товары;2;0;2;580;2
+1070;"Кольцо ""Сердце"" с сапфиром";oro;есть товары;30;29;1;282;24
+1071;Телефон Apple iPhone 18;rulez;есть товары;19;0;19;682;19
+1072;Xiaomi 4K Monitor A27U;netbox;есть товары;1;0;1;464;1
+1073;DDR IV 32Gb KiTof2;mirpk;есть товары;2;0;2;570;0
+1074;Комплект инсталляции GROHE Rapid;santehall;есть товары;10;4;6;133;10

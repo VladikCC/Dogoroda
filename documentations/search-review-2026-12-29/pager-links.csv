@@ -1,0 +1,8 @@
+﻿shop;query;prior;first;additional;link
+hobbygames;Каркассон;11;20;2;"[[""/catalog/search"", {""page"": ""2""}, [], ""2""]]"
+igromaster;манчкин;12;20;20;"[[""/catalog/"", {""q"": ""манчкин"", ""PAGEN_2"": ""2""}, [], ""2""]]"
+musicpro;yamaha;16;16;16;"[[""/index.php"", {""dispatch"": ""products.search"", ""pname"": ""Y"", ""search_performed"": ""Y"", ""pcode_from_q"": ""Y"", ""q"": ""yamaha"", ""page"": ""2""}, [""cm-history"", ""ty-pagination__item"", ""cm-ajax""], ""2""]]"
+officetonmarket;бумага;24;24;0;"[[""/catalog/bumaga-dlya-printera-58375/"", {""PAGEN_1"": ""2""}, [""ajaxLink""], ""2""]]"
+redtool;шуруповерт;19;24;24;"[[""/index.php"", {""dispatch"": ""products.search"", ""pname"": ""Y"", ""search_performed"": ""Y"", ""pcode_from_q"": ""Y"", ""q"": ""шуруповерт"", ""page"": ""2""}, [""cm-history"", ""ty-pagination__item"", ""cm-ajax""], ""2""]]"
+tempus;casio;62;62;0;"[[""/catalog/watches/casio/"", {""q"": ""casio"", ""PAGEN_1"": ""2""}, [""pagination__action"", ""msh-pager__page""], ""2""]]"
+time;серьги;23;24;24;"[[""/search/"", {""q"": ""серьги"", ""sort_type"": ""show_counter"", ""PAGEN_1"": ""2""}, [""item""], ""2""]]"

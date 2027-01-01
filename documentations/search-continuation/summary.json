@@ -1,0 +1,71 @@
+{
+  "approved": 86,
+  "members": 382,
+  "browser": 34,
+  "cards": 5336,
+  "partial": 7,
+  "offline_recovered": 4,
+  "sorted": 31,
+  "shop_runs": 135,
+  "api-before": {
+    "db_s": 5.198,
+    "api_s": 5.501
+  },
+  "api-final": {
+    "db_s": 6.53,
+    "api_s": 7.105
+  },
+  "original": {
+    "TP": 76,
+    "FN": 395,
+    "?": 12,
+    "TN": 32,
+    "offer_only": 7,
+    "FP": 47
+  },
+  "matched_FN_in_live": {
+    "vsedivany": 6,
+    "mersi": 61,
+    "belkniga": 98,
+    "oz": 5,
+    "beurerbelarus": 9,
+    "eurotechnika": 32
+  },
+  "new_errors": 28,
+  "leaders_aligned": 27,
+  "before": {
+    "precision": 0.9959918822932522,
+    "recall": 0.9765694955725799
+  },
+  "final": {
+    "precision": 0.9976173578018859,
+    "recall": 0.9789573176798329
+  },
+  "start_seconds": [
+    1.4616,
+    1.0602,
+    2.5218
+  ],
+  "cycle7_seconds": [
+    1.4122,
+    1.0202,
+    2.4355
+  ],
+  "final_seconds": [
+    2.1882,
+    1.4926,
+    3.6808
+  ],
+  "tests": 237,
+  "live_stores": 42,
+  "control_fuzzy_10": {
+    "fuzzy": "True",
+    "inaccuracy": "10",
+    "TP": "217",
+    "TN": "250",
+    "FP": "0",
+    "FN": "33",
+    "precision": "1.0",
+    "recall": "0.868"
+  }
+}

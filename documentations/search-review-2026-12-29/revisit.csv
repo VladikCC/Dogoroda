@@ -1,0 +1,7 @@
+﻿shop;query;status;error;first_page;kept;detail
+texnomir;Samsung;404;HTTPError;0;0;[]
+stroimaterial;цемент;;ConnectionError;0;0;[]
+kseon;принтер;200;;20;0;[]
+kseon;HP;200;;20;0;[]
+naskidke;чайник;200;;88;1;"[""Электрочайник Maunfeld MGK-635DGR"", ""75"", ""https://xn----7sbnenlcs2b.xn--90ais/лот/электрочайник-maunfeld-mgk-635dgr.html"", [], """", """", {}, ""outside_product_path""]"
+naskidke;холодильник;200;;37;21;"[""Холодильник EXITEQ EXR206"", ""567.1"", ""https://xn----7sbnenlcs2b.xn--90ais/лот/холодильник-exiteq-exr206.html"", [], """", """", {}, ""outside_product_path""]"

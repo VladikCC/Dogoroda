@@ -1,0 +1,1079 @@
+﻿q_id;query;eligible;winner;price;decision;best_by_meaning;title
+1;Lenovo;4;16;480.0;j;False;Системный блок Lenovo
+2;samsung;1567;717;6.0;r;False;Мешок пылесоса Samsung для сбора пыли одноразовый VP95B,VP77B
+3;IRSe;2;2;3850.0;Y;True;IRSe 1780-PB
+4;ryzen;218;218;140.0;Y;True;Процессор AMD Ryzen 3 3100 (Socket AM4) tray
+5;iphone;869;1035;2.98;z;False;iPhone 4S Anti Dust Net Cover
+6;Mitsubishi;2;1;1999.0;B;True;Проветриватель Mitsubishi Electric Lossnay VL-100EU-E
+7;Bambu;12;2;40.0;B;True;Bambu lab PETG Basic (без катушки)  1.75 мм 1кг., темно-бежевый (Dark Beige) — 30403
+8;xiaomi;119;3;15.0;B;True;Xiaomi Зубная нить D1, 50 штук, фиолетовый
+9;playstation;73;50;39.0;e;False;Звезды Телешоу (TV SuperStars) Русская Версия с поддержкой PlayStation Move (PS3)
+10;Jura;0;;;;;
+11;Cybex;25;19;93.15;b;False;Москитная сетка Cybex Priam
+12;коляска;96;33;407.0;D;True;Прогулочная коляска Pituso Ruta
+13;котята;10;5;35.7;p;False;Взрывные котята 18+
+14;akpo;48;26;280.5;B;True;Вытяжка AKPO P-3050 black (черный) WK-7
+15;диван;219;21;249.0;Y;True;Диван Лацио
+16;стул;3;2;149.0;Y;True;Стул KORD HOKER, белый/дерево
+17;lego;35;35;40.8;B;True;Конструктор LEGO Classic 11039 Креативная еда
+18;плитка;23;14;10.08;D;True;Керамическая плитка Керамин Тефра 7Д 750х250
+19;гитара;171;139;6.1;h;False;"Журнал-Альманах ""Белорусская гитара""  ЖА БГ-3 ООО ""НПКФ ""Синтомс"""
+20;маска;7;7;14.56;D;True;Коллагеновая маска под глаза с био-золотом Crystal Collagen Gold Powder Eye Mask
+21;фен;61;1;40.74;Y;True;Складной дорожный фен для волос Nova TC 1395, 1000W
+22;матрас;44;3;254.0;D;True;Матрас анатомический BALANCE 2Sides 80x200
+23;ROG Strix;23;13;153.0;Y;True;Asus ROG Strix Impact III
+24;denon;0;;;;;
+25;yamaha;373;376;15.0;s;False;Гитара классическая Yamaha С40 в аренду
+26;кабель;67;54;0.68;D;True;Кабель АВВГ-Пнг(А)-LS 2х2,5(ож)-0,66 (чёрный)
+27;Electronics;1;3;4390.0;j;False;Chord Electronics Huei
+28;kef;15;1;657.0;B;True;KEF Ci100.2QR
+29;cybex;58;56;140.0;b;False;Дождевик Cybex Beezy
+30;Пушкин;97;69;1.78;Y;True;"Сказки Пушкин Александр
+                                            (2022)"
+31;ноутбук;10;3;3097.6;Y;True;Ноутбук Samsung Galaxy Book4 Edge 15.6 NP750XQB-KA1HK
+32;кольцо;823;817;45.0;Y;True;Серебряное кольцо сердце. 1019
+33;BM;15;1;106.41;Y;True;Тонометр плечевой Beurer BM 23
+34;штукатурка;3;2;9.89;D;True;Штукатурка цементная Ceresit 25 кг
+35;V810;1;1;4100.0;Y;True;Моющий пылесос BORK V810 Neuron
+36;Bosch;180;61;23.5;l;False;Щетки стеклоочистителя Bosch 3397005158
+37;bosch;123;20;5.33;B;True;BOSCH Круг отрезной SfM 115-25-2223 по металлу (2608603164) Bosch
+38;HP;3;3;480.0;B;True;Hp ProBook 450
+39;mobilerapid;1;1;350.0;Y;True;Тонометр автоматический PIC Solution mobileRAPID
+40;дуб;549;10;23.9;F;True;Ламинат Kastamonu FP621-Дуб Трезор
+41;тетрадь;53;39;1.88;D;True;"Математика. Рабочая тетрадь. 1 класс. Часть 2. ГРИФ Урбан Мария
+                                            (2026)"
+42;Компьютер;2;2;10208.98;Y;True;Компьютер игровой Film Handmade
+43;jbl;2;1;775.15;B;True;JBL 104-BT Black Matte
+44;тонометр;28;23;49.0;Y;True;Тонометр механический Prolife Professional
+45;степлер;119;85;2.98;Y;True;Степлер KANEX HD-10 на 20 л., скоба №10, черный
+46;ручка;225;169;0.16;Y;True;Ручка шариковая масляная, 0,7мм, синий стержень, GROSS (WA-583o)
+47;карандаш;50;22;0.24;D;True;Карандаш чернографитный Attache, твердость грифеля ТМ, без ластика, корпус зеленый
+48;кукла;75;5;14.1;D;True;Кукла модельная Demi Star Единорог
+49;медицинский;1;1;130.0;F;True;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл)
+50;PlayStation;0;;;;;
+51;Samsung Galaxy;32;19;582.9;Y;True;"6.7"" Смартфон Samsung Galaxy A16 4G 128 ГБ черный"
+52;БУ Компьютер RYZEN 3 1200/8Gb/240Gb/RX570 8Gb/600W;0;;;;;
+53;дверь;47;35;277.92;D;True;Межкомнатная дверь Исток Дорс Некст 01
+54;Ryzen;43;6;157.0;Y;True;Процессор AMD Ryzen 3 3200G
+55;canon;102;38;13.0;b;False;Аудио-видео кабель Canon AVC-DC300
+56;розетка;40;19;2.02;D;True;Розетка 1-местная RA16-131-Белая 16А, IP20 без заземления
+57;кресло;4;2;400.0;Y;True;Кресло ТЕDDY
+58;ламинат;75;50;4.0;a;False;Подложка листовая solid 5 мм под ламинат
+59;Индукционная панель Bosch PIB375FB1E;1;1;1652.79;Y;True;Индукционная панель Bosch PIB375FB1E
+60;Sony Alpha;1;1;16845.0;Y;True;Фотоаппарат Sony Alpha A1 II Body (ILCE-1M2)
+61;Sony;29;34;3.0;B;True;Батарейка Sony CR1216
+62;Адаптер Canon Mount Adapter EF-EOS R;1;1;450.0;A;True;Адаптер Canon Mount Adapter EF-EOS R
+63;sony;22;2;6.0;a;False;Тросик Sony Meike S1
+64;6100;32;31;5.0;t;False;Скоба GEFEST 6100.26.0.011 горелки малой мощности плиты 1200, 6100
+65;кровать;175;140;139.0;Y;True;Кровать Balance 900 (белый матовый)
+66;milwaukee;39;19;5.69;B;True;Бита Milwaukee Shockwave HEX3 25 мм 2шт (4932430894)
+67;Манчкин;4;5;54.0;p;False;Легендарный Манчкин
+68;ATLANT;20;13;1359.0;B;True;Холодильник Atlant ХМ-4210-000
+69;люстра;119;49;161.77;D;True;Люстра потолочная светодиодная Rilon 3012/4 CF+RGB (1), 156 Вт, кофейная
+70;платье;1;1;515.0;D;True;Шёлковая рубашка-платье L.G.B. (Le Grand Bleu)
+71;монополия;10;4;145.0;p;False;Монополия: Рик и Морти
+72;бумага;229;2;0.42;e;False;Благодарность А4 (гос.символика), бумага мелованная 200 г/м2
+73;игра;75;8;2.0;t;False;Собирай пазл - игра-купоны ЛАС ИГРАС 7153615
+74;ASUS;40;30;94.0;B;True;Беспроводной маршрутизатор ASUS RT-N12
+75;hp;0;;;;;
+76;iPhone 16;7;5;2898.0;Y;True;Смартфон Apple iPhone 16 128GB чёрный
+77;механика;8;8;879.0;F;True;Часы Ретро Механика - 477398263
+78;PS5;16;12;85.0;e;False;SpongeBob SquarePants: The Cosmic Shake (PS5)
+79;Nintendo;6;2;1030.0;u;False;Прошитый Nintendo Switch Lite серый 128 Гб + игры
+80;шампунь;17;6;9.93;D;True;SYNERGETIC Шампунь-гель детский для волос и тела натуральный гипоаллергенный 0+ без слез, 250 мл
+81;бра;65;40;35.0;Y;True;Citilux CL921005 Бра Пчёлки
+82;Коробка;2;2;59.0;t;False;Больше, чем коробка. О безграничном потенциале ограниченного пространства
+83;Холодильник Bosch Serie 4 KGN39VLEB;1;1;2873.0;Y;True;Холодильник Bosch Serie 4 KGN39VLEB
+84;Action Classic;6;6;882.0;Y;True;Беспружинный матрас Action Classic 90 x 200
+85;prolife;14;11;13.51;B;True;Термометр  Prolife PDT 100 электронный
+86;СолаВита;1;1;777.0;Y;True;Домашний солевой галоингалятор СолаВита
+87;ходунки;3;1;165.0;D;True;Ходунки трехфункциональные
+88;шуруповерт;75;30;77.41;D;True;Дрель-шуруповерт аккумуляторная DYLLU DTCDS518
+89;тахта;0;;;;;
+90;Смартфон Xiaomi 18 Pro;0;;;;;
+91;Очиститель воздуха Xiaomi Mi Smart Air Purifier 4 Lite, белый CN;2;1;441.0;Y;True;Очиститель воздуха Xiaomi Mi Smart Air Purifier 4 Lite (AC-M17-SC) CN белый
+92;apple;1;1;64.0;h;False;Зонт RiSETIME Golf Automatic Umbrella Apple Green (Зеленое яблоко)
+93;G.Skill;32;5;597.8;B;True;DDR4 16Gb KiTof2 PC-28800 3600MHz G.Skill Trident Z NEO RGB (F4-3600C18D-16GTZN) CL18
+94;Apple iPhone 18 Pro Max eSim 1TB;0;;;;;
+95;Samsung;277;250;15.0;b;False;Декоративная панель Samsung RA-B23EUTCSGG
+96;Yamaha;18;5;60.0;a;False;Thomann Cover Yamaha MG06
+97;bambu;13;10;36.0;l;False;Консистентная смазка Bambu Lab для ходовых винтов
+98;пылесос;94;41;70.0;u;False;Ручной пылесос Rombica handstick MyClean Turbo
+99;"Lenovo A5000. Тач скрин 7"", Black";1;1;54.56;j;False;"Lenovo A5000. Тач скрин 7"", Black"
+100;Xiaomi;24;10;19.0;t;False;Xiaomi MiiiW Wireless Office Mouse (белый)
+101;Накладка;24;13;8.32;Y;True;Накладка LOCKSTYLE ET BB/PB матовая латунь/золото
+102;краска;24;11;6.43;D;True;Краска ВД-АК 216 Full потолочная 1,1 кг
+103;staedtler;4;4;1.22;B;True;Ручки шариковые STAEDTLER ball 432 F
+104;bestway;3;1;83.0;b;False;Покрытие под бассейн Bestway 58636 (78х78 см)
+105;Grohe;8;18;128.0;B;True;Гигиенический душ Grohe Tempesta-F Trigger Spray 30 27512001
+106;смеситель;72;25;24.12;D;True;Смеситель для кухни Ledeme L4295
+107;дрель;29;25;84.45;D;True;Дрель-шуруповерт TOTAL TDLI12456
+108;sigma;16;6;20.0;s;False;Демонстрация SIGMA на дому
+109;цемент;5;2;4.3;e;False;Штукатурка Люкс 5кг цемент.защит.отдел.***
+110;літаратурныя;1;1;29.0;Y;True;Літаратурныя гнёзды Беларусі
+111;кирпич;0;;;;;
+112;tissot;38;15;1083.6;B;True;Tissot Tradition
+113;TECHNO;24;19;119.0;B;True;Чайник TECHNO HHB8723D BLACK
+114;Холодильник;12;11;957.0;Y;True;Холодильник ATLANT ХМ 4208-000
+115;ippon;20;19;25.68;B;True;Аккумулятор 6В 4.5Ач Ippon IP6-4.5
+116;Indesit;12;12;17.0;g;False;Сальник 22*40*10/11.5 MA Whirlpool, Candy, Indesit (ROLF)
+117;casio;203;18;78.0;B;True;Casio LTP-V007L-7B1
+118;LG;0;;;;;
+119;аэрогриль;0;;;;;
+120;omron;16;13;101.8;B;True;Автоматический тонометр для измерения артериального давления Omron/Омрон M1 Basic (HEM-7121J-AF) БЕЗ АДАПТЕРА
+121;сверло;12;1;14.85;D;True;Сверло центровочное MAYKESTAG HSS  DIN 333, форма A, d 1,60 мм
+122;valfex;13;1;2.94;B;True;PE-RT труба 16х2,0 (200) (Valfex) красный*
+123;relax;2;2;330.0;Y;True;Стульчик для кормления 3в1 VipBaby Relax (French Grey)
+124;ванна;78;1;429.0;D;True;Акриловая ванна Asten Readle Orion AR0410-15070 (150x70)
+125;dexp;14;12;35.0;B;True;Универсальный пекарь DEXP MB-8503
+126;Dell;0;;;;;
+127;LWR98165NXE;1;1;7100.0;Y;True;LWR98165NXE
+128;Процессор AMD Ryzen 5 5600;1;1;446.0;Y;True;Процессор AMD Ryzen 5 5600
+129;Телефон Apple iPhone 17 Pro 256GB (глубокий синий);1;1;4659.23;Y;True;Телефон Apple iPhone 17 Pro 256GB (глубокий синий)
+130;Lossnay;2;1;1999.0;Y;True;Проветриватель Mitsubishi Electric Lossnay VL-100EU-E
+131;Creality;9;5;46.0;b;False;Creality PETG-CR, 1.75 мм, 1 кг, технологический синий
+132;Xiaomi Зубная нить D1, 50 штук, фиолетовый;1;1;15.0;Y;True;Xiaomi Зубная нить D1, 50 штук, фиолетовый
+133;Core i5;47;46;2760.02;k;False;Компьютер игровой без монитора на базе процессора Intel Core i5-10600K
+134;Sony PlayStation 5 DualSense Ice;1;1;399.0;A;True;Sony PlayStation 5 DualSense Ice
+135;DeLonghi;1;1;190.0;l;False;Правая половина корпуса DELONGHI 5313282491, 5099340
+136;Doona;12;10;879.75;B;True;Складной трехколесный велосипед Doona Liki Trike S3 Deep Blue
+137;автокресло;25;7;369.15;Y;True;Автокресло детское Joie I-Snug 2 Pebble
+138;королевы;1;1;32.0;Y;True;Спящие королевы (картон)
+139;Вытяжка AKPO Classic 50 WK-4 ECO (белая) white;1;1;409.2;Y;True;Вытяжка AKPO Classic 50 WK-4 ECO (белая) white
+140;стол;25;1;221.4;D;True;Стол журнальный FLIP, орех/черный, d 400*420
+141;забор;0;;;;;
+142;блендер;1;1;131.46;D;True;Блендер экстрактор питательных веществ Nutribullet Basic
+143;подушка;19;5;39.0;Y;True;Подушка Ray 50x70
+144;Vivobook;19;3;2550.0;Y;True;Asus Vivobook 15 A1504VA-BQ455
+145;dali;0;;;;;
+146;акустика;32;21;280.0;D;True;Полочная акустика Edifier G2000 Black
+147;Chord;1;3;4390.0;B;True;Chord Electronics Huei
+148;Focal;23;14;256.0;B;True;Focal ACX-165
+149;ventura;2;1;1482.0;Y;True;KEF Ventura 5
+150;xbox;122;5;10.0;s;False;Пополнение кошелька Xbox Live 100 Лир
+151;Гарри Поттер;41;37;18.01;t;False;HarPotГП\Блокнот. Гарри Поттер. Коллекци
+152;Gigabyte;4;4;4240.0;B;True;Игровой ноутбук Gigabyte Gaming A16 GA63H 3THK3KZ893SD
+153;серьги;731;685;20.0;Y;True;"Серьги ""Звезда и луна"" 2014"
+154;BF;19;2;83.0;Y;True;BF 180 Весы диагностические
+155;V852;1;1;7520.0;Y;True;Автономная станция очистки дома BORK V852
+156;Bosch WFC 1600;2;1;380.0;u;False;Bosch WFC 1600
+157;щиток;1;1;6.0;D;True;Щиток защитный лицевой Prolife
+158;Apple iPhone 17 Pro Max 256GB оранжевый eSIM;1;1;3730.0;Y;True;Apple iPhone 17 Pro Max 256GB оранжевый eSIM
+159;tarkett;291;74;22.5;B;True;Линолеум Tarkett Dandy-1
+160;Процессор AMD Ryzen 3 Pro 4355G oem;0;;;;;
+161;Carbide;1;1;13345.75;Y;True;Компьютер игровой Carbide
+162;Оснастка для телефонного бампера iPhone 5/5S;1;1;30.0;A;True;Оснастка для телефонного бампера iPhone 5/5S
+163;папка;0;;;;;
+164;клей;1;1;130.0;D;True;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл)
+165;intel;1;9;128.0;B;True;Процессор Intel Pentium G5500 (LGA 1151v2) tray
+166;Asus;77;25;130.0;B;True;Оптический привод ASUS DRW-08D6MT (черный)
+167;картридж;14;1;23.0;Y;True;Картридж Hi-Black (HB-FX-10/9/Q2612A) для Canon i-SENSYS MF-4018/4120/4140/4150/4270, 2K
+168;провод;40;14;330.91;u;False;Провод ПуГВ-1х0,5 белый (отгружаем не менее 50 метров)
+169;Tulesna;8;7;130.2;B;True;Ламинат Tulesna Selene Parquet 12 Басеги LF504-26
+170;Canon EOS;41;2;445.0;a;False;Адаптер Canon EF-EOS R
+171;Игровая приставка Sony PlayStation 5 PRO (2 ревизия, без дисковода, 2 геймпада);1;1;5919.0;Y;True;Игровая приставка Sony PlayStation 5 PRO (2 ревизия, без дисковода, 2 геймпада)
+172;6500;26;26;1201.0;Y;True;Газовая плита GEFEST ПГ 6500-02 0314
+173;shure;30;26;66.35;b;False;SHURE WA371
+174;Intel;15;3;408.0;B;True;Процессор Intel Core i3-12300T
+175;Yamaha A-S;0;;;;;
+176;Каркассон;1;2;73.0;Y;True;Каркассон
+177;Торговый холодильник Atlant ХТ 1002;1;1;2400.0;Y;True;Торговый холодильник Atlant ХТ 1002
+178;футболка;14;5;75.0;Y;True;Футболка KLTR «RECIPE» черная
+179;Apple iPhone 17 Pro Max 1Tb Deep Blue;1;1;5200.0;Y;True;Apple iPhone 17 Pro Max 1Tb Deep Blue
+180;манчкин;1;10;52.0;p;False;Русский манчкин
+181;makita;32;1;19.15;B;True;MAKITA Отвертка PH3, длина стержня 150мм B-65931
+182;IPHONE AIR TRANSPARENT;0;;;;;
+183;пазл;47;27;9.52;D;True;Паровоз - пазл Деревянный город П030-ANT
+184;Kingston;12;9;230.28;B;True;Жесткий диск SSD 240Gb Kingston A400 (SA400S37/240G)
+185;унитаз;20;12;219.99;D;True;Подвесной унитаз Санти R Безободковый (сиденье Slim с микролифтом)
+186;lenovo;6;6;52.08;z;False;"Lenovo K1 / Y1011. Тач скрин 10.1"", Black"
+187;Процессор AMD Ryzen 5 4500;1;1;280.0;Y;True;Процессор AMD Ryzen 5 4500
+188;Casual;9;9;509.0;Y;True;Часы Casual - 371658544
+189;Геймпад DualSense (PS5) 007 First Light;0;;;;;
+190;крем;9;6;4.9;h;False;DOVE Крем-мыло Красота и уход 100г
+191;галоингалятор;2;2;777.0;Y;True;Домашний солевой галоингалятор СолаВита
+192;робот;18;3;27.0;D;True;Радиоуправляемый робот ZF Коричневая змея Кобра - 7702A
+193;Hasbro;21;24;19.9;B;True;Мини-кукла Twilight Sparkle My Little Pony, e3134 Hasbro
+194;DDR IV 16Gb KiTof2 PC-32000 4000MHz G.Skill Trident Z RGB (F4-4000C18D-16GTZRB) CL18;1;1;630.5;H;True;DDR IV 16Gb KiTof2 PC-32000 4000MHz G.Skill Trident Z RGB (F4-4000C18D-16GTZRB) CL18
+195;шкаф;4;4;509.0;Y;True;Шкаф в гостиную 2-створчатый ЛИЯ белый/белый глянец
+196;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch GBA 12В (12В/3 Ah);1;1;293.29;L;True;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch GBA 12В (12В/3 Ah)
+197;Apple iPhone 13 Pro 128GB Sierra Blue, Model A2638, Не Китайский Реф!;0;;;;;
+198;телевизор;60;60;693.0;Y;True;Телевизор Xiaomi TV A Pro 32 2026 L32MB-APRU (международная версия)
+199;Roland;19;3;125.0;b;False;Roland MDP-7 Stay Connecting Plate
+200;Xbox;12;9;84.99;e;False;Assetto Corsa Competizione [Xbox Series]
+201;Wi-Fi система ASUS ZenWiFi BT10 2xAP (2 шт., белый);1;1;2355.65;Y;True;Wi-Fi система ASUS ZenWiFi BT10 2xAP (2 шт., белый)
+202;1600;2;2;413.0;F;True;"Кровать 1600 ""Сноули"" ИВ-121.05"
+203;iPhone 18 Pro Max;0;;;;;
+204;лампа;21;1;1.5;D;True;Лампа накал. низковольтная 60Вт Е27 36В МО36-60 (ОАО БЭЛЗ)
+205;Толстой;2;2;21.36;Y;True;Лев Толстой. Исповедь. В чем моя вера? О жизни
+206;Ryzen 5 5600G;9;1;2295.0;k;False;Компьютер AMD Ryzen 5 5600G ( 1N2037 )
+207;Ручки;3;2;1.22;Y;True;Ручки шариковые STAEDTLER ball 432 F
+208;фильтр;6;2;341.0;Y;True;Фильтр песочный Aquaviva P330 (4 м³/ч, 2 бар) с 4-х позиционным клапаном
+209;Межкомнатная;24;12;277.92;Y;True;Межкомнатная дверь Исток Дорс Некст 01
+210;Denon;18;8;1630.0;b;False;Звукосниматель Denon DL-103 (MC)
+211;"Кабель-переходник USB-&gt;COM Gembird UAS111";0;;;;;
+212;Процессор AMD Ryzen 5 8600G (BOX);1;1;619.0;Y;True;Процессор AMD Ryzen 5 8600G (BOX)
+213;Cersanit;3;1;150.54;B;True;Умывальник Cersanit MODUO 40 S-UM-MOD40/1
+214;кухни;0;;;;;
+215;Процессор AMD Ryzen 7 3700X;1;1;679.34;Y;True;Процессор AMD Ryzen 7 3700X
+216;книга;15;10;7.58;t;False;Книга учета 7БЦ, А4, 96 л. газетка, линейка, арт. КУ-412
+217;гипсокартон;0;;;;;
+218;трибунала;1;1;32.0;Y;True;Вплоть до трибунала
+219;Телефон Apple iPhone 15 128GB воcстановленный by ELNU, грейд A (черный);1;1;1899.0;u;False;Телефон Apple iPhone 15 128GB воcстановленный by ELNU, грейд A (черный)
+220;арматура;0;;;;;
+221;шпаклевка;8;8;6.0;Y;True;Шпаклевка КНАУФ Фуген, 5 кг, гипсовая, шт.
+222;NewRgy;19;1;108.36;B;True;Бра NewRgy 15971STB/1 SN, 40 Вт, никелевое и сатиновое
+223;longines;20;10;3480.0;j;False;Longines Conquest
+224;прописи;10;9;2.8;D;True;Азбука развития. Числа, цифры, счет. Прописи для дошкольников
+225;холодильник;20;12;545.0;Y;True;Холодильник TECHNO DF1-11S
+226;Apple iPhone 16;1;1;3980.0;j;False;Apple iPhone 16
+227;IPPON Innova TBE 1000 2050426;1;1;959.89;Y;True;IPPON Innova TBE 1000 2050426
+228;Ariston;8;8;17.0;z;False;Уплотнитель водонагревателя Ariston, NOVA под круглый фланец MTS 65111788
+229;iPhone;15;2;2999.0;j;False;Смартфон Apple iPhone 13 128GB (звездный свет/розовый/темная ночь)
+230;MAF462B0;0;;;;;
+231;Apple iPhone 13 512GB (синий);1;1;2017.0;Y;True;Apple iPhone 13 512GB (синий)
+232;Смартфон Apple iPhone 16 128GB (бирюзовый);1;1;2330.0;Y;True;Смартфон Apple iPhone 16 128GB (бирюзовый)
+233;punto;33;4;37.0;B;True;Защелка с ручками Punto - Soft LINE SL-011 AB
+234;orient;19;8;400.0;B;True;Orient Dressy  FUG1R002B
+235;microlife;7;3;17.6;B;True;ТЕРМОМЕТР ЭЛЕКТРОННЫЙ MICROLIFE MT 1611
+236;maykestag;12;7;30.47;B;True;Метчик машинный Maykestag HSS-Со5  M3х0.5
+237;конструктор;97;1;8.0;D;True;"Детская игрушка Конструктор-транспорт ""Вертолёт"" (16 элементов) (в пакете) арт. 78223 Полесье"
+238;Робот-пылесос Б/У Samsung VR20M7070;0;;;;;
+239;Смартфон Apple iPhone 15 128GB (голубой);1;1;2414.0;Y;True;Смартфон Apple iPhone 15 128GB (голубой)
+240;Процессор AMD Ryzen 5 3400G;1;1;264.28;Y;True;Процессор  AMD Ryzen 5 3400G
+241;кран;23;13;10.46;D;True;Кран шаровой для воды латунный Valfex 11Б27фт1М ВР/НР ручка-бабочка, 1/2″ (96/24)
+242;milan;4;1;385.0;Y;True;Стульчик для кормления с качелей VipBaby Milan (Creamy)
+243;Атлант;5;1;420.0;B;True;Морозильник Атлант ММ-163-80
+244;Процессор AMD Ryzen 5 5500;1;1;313.4;Y;True;Процессор AMD Ryzen 5 5500
+245;сайдинг;12;4;14.5;Y;True;Сайдинг Hokla S-Lock Щепа каштановый
+246;pituso;8;1;45.0;B;True;Горшок Pituso Песик
+247;nothing phone 3a;19;41;952.0;Y;True;Nothing Phone (3a) 8/128GB
+248;iphone 16;36;52;2139.0;Y;True;Apple iPhone 16 128GB (черный)
+249;samsung galaxy a56;53;49;1050.0;Y;True;Samsung Galaxy A56 SM-A566E 8/128GB
+250;lego 42197;6;2;45.47;Y;True;Конструктор Lego Technic Экскаватор-погрузчик 42197
+251;чехол iphone 16;29;5;3.69;A;True;Чехол-накладка G-Case Для iPhone 16 / 6601110762D (белый/белый)
+252;iphone 16 pro;35;42;2650.0;Y;True;Apple iPhone 16 Pro 128GB (пустынный титан)
+253;iphone 16 128gb;53;58;2139.0;Y;True;Apple iPhone 16 128GB (черный)
+254;sony wh-1000xm5;49;50;768.0;Y;True;Sony WH-1000XM5 (черный)
+255;SAMSUNG Смартфон Samsung;20;20;429.0;Y;True;SAMSUNG Смартфон Samsung Galaxy A07 SM-A075 4GB/128GB (лаванда)
+256;Samsung Galaxy S25;9;2;1785.0;Y;True;Samsung Galaxy S25 SM-S931B 12/128GB (голубой)
+257;Смартфон Samsung Galaxy;60;42;499.0;Y;True;Смартфон Samsung Galaxy A08 4GB/64GB (синий)
+258;Проветриватель Mitsubishi Electric;1;1;1999.0;Y;True;Проветриватель Mitsubishi Electric Lossnay VL-100EU-E
+259;Компьютер на базе;20;9;2615.0;Y;True;Мультимедийный компьютер на базе Intel Core i3-13100F и GeForce GTX 1650 4Gb
+260;Вытяжка AKPO Classic;8;2;409.2;Y;True;Вытяжка AKPO Classic 50 WK-4 ECO (белая) white
+261;Ноутбук Lenovo ThinkPad;0;;;;;
+262;IRSe 1784-PB;1;1;4230.0;Y;True;IRSe 1784-PB
+263;Смартфон Apple iPhone;20;2;2299.0;Y;True;Смартфон Apple iPhone 15 128GB голубой
+264;Катушка TPU-AMS пластика;1;1;130.0;Y;True;Катушка TPU-AMS пластика Bambu lab 1.75 мм 1кг, черная (53101)
+265;Детский игровой конструктор;10;8;55.0;Y;True;"Детский игровой набор конструктор "" LELE BROTHER"" 3в1 466 деталей  (8557-3)"
+266;Кофемашина JURA ENA;0;;;;;
+267;Стул KING KF;2;1;396.9;Y;True;Стул KING KF, ECO, черный
+268;Компьютер SkySystems модель;2;7;531.6;j;False;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/250W
+269;Матрас анатомический Serta;10;7;1100.0;Y;True;Матрас анатомический Serta Dakota 80x200
+270;Процессор AMD Ryzen;24;8;374.0;Y;True;Процессор AMD Ryzen 5 5500
+271;"Диван-кровать угловой ""Николетти";2;2;1199.0;Y;True;"Диван-кровать угловой ""Николетти Люкс 2700"" (Независимый пружинный блок)"
+272;Sony PlayStation 5;2;1;359.0;a;False;Sony PlayStation 5 DualSense White
+273;Маска для снорклинга;1;1;71.96;Y;True;Маска для снорклинга с креплением для камеры
+274;Автокресло детское Cybex;30;11;607.2;Y;True;Автокресло детское Cybex Cloud G I-Size Comfort Magic Black
+275;Плитка Черепашка;0;;;;;
+276;Диван Сити Комбо-2;1;1;3645.0;j;False;Диван Сити Комбо-2 вар 140L(R).4.100R(L)
+277;Прогулочная коляска Cybex;14;1;950.0;Y;True;Прогулочная коляска Cybex Beezy 2026 NEW
+278;Телефон Apple iPhone;15;14;3338.23;Y;True;Телефон Apple iPhone 17 256GB (голубой)
+279;Игровая приставка Sony;5;2;2799.0;Y;True;Игровая приставка Sony Playstation 5
+280;Asus ROG Strix;23;13;153.0;Y;True;Asus ROG Strix Impact III
+281;Диван-кровать Лортон 2;10;8;2215.0;Y;True;Диван-кровать Лортон 2 ДК (Brendy Melon)
+282;Игровой ноутбук Gigabyte;4;4;4240.0;Y;True;Игровой ноутбук Gigabyte Gaming A16 GA63H 3THK3KZ893SD
+283;KEF Ci100.2QR;1;1;657.0;Y;True;KEF Ci100.2QR
+284;BOSCH WFC 2060;3;2;420.0;u;False;BOSCH WFC 2060
+285;Штукатурка гипсовая Praktik;1;1;17.49;Y;True;Штукатурка гипсовая Praktik 30кг
+286;Тонометр плечевой Beurer;1;1;106.41;Y;True;Тонометр плечевой Beurer BM 23
+287;Xiaomi Термокружка-термос Moka;1;1;85.0;Y;True;Xiaomi Термокружка-термос Moka S-U45CW, серый
+288;Компьютер игровой Carbide;1;1;13345.75;Y;True;Компьютер игровой Carbide
+289;Моющий пылесос BORK;0;;;;;
+290;Apple iPhone Duo;1;1;7100.0;Y;True;Apple iPhone Duo 256GB Ночное небо
+291;Polarwood Дуб Elara;1;1;264.0;Y;True;Polarwood Дуб Elara White Matt FP 138
+292;кольцо обруч. артикул;0;;;;;
+293;Биология. 8 класс.;4;1;5.49;Y;True;"Биология. 8 класс. Тетрадь для лабораторных и практичес... Бедарик Ирина
+                                            (2026)"
+294;Chord Electronics Symphonic;0;;;;;
+295;Тонометр автоматический PIC;0;;;;;
+296;РазноцветСтран\Сказки. А. С.;1;1;30.63;Y;True;РазноцветСтран\Сказки. А. С. Пушкин
+297;Степлер Berlingo, скобы;9;10;8.0;Y;True;Степлер Berlingo Blitz, скоб ы №10, 10 л., 100 мм, черный
+298;Замена дисплейного модуля;37;28;50.0;V;True;Замена дисплейного модуля iPhone 4
+299;JBL 104-BT Black;1;1;775.15;Y;True;JBL 104-BT Black Matte
+300;Межкомнатная дверь Antique;6;3;701.9;Y;True;Межкомнатная дверь Antique Luxe 1 ДГ Белая эмаль
+301;Розетка стационарная наружная;3;1;14.12;Y;True;Розетка стационарная наружная 113 2Р+РЕ 16А 220В IP44 EKF
+302;Hp Victus 16-d1004nw;1;1;2600.0;Y;True;Hp Victus 16-d1004nw
+303;Кожный клей медицинский;1;1;130.0;Y;True;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл)
+304;Кукла классическая Demi;4;1;43.5;Y;True;Кукла классическая Demi Star Алиса
+305;Фотоаппарат Sony Alpha;1;1;16845.0;Y;True;Фотоаппарат Sony Alpha A1 II Body (ILCE-1M2)
+306;Фотоаппарат беззеркальный Sony;14;4;1771.99;Y;True;Фотоаппарат беззеркальный Sony ZV-E10 Body Черный
+307;LEGO 72306 Sony;0;;;;;
+308;Fotokvant TF-334 (адаптер;1;1;65.0;A;True;Fotokvant TF-334 (адаптер 1/4 – горячий башмак Sony на Canon/Nikon )
+309;PlayStation 5 Pro;7;4;5599.0;Y;True;Sony PlayStation 5 Pro (PS5 Pro) (2 ревизия)
+310;Газовая плита ПГ;79;6;593.52;Y;True;Газовая плита ПГ 3200-08
+311;Yamaha C40;2;1;574.17;Y;True;Yamaha C40
+312;Гитара Yamaha С40;3;4;15.0;s;False;Гитара классическая Yamaha С40 в аренду
+313;Автоматический тонометр для;16;9;68.02;Y;True;Автоматический тонометр на плечо для измерения артериального давления sertsa®/СЭРЦА Стандарт Оптыма (DBP-1209)
+314;Материнская плата ASUS;22;10;215.58;Y;True;Материнская плата ASUS Prime A520M-K
+315;Электрический духовой шкаф;0;;;;;
+316;Кольцо с изумрудом;6;4;1502.1;F;True;Кольцо с Бриллиантами и Изумрудом 16БрКр-17 0,056ct.. 2/2А, 1 Изумруд натуральный Кв. 3,0х3,0 3/3 0,154ct. вес:1,85гр.
+317;Адаптер Canon Mount;1;1;450.0;A;True;Адаптер Canon Mount Adapter EF-EOS R
+318;"6.9"" Смартфон Samsung";18;1;3580.2;Y;True;"6.9"" Смартфон Samsung Galaxy S25 Ultra 256 ГБ синий"
+319;Автоподача Milwaukee 4932471993;1;1;1979.0;A;True;Автоподача Milwaukee 4932471993
+320;Наушники Yamaha YH-5000SE;1;1;20800.0;Y;True;Наушники Yamaha YH-5000SE
+321;Шёлковая рубашка-платье L.G.B.;1;1;515.0;Y;True;Шёлковая рубашка-платье L.G.B. (Le Grand Bleu)
+322;Индукционная панель Bosch;9;4;1299.0;Y;True;Индукционная панель Bosch PUE611BB5D
+323;Торговый холодильник Atlant;5;4;1777.0;Y;True;Торговый холодильник Atlant ХТ 1003
+324;Мини-ПК Ninkear M6;1;1;1035.9;Y;True;Мини-ПК Ninkear M6 (AMD Ryzen 3 4300U, 8GB/256GB)
+325;Подушка балансировочная массажная;1;1;40.0;Y;True;Подушка балансировочная массажная - ЛАС ИГРАС 739943
+326;Блок питания Yamaha;2;1;99.0;A;True;Блок питания Yamaha PA-3C
+327;ПЭВМ-308644/Ryzen 5 5600/6-core/16GB/SSD-500GB/RXT;0;;;;;
+328;BOSCH diy Сверло;3;3;11.28;L;True;BOSCH diy Сверло по бетону 10-121/80 (2609255410) Bosch
+329;Кровать ГМ 8421;0;;;;;
+330;Манчкин: Мемы;1;1;54.0;Y;True;Манчкин: Мемы
+331;Видеокамера Canon EOS;6;5;7290.0;Y;True;Видеокамера Canon EOS R5 C Body
+332;Синтезатор Yamaha PSR-SX600;1;1;4753.0;Y;True;Синтезатор Yamaha PSR-SX600
+333;Керамическая плитка Керамин;20;9;10.08;Y;True;Керамическая плитка Керамин Тефра 7Д 750х250
+334;Кресло ТЕDDY;1;1;400.0;Y;True;Кресло ТЕDDY
+335;Ламинат Tulesna Selene;8;7;130.2;Y;True;Ламинат Tulesna Selene Parquet 12 Басеги LF504-26
+336;Часы Ретро Механика;8;8;879.0;Y;True;Часы Ретро Механика - 477398263
+337;Подвесная люстра Cloyd;24;11;838.83;Y;True;Подвесная люстра Cloyd Pauli 11461
+338;Процессор Ryzen 5;10;1;280.0;Y;True;Процессор AMD Ryzen 5 4500
+339;Газовая плита GEFEST;10;2;698.0;Y;True;Газовая плита GEFEST ПГ 1200 С7 К38
+340;Ламинат EGGER Home;20;4;28.0;Y;True;Ламинат EGGER Home Classic EHL129 Каштан Пьягола белый
+341;Коробка с карандашами;1;1;130.0;Y;True;Коробка с карандашами: тексты, рисунки, дизайн
+342;Бархатная бумага A4;1;1;3.6;Y;True;Бархатная бумага A4, ArtSpace, 5л., 5цв., в папке с европодвесом
+343;Hasbro Монополия классическая;1;1;178.0;Y;True;Hasbro Монополия классическая новая G0009R101
+344;Настенное светодиодное бра;6;2;114.19;Y;True;Настенное светодиодное бра Novotech Smena 357856
+345;Hollow Knight: Silksong;1;1;175.0;Y;True;Hollow Knight: Silksong (PS5)
+346;Степлер - Скобосшиватель;11;10;3.9;Y;True;Степлер - скобосшиватель №10 до 12 листов Deli
+347;Диван Айпетри Люкс;3;3;9109.0;Y;True;Диван Айпетри Люкс прямой 388 см черный
+348;Диван-кровать Тойво Malmo;4;1;1442.0;Y;True;Диван-кровать Тойво Malmo 16 (beige-grey)
+349;Ламинат Ideal Look;16;15;28.8;Y;True;Ламинат Ideal Look ID09 Дуб Гайд
+350;Тонометр Prolife PX7;0;;;;;
+351;Ходунки трехфункциональные;1;1;165.0;Y;True;Ходунки трехфункциональные
+352;Холодильник Bosch Serie;8;2;2873.0;Y;True;Холодильник Bosch Serie 4 KGN39VLEB
+353;Экомебель тахта Алиса;0;;;;;
+354;Беспружинный матрас Action;6;6;882.0;Y;True;Беспружинный матрас Action Classic 90 x 200
+355;Кровать с ортопедом;4;4;722.0;E;True;Кровать Ненси 1,4 м с ортопед. осн. (золотой дуб-белый глянец) (Горизонт)
+356;Смартфон Xiaomi 18;0;;;;;
+357;Apple iPhone 18;0;;;;;
+358;Мясорубки Bosch MFW68640;1;1;952.54;Y;True;Мясорубки Bosch MFW68640
+359;Apple iPhone 12;1;1;425.0;Y;True;Apple iPhone 12 128GB Black, Model A2403, Не Китайский Реф!
+360;Кровать SIGNAL ASPEN;3;1;1329.0;Y;True;Кровать SIGNAL ASPEN Velvet Bluvel 52 античный розовый/дуб 90/20
+361;Apple iPhone 15;3;10;2399.0;Y;True;Смартфон Apple iPhone 15 128GB черный
+362;Домашний солевой галоингалятор;1;1;777.0;Y;True;Домашний солевой галоингалятор СолаВита
+363;Apple iPhone 17;10;34;3030.0;Y;True;Apple iPhone 17 256Gb Black
+364;Кровать Франческа ММ-446-02/18М;0;;;;;
+365;Интерактивная кукла Baby;2;2;147.9;Y;True;Кукла интерактивная Zapf Creation Baby born 825938, 43 см
+366;Очиститель воздуха Xiaomi;8;2;339.0;Y;True;Очиститель воздуха Xiaomi Smart Air Purifier 4 Compact (AC-M18-SC) Global (белый)
+367;Yamaha полироль Yamaha;1;1;33.3;Y;True;Yamaha полироль  Yamaha SILVER POLISH
+368;Дрель-шуруповерт Wortex DR;3;2;115.2;p;False;Дрель-шуруповерт WORTEX LX DR 1023-1 в коробке
+369;KERASYS HAIR CLINIC;14;10;20.84;Y;True;KERASYS HAIR CLINIC Кондиционер для волос ревитализация, 500 мл, рефил
+370;3D-сканер Bambu Lab;1;1;8699.0;Y;True;3D-сканер Bambu Lab S1
+371;Электроакустическая гитара Yamaha;8;5;1894.38;Y;True;Электроакустическая гитара Yamaha FGX-800CBL
+372;Гитара классическая C40;1;1;480.0;Y;True;Гитара классическая C40 Yamaha
+373;Yamaha FG800NT Гитара;0;;;;;
+374;Скрипка Yamaha V5SA;4;2;1677.53;Y;True;Скрипка Yamaha V5SA 1/2
+375;Видеокарта Asus RTX;11;3;1331.08;Y;True;Видеокарта Asus RTX 3050 Dual LP BRK OC Edition (RTX3050-O6G-LP-BRK)
+376;iPhone Duo;0;;;;;
+377;PlayStation 5 Slim;2;1;3099.0;p;False;PlayStation 5 Slim Digital Edition
+378;Гитара классическая Yamaha;3;2;618.12;Y;True;Гитара классическая Yamaha C40M
+379;Сушильная машина Bosch;15;6;1885.0;Y;True;Сушильная машина Bosch Serie 4 WTH86277PL
+380;"Кровать 1600 ""Грейсон""";1;1;518.0;Y;True;"Кровать 1600 ""Грейсон"" ИВ-127.03.00"
+381;Ноутбук ASUS ExpertBook;20;14;2591.61;Y;True;Ноутбук ASUS ExpertBook P1 P1503CVA-I58512B0D 90NX0881-M02N60
+382;Накладка LOCKSTYLE ET;21;13;8.32;Y;True;Накладка LOCKSTYLE ET BB/PB матовая латунь/золото
+383;Степлер Attache Economy;2;2;4.75;Y;True;Степлер Attache Economy №24/6, 26/6 до 20 л.
+384;Телефон Samsung Galaxy;10;6;899.0;Y;True;Телефон Samsung Galaxy A27 SM-A276B/DS 8GB/256GB (черный)
+385;Степлер до 20;1;1;6.83;E;True;Степлер до 20 листов FO61218
+386;Монитор Samsung S32D604UAI;1;1;1297.0;Y;True;Монитор Samsung S32D604UAI
+387;Краска FLAGMAN 38;4;4;13.07;Y;True;Краска FLAGMAN 38 обои, стены, потолок (ВД-АК-2038) белая матовая 1л (1,4 кг)
+388;А. С. Пушкин.;3;3;8.59;E;True;А.С. Пушкин. Сказки
+389;DDR IV 16Gb;4;1;605.95;k;False;DDR IV 16Gb KiTof2 PC-25600 3200MHz G.Skill Trident Z NEO (F4-3200C16D-16GTZN) CL16
+390;Ручки шариковые STAEDTLER;4;6;1.22;Y;True;Ручки шариковые STAEDTLER ball 432 F
+391;"Ручка гелевая ""Go";3;1;1.62;Y;True;"Ручка гелевая ""Go Glide"", 0.5 мм, прозрачный, стерж. синий"
+392;Угловой диван «Куби;5;1;2825.0;p;False;Угловой диван «Куби А» (2ML.6MR) - Только онлайн, 18 группа, тик-так
+393;Степлер скобозабивной Deli;1;1;47.14;k;False;"Степлер скобозабивной Deli ""EDL238104"", 3-в-1 + скоба, желтый"
+394;YAMAHA PACIFICA 012;3;3;1204.0;Y;True;YAMAHA PACIFICA 012 BL
+395;Кольцо переходное M42;4;1;7.78;d;False;Кольцо переходное M39 на M42
+396;Моющий пылесос Kitfort;22;3;120.0;u;False;Вертикальный беспроводной моющий пылесос Kitfort KT-5232
+397;Yamaha PA-300 C;1;1;390.0;A;True;Yamaha PA-300 C
+398;Компьютер AMD Ryzen;40;1;2295.0;Y;True;Компьютер AMD Ryzen 5 5600G ( 1N2037 )
+399;Кондиционер Samsung AR09TXHQASINUA;1;1;1932.99;Y;True;Кондиционер Samsung AR09TXHQASINUA
+400;Lenovo A5000. Тач;1;1;54.56;j;False;"Lenovo A5000. Тач скрин 7"", Black"
+401;Усилитель интегрированный Yamaha;5;1;2330.0;Y;True;Усилитель интегрированный Yamaha A-S501 Black
+402;Xiaomi 10000mAh pocket;2;4;109.33;Y;True;Xiaomi 10000mAh pocket edition (светло-жёлтый) (с кабелем)
+403;Смеситель для умывальника;24;1;41.92;Y;True;Смеситель для умывальника на гайке, поворотный излив  WISENT WP45028
+404;Аккумуляторный многофункциональный привод;4;4;1308.0;Y;True;Аккумуляторный многофункциональный привод Milwaukee M18 FOPH-0 - 4933464954
+405;Кольцо с бирюзой;1;1;490.58;Y;True;Кольцо с бирюзой
+406;Смеситель для кухни;24;19;131.0;Y;True;Смеситель для кухни F4044-8 белый
+407;Покрытие под бассейн;1;1;83.0;A;True;Покрытие под бассейн Bestway 58636 (78х78 см)
+408;Межкомнатная дверь Исток;24;12;277.92;Y;True;Межкомнатная дверь Исток Дорс Некст 01
+409;Кабель-адаптер USB-RS232;1;1;28.0;Y;True;Кабель-адаптер USB-RS232
+410;Ламинат EGGER Pro;15;2;12.1;Y;True;Ламинат EGGER Pro Large Aqua+ 4V EPL185 Дуб Шерман серый
+411;Мини-ПК Ninkear M7;1;1;1745.0;Y;True;Мини-ПК Ninkear M7 (AMD Ryzen 5 7430U, 16GB/512GB)
+412;Компьютер игровой RAMBY;42;25;5115.62;Y;True;Компьютер игровой RAMBY Optima на базе процессора AMD Ryzen 5 7500F
+413;SIGMA MOUNT CONVERTER;2;2;460.0;A;True;SIGMA MOUNT CONVERTER MC-21
+414;Citilux Витра-1 CL442530;1;1;976.0;Y;True;Citilux Витра-1 CL442530 Люстра потолочная витражная Бронза
+415;Телевизор SAMSUNG UE50M70HAUXPY;1;1;1770.0;Y;True;Телевизор SAMSUNG UE50M70HAUXPY
+416;FELIMAХ ДА-13/20В(282100100)FELIMAX ДА-13/20В;1;1;304.0;Y;True;FELIMAХ ДА-13/20В(282100100)FELIMAX ДА-13/20В Дрель аккумуляторная, 20 В, 13 мм, 0-450/0-1800,65 Нм, ЗУ, 2 АКБ*2,0 Ач
+417;Оперативная память Samsung;17;8;442.65;Y;True;Оперативная память Samsung DDR4 8GB RDIMM (PC4-25600) 3200MHz ECC Reg 1.2V M393A1K43FB2-CWE) 1 year, OEM
+418;Люстра потолочная светодиодная;20;1;161.77;Y;True;Люстра потолочная светодиодная Rilon 3012/4 CF+RGB (1), 156 Вт, кофейная
+419;Люстра потолочная YW333/6;2;2;555.0;Y;True;Люстра потолочная YW333/6 золото
+420;Микроволновая печь Samsung;20;1;421.95;Y;True;Микроволновая печь Samsung MS23K3614AK
+421;Комплект инсталляции GROHE;0;;;;;
+422;iPhone 17 PRO;0;;;;;
+423;Літаратурныя гнёзды Беларусі;1;1;29.0;Y;True;Літаратурныя гнёзды Беларусі
+424;Tissot Tradition;6;5;1083.6;Y;True;Tissot Tradition
+425;Мясорубка Bosch MFW68640;1;1;974.45;Y;True;Мясорубка Bosch MFW68640
+426;Сетевое зарядное Samsung;23;10;40.5;A;True;Сетевое зарядное Samsung EP-T1510NWEGEU
+427;Акустический кабель Van;2;1;30.0;Y;True;Акустический кабель Van Den Hul Skyline Hybrid, в нарезку
+428;Штукатурка Бергауф Бау;1;1;8.16;Y;True;Штукатурка Бергауф Бау Путц Цемент, 25 кг, цементная, Bau Putz Zement, шт.
+429;Штукатурка Люкс 25кг;1;1;8.3;Y;True;Штукатурка Люкс 25кг цемент.защит.отдел.***
+430;Биология. 10 класс.;5;1;5.9;Y;True;Биология. 10 класс. Тетрадь для лабораторных и практических работ (базовый уровень) ГРИФ
+431;Холодильник TECHNO FF2-55N;1;1;2735.0;Y;True;Холодильник TECHNO FF2-55N
+432;"Кольцо ""Змея"" с";2;2;510.0;Y;True;"Кольцо ""Змея"" с цитрином и топазами из серебра 925 пробы"
+433;Apple iPhone 13;2;1;1850.0;Y;True;Apple iPhone 13 128GB (красный)
+434;Саундбар Samsung HW-B450;1;1;1277.49;Y;True;Саундбар Samsung HW-B450
+435;IPPON Innova RTB;6;6;571.97;a;False;Модуль Ippon SNMP Power Management Card (1986298) для Ippon Pacific/Innova TB/TBE/RTB
+436;Fujimi FJAR-EOSNEXAP переходник;0;;;;;
+437;Золотое кольцо с;30;30;360.0;Y;True;Золотое кольцо с фианитом
+438;Смеситель Shevanik S9952;1;1;334.88;Y;True;Смеситель Shevanik S9952
+439;Холодильник ATLANT ХМ-4425-000-N;1;1;1663.0;Y;True;Холодильник ATLANT ХМ-4425-000-N
+440;Casio Collection MTP-1375D-7A2;1;1;293.0;Y;True;Casio Collection MTP-1375D-7A2
+441;Циркуляционный насос посудомоечной;7;6;225.0;Y;True;Насос циркуляционный для посудомоечной машины Ariston Bleckmann VSM-E25A0 302488, 731573
+442;ТОНОМЕТР OMRON M2;2;1;216.0;Y;True;ТОНОМЕТР OMRON M2 Basic [HEM-7121-ALRU]
+443;Стиральная машина Samsung;2;1;3157.0;Y;True;Стиральная машина Samsung WW80AG6L28WELP
+444;"Конструктор ""Макси""";20;2;19.0;a;False;"Детский конструктор ""Макси"" - ""Поле игровое (1 шт) (светло-серое) арт. 89790 ПОЛЕСЬЕ"
+445;Ручки для раздвижных;4;4;25.0;Y;True;Ручки для раздвижных дверей Punto - Soft LINE SL-010 AB
+446;Бумага туалетная Yanka;1;1;0.8;Y;True;Бумага туалетная Yanka 60м
+447;Акриловая ванна Asten;4;1;429.0;Y;True;Акриловая ванна Asten Readle Orion AR0410-15070 (150x70)
+448;Casio A-159WA-N1;1;1;123.0;Y;True;Casio A-159WA-N1
+449;E0162 Аккумуляторная дрель;1;1;190.0;Y;True;E0162 Аккумуляторная дрель бесщеточная ударная PROFIPOWER MKDHP-18V
+450;Диван Федеро 1-2;0;;;;;
+451;Ноутбук Б/У Samsung;0;;;;;
+452;Наручные часы Casio;0;;;;;
+453;Аэрогриль DEXP DAF-1807;1;1;95.0;Y;True;Аэрогриль DEXP DAF-1807
+454;Гайковерт-ударный шуруповерт TOTAL;1;1;515.88;Y;True;Гайковерт-ударный шуруповерт TOTAL TIWLI20208
+455;Сверло центровочное MAYKESTAG;12;1;14.85;Y;True;Сверло центровочное MAYKESTAG HSS  DIN 333, форма A, d 1,60 мм
+456;Robux Roblox на;1;1;65.0;Y;True;Robux Roblox на Xbox Series X/S
+457;Холодильник Bosch KGN39VIEB;1;1;1860.0;u;False;Холодильник Bosch KGN39VIEB
+458;Монитор Samsung Essential;0;;;;;
+459;302002/8 / потолочная;1;1;1391.0;Y;True;302002/8 / потолочная люстра /латунь Smart
+460;Монитор Samsung LS27D804UAIXCI;1;1;1199.0;Y;True;Монитор Samsung LS27D804UAIXCI IPS 4K 27
+461;Чаша Bosch MUZ5KR1;1;1;120.0;A;True;Чаша Bosch MUZ5KR1
+462;Настольная карточная игра;4;4;5.0;Y;True;"Настольная карточная игра ""Uno Dos"" арт.BT2304443"
+463;Картридж Hi-Black (HB-FX-10/9/Q2612A);1;1;23.0;Y;True;Картридж Hi-Black (HB-FX-10/9/Q2612A) для Canon i-SENSYS MF-4018/4120/4140/4150/4270, 2K
+464;Кровать «Николь» (сп.место;0;;;;;
+465;БУ Компьютер RYZEN;0;;;;;
+466;Смартфон Samsung Galaxy A57 5G;12;8;1599.0;Y;True;Смартфон Samsung Galaxy A57 5G 8GB/128GB (синий)
+467;"Книга канцелярская ""Office";1;1;10.68;Y;True;"Книга канцелярская ""Office book"" А4, 96л, клетка, твердый переплет, офсет (цветной блок), арт.11с123.1"
+468;Сырные мышки (игра-головоломка);1;1;55.7;Y;True;Сырные мышки (игра-головоломка)
+469;Прогулочная коляска Pituso;12;2;407.0;Y;True;Прогулочная коляска Pituso Ruta
+470;Ламинат Kastamonu Floorpan;12;7;23.03;Y;True;Ламинат Kastamonu Floorpan Grey Ассам (FP471)
+471;Ноутбук Lenovo ThinkPad T570 (FHD;0;;;;;
+472;Samsung Galaxy S26 Ultra SM-S948B;18;6;3090.0;Y;True;Samsung Galaxy S26 Ultra SM-S948B 12/256GB (голубой)
+473;IRSe 1780-PB;1;1;3850.0;Y;True;IRSe 1780-PB
+474;SAMSUNG Смартфон Samsung Galaxy S25;4;13;1799.0;Y;True;SAMSUNG Смартфон Samsung Galaxy S25 12GB/128GB (SM-S931BZSBCAU) серый
+475;PE-RT труба 16х2,0;1;1;2.94;Y;True;PE-RT труба 16х2,0 (200) (Valfex) красный*
+476;Бюджетный игровой ПК на базе;17;4;1605.0;Y;True;Бюджетный игровой ПК на базе AMD Ryzen 3 3200G и Integrated Graphics
+477;Bambu lab PETG Basic (без;1;1;40.0;Y;True;Bambu lab PETG Basic (без катушки)  1.75 мм 1кг., темно-бежевый (Dark Beige) — 30403
+478;Смартфон Apple iPhone 15 128GB;2;2;2299.0;Y;True;Смартфон Apple iPhone 15 128GB черный
+479;Приточно-вытяжная установка Mitsubishi Electric Lossnay;1;1;6672.6;Y;True;Приточно-вытяжная установка Mitsubishi Electric Lossnay LGH-15RVX-E
+480;Телефон Apple iPhone 17 Pro;4;2;4589.68;Y;True;Телефон Apple iPhone 17 Pro 256GB (космический оранжевый)
+481;Вытяжка AKPO Classic 50 WK-4;3;1;409.2;Y;True;Вытяжка AKPO Classic 50 WK-4 ECO (белая) white
+482;Детский игровой конструктор Lego Minecraft;3;3;65.0;Y;True;"Детский игровой конструктор Lego Minecraft \ Лего Майнкрафт ""Приключение на болоте"" 21251"
+483;Стул KORD HOKER, белый/дерево;1;1;149.0;Y;True;Стул KORD HOKER, белый/дерево
+484;Плитка Калифорния;0;;;;;
+485;Процессор AMD Ryzen 5 5600G;1;1;860.0;Y;True;Процессор AMD Ryzen 5 5600G
+486;Кофемашина JURA E8 б/у;0;;;;;
+487;Матрас анатомический PurEnergy Ultra 80x200;1;1;474.0;Y;True;Матрас анатомический PurEnergy Ultra 80x200
+488;Гитара Yamaha С40 Mate;1;1;573.0;Y;True;Гитара Yamaha С40 Mate
+489;"Диван-кровать угловой ""Николетти Люкс 2700""";1;1;1199.0;Y;True;"Диван-кровать угловой ""Николетти Люкс 2700"" (Независимый пружинный блок)"
+490;Sony PlayStation 5 DualSense White;1;1;359.0;A;True;Sony PlayStation 5 DualSense White
+491;Asus ROG Strix B860-F Gaming;1;1;1165.0;Y;True;Asus ROG Strix B860-F Gaming WiFi
+492;Компьютер SkySystems модель Sky-A, AMD;2;7;531.6;j;False;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/250W
+493;Прогулочная коляска Cybex Coya Rosegold;10;9;1604.25;Y;True;Прогулочная коляска Cybex Coya Comfort, Sepia Black (Rosegold Frame) 2026
+494;Диван Бристоль 22-140, 171см;0;;;;;
+495;Игровая приставка Sony Playstation 5;5;2;2799.0;Y;True;Игровая приставка Sony Playstation 5
+496;Прогулочная коляска Cybex Orfeo 2026;1;1;995.0;Y;True;Прогулочная коляска Cybex Orfeo 2026
+497;KEF Ci100QS;1;1;657.0;Y;True;KEF Ci100QS
+498;Тренировочная маска Training Mask 2.0;1;1;49.62;Y;True;Тренировочная маска Training Mask 2.0
+499;BM 28 Тонометр плечевой (с;0;;;;;
+500;Штукатурка цементная Ceresit 25 кг;1;1;9.89;Y;True;Штукатурка цементная Ceresit 25 кг
+501;Chord Electronics Suzi Pre;0;;;;;
+502;Hp 15-bw0xx;1;1;540.0;Y;True;Hp 15-bw0xx
+503;Bosch WFC 2063OE;1;1;440.0;u;False;Bosch WFC 2063OE
+504;Xiaomi Беспроводная клавиатура и мышь;1;1;75.0;H;True;Xiaomi Беспроводная клавиатура и мышь Wireless WXJS01YM, черный
+505;Автономная станция очистки дома BORK;0;;;;;
+506;Компьютер игровой Film Handmade;1;1;10208.98;Y;True;Компьютер игровой Film Handmade
+507;Диван-кровать Клик-кляк 8 ДК Регина-45.1;15;4;991.0;Y;True;Диван-кровать Клик-кляк 8 ДК Регина-45.1 Боска 19 Темно-серый
+508;Apple iPhone 17 Pro Max;1;1;3730.0;Y;True;Apple iPhone 17 Pro Max 256GB оранжевый eSIM
+509;Замена дисплейного модуля iPhone 7;3;1;90.0;V;True;Замена дисплейного модуля iPhone 7
+510;кольцо артикул: СC44200226773;0;;;;;
+511;Тетрадь для лабораторных и практических;9;3;5.49;Y;True;"Тетрадь для лабораторных и практических работ по биолог... Борщевская Елена
+                                            (2026)"
+512;Ламинат Kastamonu 952 Дуб Жемчужный;1;1;30.9;Y;True;Ламинат Kastamonu 952 Дуб Жемчужный
+513;Кожный клей медицинский хирургический Dermabond;1;1;130.0;Y;True;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл)
+514;Степлер №24 OfficeSpace, скобы №24;1;1;4.55;Y;True;Степлер № 24 OfficeSpace , скоб ы № 24 , 20 л., 110 мм, черный
+515;Щиток защитный лицевой Prolife;1;1;6.0;Y;True;Щиток защитный лицевой Prolife
+516;JBL 104-BT White Matte;1;1;874.44;Y;True;JBL 104-BT White Matte
+517;Кукла классическая Demi Star Агата;1;1;46.8;Y;True;Кукла классическая Demi Star Агата
+518;Розетка стационарная наружная 114 3Р+РЕ;1;1;15.96;Y;True;Розетка стационарная наружная 114 3Р+РЕ 16А 380В IP44 EKF
+519;Межкомнатная дверь Antique Luxe 2;2;1;701.9;Y;True;Межкомнатная дверь Antique Luxe 2 ДГ Белая эмаль
+520;Видеокамера Canon EOS C70;1;1;8999.0;Y;True;Видеокамера Canon EOS C70
+521;Индукционная панель Bosch PIF673FB1E;1;1;2849.05;Y;True;Индукционная панель Bosch PIF673FB1E
+522;Варочная панель Bosch PUE611BB5E;0;;;;;
+523;Спящие королевы (картон);1;1;32.0;Y;True;Спящие королевы (картон)
+524;Sony PlayStation Portal (Black) (PS5);1;1;949.0;Y;True;Sony PlayStation Portal (Black) (PS5)
+525;Газовая плита ПГ 6100-02;11;2;1001.82;Y;True;Газовая плита ПГ 6100-02 0010
+526;Sony PlayStation 5 Slim (2;2;2;3299.0;Y;True;Sony PlayStation 5 Slim (2 ревизия, с дисководом)
+527;Автоматический тонометр для измерения артериального;19;17;65.64;Y;True;Автоматический тонометр на запястье для измерения артериального давления sertsa®/СЭРЦА Камфорт (DBP-2220)
+528;Фотоаппарат цифровой Sony ZV-1F Черный;1;1;1451.99;Y;True;Фотоаппарат цифровой Sony ZV-1F Черный
+529;Тросик Sony Meike S1;1;1;6.0;A;True;Тросик Sony Meike S1
+530;Yamaha CS655A;1;1;388.83;Y;True;Yamaha CS655A
+531;Адаптер Milwaukee 48660061;1;1;124.0;Y;True;Адаптер Milwaukee 48660061
+532;Кольцо с сапфиром и бриллиантами;7;6;2395.72;F;True;Кольцо с Сапфирами и Бриллиантами 20 БрКр-17 0.144 2/2А, 14 0,0114 Сапфир нат. Кр.1,25 2/2, 1 0,538 Сапфир нат. Ов. 6х4 2/2
+533;Canon EOS C80 полнокадровая кинокамера;1;1;14385.0;Y;True;Canon EOS C80 полнокадровая кинокамера
+534;Акустическая гитара Yamaha F310 NT;1;1;567.0;Y;True;Акустическая гитара Yamaha F310 NT
+535;Наушники Yamaha TW-E7B Beige;1;1;1024.0;Y;True;Наушники Yamaha TW-E7B Beige
+536;Процессор AMD Ryzen 5 8600G;3;3;496.1;Y;True;Процессор AMD Ryzen 5 8600G
+537;Процессор AMD Ryzen 7 7700;2;1;585.0;Y;True;Процессор AMD Ryzen 7 7700
+538;Торговый холодильник Atlant ХТ 1000;1;1;2367.0;Y;True;Торговый холодильник Atlant ХТ 1000
+539;Футболка KLTR «RECIPE» белая;1;1;75.0;Y;True;Футболка KLTR «RECIPE» белая
+540;"6.7"" Смартфон Samsung Galaxy A56";13;11;1204.6;Y;True;"6.7"" Смартфон Samsung Galaxy A56 256 ГБ серый"
+541;Игровой ноутбук Gigabyte Gaming A16;2;4;4240.0;Y;True;Игровой ноутбук Gigabyte Gaming A16 GA63H 3THK3KZ893SD
+542;Процессор AMD Ryzen 9 9950X3D;1;1;2400.0;Y;True;Процессор AMD Ryzen 9 9950X3D
+543;BOSCH Нож запасной для кустов;1;1;99.01;L;True;BOSCH Нож запасной для кустов для BOSCH EasyShear 12 см (F016800589) Bosch
+544;Процессор AMD Ryzen 5 5600XT;1;1;449.0;Y;True;Процессор AMD Ryzen 5 5600XT oem
+545;Кровать из массива березы и;0;;;;;
+546;Керамическая плитка Керамин Хармони 4;1;1;45.21;Y;True;Керамическая плитка Керамин Хармони 4 400х64.5
+547;Потолочная люстра Cloyd Herbary 11308;1;1;4016.58;Y;True;Потолочная люстра Cloyd Herbary 11308
+548;Canon IVY REC Dragon Fruit;1;1;399.9;Y;True;Canon IVY REC Dragon Fruit
+549;Монополия: Гарри Поттер. Магическое приключение;1;1;178.0;Y;True;Монополия: Гарри Поттер. Магическое приключение в Хогвартсе
+550;Манчкин Делюкс;1;1;91.0;Y;True;Манчкин Делюкс
+551;Эмоции и чувства - умные;1;1;8.2;Y;True;Эмоции и чувства - умные пазлы ЛАС ИГРАС 5122454
+552;Кресло АМСТЕРДАМ;1;1;725.0;Y;True;Кресло  АМСТЕРДАМ
+553;Синтезатор Yamaha NP-32WH;1;1;2134.0;Y;True;Синтезатор Yamaha NP-32WH
+554;Ламинат Tulesna Selene Parquet 12;8;7;130.2;Y;True;Ламинат Tulesna Selene Parquet 12 Басеги LF504-26
+555;Ламинат Tarkett ANGLETERRE Ричмонд (Планка;0;;;;;
+556;Процессор AMD Ryzen 5 8400F;1;1;302.0;Y;True;Процессор AMD Ryzen 5 8400F
+557;Ламинат Ideal Look Дуб Лонч;2;2;33.15;Y;True;Ламинат Ideal Look ID12 Дуб Лонч
+558;Часы Ретро Механика - 77390270;1;1;879.0;Y;True;Часы Ретро Механика - 77390270
+559;Благодарность А4 (гос.символика), бумага мелованная;1;1;0.42;Y;True;Благодарность А4 (гос.символика), бумага мелованная 200 г/м2
+560;Больше, чем коробка. О безграничном;1;1;59.0;Y;True;Больше, чем коробка. О безграничном потенциале ограниченного пространства
+561;Kingdom Come Deliverance Royal Edition;1;1;89.0;Y;True;Kingdom Come Deliverance Royal Edition (PS5)
+562;Газовая плита GEFEST ПГ 6100-02;6;6;857.0;Y;True;Газовая плита GEFEST ПГ 6100-02 0001
+563;Настенное бра Maytoni Parma C191-WL-02-W;1;1;221.0;Y;True;Настенное бра Maytoni Parma C191-WL-02-W
+564;Степлер - скобосшиватель №24/6, 26/6;1;1;15.3;Y;True;Степлер - скобосшиватель №24/6, 26/6 до 30 листов Nowa-45
+565;Угловой диван-кровать Тилаус (короткий подлокотник);4;3;1437.0;Y;True;Угловой диван-кровать Тилаус (короткий подлокотник) Malmo 28
+566;Диван и два кресла;1;1;550.0;H;True;Диван и два кресла
+567;Встраиваемая посудомоечная машина Bosch Serie;20;5;1176.95;Y;True;Встраиваемая посудомоечная машина Bosch Serie 2 SMV25AX06E
+568;Ходунки складные трехколесные, стальные АТ51004;1;1;270.0;Y;True;Ходунки складные трехколесные, стальные АТ51004
+569;Смартфон Apple iPhone 16 128GB;5;5;2898.0;Y;True;Смартфон Apple iPhone 16 128GB чёрный
+570;Беспружинный матрас Action Classic 140;0;;;;;
+571;Apple iPhone 18 Pro Max;16;5;4630.0;Y;True;Apple iPhone 18 Pro Max 256Gb Black
+572;Небулайзер Prolife PN Mesh;0;;;;;
+573;Сказки Пушкин А.С.;19;21;4.54;Y;True;Умка. А.с. Пушкин. Любимые сказки. (библ
+574;Галоингалятор сухой солевой аэрозольтерапии индивидуальный;1;1;2760.0;Y;True;Галоингалятор сухой солевой аэрозольтерапии индивидуальный настольный Гиса-01
+575;Кровать с подъем.мех. 1,6 м;1;1;1311.0;Y;True;Кровать с подъем.мех. 1,6 м КР-004 Палермо-3 - Ясень Шимо светлый/Белый глянец (МК Стиль А)
+576;БелВисконти Угловой Диван Лика-1;0;;;;;
+577;Apple iPhone 18 Pro eSim;0;;;;;
+578;Кровать Франческа ММ-446-02/16М;0;;;;;
+579;Кровать SIGNAL ASPEN Velvet Bluvel;3;1;1329.0;Y;True;Кровать SIGNAL ASPEN Velvet Bluvel 52 античный розовый/дуб 90/20
+580;Apple iPhone 18 Pro 256GB;4;3;5599.0;Y;True;Apple iPhone 18 Pro 256GB (черный)
+581;Миксеры Bosch MFQ4020 Styline;1;1;207.5;Y;True;Миксеры Bosch MFQ4020 Styline
+582;Apple iPhone 12 Mini 128GB;1;1;399.0;Y;True;Apple iPhone 12 Mini 128GB Black, Model A2399, Не Китайский Реф!
+583;Кукла Barbie на пижамной вечеринке;2;2;33.99;Y;True;Кукла Barbie на пижамной вечеринке, BHV06 Mattel
+584;Монитор Xiaomi Mi Gaming Monitor;8;6;529.0;Y;True;Монитор Xiaomi Mi Gaming Monitor G24i 2026 ELA6364EU
+585;Очиститель воздуха Xiaomi Mi Smart;3;1;441.0;Y;True;Очиститель воздуха Xiaomi Mi Smart Air Purifier 4 Lite (AC-M17-SC) CN белый
+586;Ключ Yamaha DK15;1;1;25.14;Y;True;Ключ Yamaha DK15
+587;Дрель-шуруповерт Makita DF333DYX14 (с 2-мя;0;;;;;
+588;BIODERMA Node shampooing fluide Шампунь;0;;;;;
+589;Электроакустическая гитара Yamaha FGX-820CN;1;1;2386.5;Y;True;Электроакустическая гитара Yamaha FGX-820CN
+590;Скрипка Yamaha V5SA 1/2;1;1;1677.53;Y;True;Скрипка Yamaha V5SA 1/2
+591;Материнская плата ASUS Prime B650M-A;4;2;629.37;p;False;Материнская плата Asus Prime B650M-A II-CSM
+592;3D принтер Bambu Lab P3C;1;1;6700.0;k;False;3D принтер Bambu Lab P3C Combo
+593;Гитара классическая CGS103A Yamaha;1;1;685.0;Y;True;Гитара классическая CGS103A Yamaha
+594;iPhone 18 Pro;0;;;;;
+595;Гитара классическая Yamaha C40M;0;;;;;
+596;PlayStation 5 Slim Digital Edition;0;;;;;
+597;YAMAHA P5000S Усилитель мощности;0;;;;;
+598;Yamaha Shoulder Strap with carabiner;1;1;70.0;A;True;Yamaha Shoulder Strap with carabiner
+599;Монитор ASUS Eye Care VA27AQ;1;1;574.55;Y;True;Монитор ASUS Eye Care VA27AQ
+600;"Кровать 900 ""Венто"" ИВ-126.12.00";1;1;486.0;Y;True;"Кровать 900 ""Венто"" ИВ-126.12.00"
+601;Электрический духовой шкаф Bosch Serie;30;1;1269.56;Y;True;Электрический духовой шкаф Bosch Serie 4 HBA534EB3
+602;Накладка LOCKSTYLE ET Q цвет;2;2;28.0;Y;True;Накладка LOCKSTYLE ET Q цвет BBN (графит)
+603;Телефон Samsung Galaxy S26 SM-S942B;10;4;2380.0;Y;True;Телефон Samsung Galaxy S26 SM-S942B 12GB/256GB (голубой)
+604;Степлер мощный Attache Selechion до;1;1;85.55;Y;True;Степлер мощный Attache Selechion до 100 листов, №23/6- 23/13 цвет серый
+605;Краска Sniezka Эко белая 10л;1;1;117.9;Y;True;Краска Sniezka Эко белая 10л
+606;Монитор Samsung ViewFinity S8 LS32B800PXIXCI;1;1;2091.0;Y;True;Монитор Samsung ViewFinity S8 LS32B800PXIXCI
+607;Пушкин. Избранная лирика с иллюстрациями;1;1;26.69;Y;True;Пушкин. Избранная лирика с иллюстрациями
+608;Ручки шариковые STAEDTLER stick 430F;1;1;1.61;Y;True;Ручки шариковые STAEDTLER stick 430F
+609;Компьютер AMD Ryzen 5 5500;9;1;2427.0;Y;True;Компьютер AMD Ryzen 5 5500 ( 1N4893 )
+610;3-х местный диван «Куби А»;1;1;2074.0;Y;True;3-х местный диван «Куби А» (3MT) -Только онлайн, ткань, 18 группа, тик-так
+611;Степлер до 100 листов черный;1;1;71.96;Y;True;Степлер до 100 листов черный FO61235
+612;"Lenovo A2107/A2207. Тач скрин 7""";1;1;69.44;L;True;"Lenovo A2107/A2207. Тач скрин 7"", Black MCF-070-0388-V7.0"
+613;Yamaha FG800М;1;1;1236.0;Y;True;Yamaha FG800М
+614;"Ручка гелевая ""Go Glide""";3;1;1.62;Y;True;"Ручка гелевая ""Go Glide"", 0.5 мм, прозрачный, стерж. синий"
+615;"Степлер скобозабивной MILES ""TS-5585K/Y""";1;1;45.92;Y;True;"Степлер скобозабивной MILES ""TS-5585K/Y"""
+616;Кольцо переходное Pentax 645 на;1;1;108.41;A;True;Кольцо переходное Pentax 645 на Canon EOS
+617;Межкомнатная дверь Исток Дорс Некст;12;12;277.92;Y;True;Межкомнатная дверь Исток Дорс Некст 01
+618;DDR IV 16Gb KiTof2 PC-32000;1;1;630.5;H;True;DDR IV 16Gb KiTof2 PC-32000 4000MHz G.Skill Trident Z RGB (F4-4000C18D-16GTZRB) CL18
+619;Кондиционер Samsung AR12TXHQASINUA;1;1;2344.51;Y;True;Кондиционер Samsung AR12TXHQASINUA
+620;Мини-ПК Ninkear M7 (AMD Ryzen;0;;;;;
+621;Аккумуляторный многофункциональный привод Milwaukee M18;4;4;1308.0;Y;True;Аккумуляторный многофункциональный привод Milwaukee M18 FOPH-0 - 4933464954
+622;Смеситель для кухни Ledeme L4195;1;1;31.14;Y;True;Смеситель для кухни Ledeme L4195
+623;Усилитель интегрированный Yamaha A-S2200 Black;1;1;12870.0;Y;True;Усилитель интегрированный Yamaha A-S2200 Black
+624;Кольцо с опалом;8;5;178.38;Y;True;Кольцо с опалом
+625;Подложка листовая solid 5 мм;1;1;4.0;A;True;Подложка листовая solid 5 мм под ламинат
+626;Компьютер игровой RAMBY Gamer на;42;33;4900.82;Y;True;Компьютер игровой RAMBY Gamer на базе процессора Intel Core i3-14100F
+627;Смеситель с гигиеническим душем Raglo;1;1;315.0;Y;True;Смеситель с гигиеническим душем Raglo R01.51.09, графит матовый
+628;Интеграция TRASSIR со Bosch FSM-5000;1;1;1789.47;V;True;Интеграция TRASSIR со Bosch FSM-5000
+629;Детский надувной бассейн Bestway 57241;1;1;1564.0;Y;True;Детский надувной бассейн Bestway 57241 (152x38)
+630;Кабель-переходник USB->COM Gembird UAS111;1;1;30.0;Y;True;Кабель-переходник USB->COM Gembird UAS111
+631;Сетевое зарядное Samsung 45W USB-C;3;1;90.0;A;True;Сетевое зарядное Samsung 45W USB-C Power Adapter Черный
+632;SIGMA MOUNT CONVERTER MC-21;1;1;460.0;A;True;SIGMA MOUNT CONVERTER MC-21
+633;FELIMAХ ДА-16В(280100100)FELIMAX ДА-16В Дрель аккумуляторная;1;1;187.0;Y;True;FELIMAХ ДА-16В(280100100)FELIMAX ДА-16В Дрель аккумуляторная, 16 В, 10 мм, 0-400/0-1500,45 Нм, ЗУ, 2 АКБ*2,0 Ач
+634;Citilux ORTON CL202163 Люстра каскадная;1;1;1055.0;Y;True;Citilux ORTON CL202163 Люстра каскадная Микс
+635;"Кольцо ""Змея"" с цитрином и";1;1;510.0;Y;True;"Кольцо ""Змея"" с цитрином и топазами из серебра 925 пробы"
+636;Телефон Apple iPhone 17 256GB;5;5;3527.21;Y;True;Телефон Apple iPhone 17 256GB (голубой)
+637;Комплект инсталляции GROHE Rapid SL;0;;;;;
+638;Xiaomi 33W 10000mah pocket edition;0;;;;;
+639;Процессор AMD Ryzen 5 5600X;1;1;432.49;Y;True;Процессор AMD Ryzen 5 5600X
+640;Смартфон SAMSUNG Galaxy A08 SM-A085F;9;3;399.0;Y;True;Смартфон SAMSUNG Galaxy A08 SM-A085F 4GB/64GB (синий)
+641;Вплоть до трибунала;1;1;32.0;Y;True;Вплоть до трибунала
+642;Люстра подвесная NewRgy NW038-ф1000*H250 CHROME;1;1;2244.6;Y;True;Люстра подвесная NewRgy NW038-ф1000*H250 CHROME, 18×40 Вт, хромированная
+643;Люстра потолочная YW333/6 золото;1;1;555.0;Y;True;Люстра потолочная YW333/6 золото
+644;Штукатурка Люкс 5кг цемент.защит.отдел.***;1;1;4.3;Y;True;Штукатурка Люкс 5кг цемент.защит.отдел.***
+645;Apple iPhone 18 Pro;1;1;6390.0;j;False;Apple iPhone 18 Pro
+646;Кабель межблочный Nordost Leif Series;1;1;2250.0;Y;True;Кабель межблочный Nordost Leif Series Blue Heaven RCA
+647;Мясорубка Bosch MFW68680;1;1;1033.95;Y;True;Мясорубка Bosch MFW68680
+648;География Беларуси. 9 класс. Тетрадь;2;1;6.4;Y;True;География Беларуси. 9 класс. Тетрадь для практических работ. ГРИФ
+649;Цемент ПЦ 500 Д0 25;0;;;;;
+650;Tissot Supersport 42 mm;1;1;1800.0;Y;True;Tissot Supersport 42 mm
+651;Смартфон Samsung Galaxy S24 Ultra;1;1;4499.0;Y;True;Смартфон Samsung Galaxy S24 Ultra 12/256GB (серый титан)
+652;Apple iPhone 14 128GB (синий);1;1;2056.0;Y;True;Apple iPhone 14 128GB (синий)
+653;Пружина крышки люка к стиральным;1;1;86.0;L;True;Пружина крышки люка к стиральным машинам Indesit 087073
+654;Холодильник ATLANT МХМ 2826-90;1;1;1024.0;Y;True;Холодильник ATLANT МХМ 2826-90
+655;Саундбар Samsung HW-B650;1;1;1254.84;Y;True;Саундбар Samsung HW-B650
+656;Холодильник TECHNO FN2-52 S IX;2;2;1985.0;Y;True;Холодильник TECHNO FN2-52 S IX
+657;Смартфон Apple iPhone 16 256GB;5;4;2790.0;Y;True;Смартфон Apple iPhone 16 256GB (ультрамарин)
+658;Casio Collection MTP-1375D-1A;1;1;259.0;Y;True;Casio Collection MTP-1375D-1A
+659;Смеситель Shevanik S9952G;1;1;397.19;Y;True;Смеситель Shevanik S9952G
+660;Модуль Ippon NMC SNMP III;1;1;690.72;L;True;Модуль Ippon NMC SNMP III card (2139683) для Ippon Innova G2/RT II/Smart Winner II/Unity T/RT
+661;Casio EFR-S108D-1A;1;1;658.0;Y;True;Casio EFR-S108D-1A
+662;Телефон Apple iPhone 15 Pro;12;8;2699.0;u;False;Телефон Apple iPhone 15 Pro 128GB воcстановленный by ELNU, грейд B (белый титан)
+663;Ручки для раздвижных дверей Punto;4;4;25.0;Y;True;Ручки для раздвижных дверей Punto - Soft LINE SL-010 AB
+664;Золотое кольцо с фианитом;30;30;360.0;Y;True;Золотое кольцо с фианитом
+665;"Детский конструктор серии ""Классик"" ""Армия-2.3""";1;1;19.4;Y;True;"Детский конструктор серии  ""Классик"" ""Армия-2.3"" (110 элементов) (в коробке) арт. 80752. Аналог LEGO (ЛЕГО)."
+666;Электрический духовой шкаф Bosch HQG572EB3;1;1;1750.0;u;False;Электрический духовой шкаф Bosch HQG572EB3
+667;Наручные часы Casio / DW-5900UBB-1DR;0;;;;;
+668;Моющий пылесос Kitfort KT-5530;2;2;130.0;u;False;Моющий пылесос Kitfort KT-5530
+669;Дрель - шуруповерт электрическая Витязь;2;1;115.0;Y;True;Дрель- шуруповерт электрическая Витязь ДЭ-970/2
+670;Диван Колизей Уют В2 прямой;0;;;;;
+671;Футорка Valfex НР 3/4″ —;0;;;;;
+672;Процессор AMD Ryzen 3 3200G;1;1;151.74;Y;True;Процессор  AMD Ryzen 3 3200G
+673;Бумага туалетная НОВАЯ СОТКА со;1;1;1.0;Y;True;Бумага туалетная НОВАЯ СОТКА со втулкой (макулатура)
+674;Акриловая ванна Asten Readle Orion;2;1;429.0;Y;True;Акриловая ванна Asten Readle Orion AR0410-15070 (150x70)
+675;Аэрогриль DEXP FamilyFry DAF-2208D;1;1;120.0;Y;True;Аэрогриль DEXP FamilyFry DAF-2208D
+676;Процессор AMD Ryzen 5 7500F;1;1;431.7;Y;True;Процессор AMD Ryzen 5 7500F
+677;Сверло центровочное MAYKESTAG HSS DIN;12;1;14.85;Y;True;Сверло центровочное MAYKESTAG HSS  DIN 333, форма A, d 1,60 мм
+678;"Настольная карточная игра ""Мафия. Ночное";1;1;7.0;Y;True;"Настольная карточная игра ""Мафия. Ночное безмолвие"" арт. BT2310616(0134R-21)"
+679;Robux Roblox на Xbox Series;1;1;65.0;Y;True;Robux Roblox на Xbox Series X/S
+680;6537/6C MODERNI LN23 112 золотой;1;1;648.0;Y;True;6537/6C MODERNI LN23 112 золотой Люстра потолочная G9 6*25W 220V GEORGIA
+681;Прогулочная коляска BubaGo Cross City;2;1;447.0;Y;True;Прогулочная коляска BubaGo Cross City 2026
+682;Дрель-шуруповерт TOTAL TDLI12206;1;1;148.12;Y;True;Дрель-шуруповерт TOTAL TDLI12206
+683;Кровать «Аура» (сп. место 160х200см);0;;;;;
+684;Монитор Samsung Essential S3 LS27D300GAIXCI;0;;;;;
+685;Камера видеонаблюдения Xiaomi C500;1;1;219.0;Y;True;Камера видеонаблюдения Xiaomi C500
+686;Насадка-мороженица Bosch MUZ5EB2;1;1;350.0;A;True;Насадка-мороженица Bosch MUZ5EB2
+687;БУ Компьютер RYZEN 3 1200/8Gb/240Gb/A380;0;;;;;
+688;Смартфон Samsung Galaxy A37 5G 8GB/128GB (черный);1;1;1249.0;Y;True;Смартфон Samsung Galaxy A37 5G 8GB/128GB (черный)
+689;"Игра-путешествие ""Зимняя сказка""";1;1;9.9;Y;True;"Игра-путешествие ""Зимняя сказка"""
+690;Книга канцелярская А4, 96л, клетка;6;5;7.97;E;True;Канцелярская книга,А4, 96л, офсет, клетка, обл. мел.картон, арт. ТО96ККР-А4
+691;Ноутбук Lenovo ThinkPad T570 (FHD IPS/i5-7gen/8GB/SSD 256GB);0;;;;;
+692;Картридж Hi-Black (HB-CF283X) для HP;1;1;24.0;Y;True;Картридж Hi-Black (HB-CF283X) для HP LJ Pro M225MFP/ M201/ Canon №737, 2,4K
+693;Samsung Galaxy A57 5G SM-A576B 8/128GB (синий);1;1;1179.0;Y;True;Samsung Galaxy A57 5G SM-A576B 8/128GB (синий)
+694;Ламинат Kastamonu Floorpan Amber Дуб;6;2;39.12;Y;True;Ламинат Kastamonu Floorpan Amber Дуб Кенигсберг (FP1104)
+695;Ноутбук Б/У Samsung RV515;0;;;;;
+696;Смартфон Apple iPhone 15 Pro;0;;;;;
+697;SAMSUNG Смартфон Samsung Galaxy A56 SM-A566 8GB/256GB (розовый);1;1;1449.0;Y;True;SAMSUNG Смартфон Samsung Galaxy A56 SM-A566 8GB/256GB (розовый)
+698;Проветриватель Mitsubishi Electric Lossnay VL-100EU-E;1;1;1999.0;Y;True;Проветриватель Mitsubishi Electric Lossnay VL-100EU-E
+699;Вытяжка AKPO Classic 60 WK-4 ECO (нерж) inox;1;1;521.4;Y;True;Вытяжка AKPO Classic 60 WK-4 ECO (нерж) inox
+700;Бюджетный игровой ПК на базе AMD Ryzen 3;3;3;1605.0;Y;True;Бюджетный игровой ПК на базе AMD Ryzen 3 3200G и Integrated Graphics
+701;Детский игровой конструктор Lego Minecraft \ Лего Майнкрафт;0;;;;;
+702;Стул поворотный GRACE, (розовый) ECONOM;1;1;157.5;Y;True;Стул поворотный GRACE, (розовый) ECONOM
+703;Телефон Apple iPhone 17 Pro Max 512GB (космический;1;1;6007.99;Y;True;Телефон Apple iPhone 17 Pro Max 512GB (космический оранжевый)
+704;Смартфон Apple iPhone 17 Pro Max 256GB космический;1;1;5099.0;Y;True;Смартфон Apple iPhone 17 Pro Max 256GB космический оранжевый
+705;Компьютер SkySystems модель Sky-A, AMD Ryzen 3 3200G/A520M/DDR4;0;;;;;
+706;Евроограждение 3d забор (1,23м);0;;;;;
+707;Bambu lab PLA Silk+ 1.75 мм 1кг., розовый;1;1;60.0;Y;True;Bambu lab PLA Silk+ 1.75 мм 1кг., розовый (Pink) — 13207
+708;Процессор AMD Ryzen 7 9800X3D;1;1;1547.0;Y;True;Процессор AMD Ryzen 7 9800X3D
+709;Матрас анатомический BALANCE 2Sides 80x200;1;1;254.0;Y;True;Матрас анатомический BALANCE 2Sides 80x200
+710;Диван Лацио;1;1;249.0;Y;True;Диван Лацио
+711;Кофемашина Jura IMPRESSA J9 One Touch б/у;0;;;;;
+712;KEF Ci130.2CR;1;1;657.0;Y;True;KEF Ci130.2CR
+713;Asus ROG Strix G16 2025 G614FH-RV057W;1;1;8596.0;Y;True;Asus ROG Strix G16 2025 G614FH-RV057W
+714;Детское автокресло Cybex Cloud G3 i-Size Comfort;1;1;740.0;Y;True;Детское автокресло Cybex Cloud G3 i-Size Comfort , 0-13 кг
+715;Гитара классическая Stagg C440 M;2;2;310.0;Y;True;Гитара классическая Stagg C440 M RED
+716;Диван модульный Бристоль;0;;;;;
+717;Игровая приставка Sony Playstation 5 Slim (с дисководом);3;1;3199.0;Y;True;Игровая приставка Sony Playstation 5 Slim (с дисководом)
+718;Увлажняющие перчатки маска для рук RolanJona, 1 пара;1;1;16.8;Y;True;Увлажняющие перчатки маска для рук RolanJona, 1 пара
+719;Ноутбук Samsung Galaxy Book4 Edge 15.6 NP750XQB-KA1HK;1;1;3097.6;Y;True;Ноутбук Samsung Galaxy Book4 Edge 15.6 NP750XQB-KA1HK
+720;BM 28 Тонометр плечевой (без сетевого адаптера);1;1;134.78;Y;True;BM 28 Тонометр плечевой (без сетевого адаптера)
+721;Bosch WFL 1601;1;1;440.0;u;False;Bosch WFL 1601
+722;Штукатурка для печей и каминов UNIPROX, 25кг.;1;1;19.49;Y;True;Штукатурка для печей и каминов UNIPROX, 25кг.
+723;Автокресло детское Cybex Solution G2 Comfort Magic Black;1;1;638.25;Y;True;Автокресло детское Cybex Solution G2 Comfort Magic Black NEW!
+724;Моющий пылесос BORK V810 Neuron;0;;;;;
+725;Hp ProBook 450;1;1;480.0;Y;True;Hp ProBook 450
+726;Chord Electronics Huei;1;1;4390.0;Y;True;Chord Electronics Huei
+727;Apple iPhone 17 Pro 256GB оранжевый eSIM;1;2;3680.0;Y;True;Apple iPhone 17 Pro 256GB оранжевый eSIM
+728;Xiaomi Портативная колонка Speaker XMYX04WM, серый;1;1;81.0;Y;True;Xiaomi Портативная колонка Speaker XMYX04WM, серый
+729;кольцо артикул: СC44300226773;0;;;;;
+730;Тетрадь для лабораторных и практических работ по биолог...;0;;;;;
+731;Ламинат Kastamonu 32-Дуб Джонсон;1;1;30.9;Y;True;Ламинат Kastamonu 32-Дуб Джонсон
+732;"Пушкин в жизни; Спутники Пушкина";1;1;40.39;Y;True;"Пушкин в жизни; Спутники Пушкина"
+733;Кукла мини L.O.L. Surprise! Mermaids Baby Sisters Tots;1;1;41.0;Y;True;Кукла мини L.O.L. Surprise! Mermaids Baby Sisters Tots
+734;Степлер Berlingo, скобы №24/6-26/6, 25 л., 130 мм;2;2;16.45;E;True;Степлер Berlingo , скоб ы № 24 / 6-26 /6, 25 л., 130 мм , ассорти
+735;Замена дисплейного модуля iPhone 6 Plus;1;1;80.0;V;True;Замена дисплейного модуля iPhone 6 Plus
+736;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл);1;1;130.0;Y;True;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл)
+737;Розетка стационарная наружная 124 3Р+РЕ 32А 380В IP44;1;1;20.0;Y;True;Розетка стационарная наружная 124 3Р+РЕ 32А 380В IP44 EKF
+738;Межкомнатная дверь Antique Luxe 1 ДГ Белая эмаль;1;1;701.9;Y;True;Межкомнатная дверь Antique Luxe 1 ДГ Белая эмаль
+739;Автоматический тонометр для измерения артериального давления Omron/Омрон M2;3;3;150.99;Y;True;Автоматический тонометр для измерения артериального давления Omron/Омрон M2 Basic (HEM-7121-ARU)
+740;Встраиваемая посудомоечная машина Bosch Serie 4 SPV4HMX10E;0;;;;;
+741;Акустическая гитара Joie J-38AC (SB);1;1;157.5;Y;True;Акустическая гитара Joie J-38AC (SB)
+742;Микроволновая печь встраиваемая Bosch BFL634GW1;1;1;2200.0;Y;True;Микроволновая печь встраиваемая Bosch BFL634GW1
+743;Fujimi FJAR-EOSSE переходник с Canon;0;;;;;
+744;Адаптер Canon EF-EOS R;3;1;445.0;A;True;Адаптер Canon EF-EOS R
+745;Фотоаппарат беззеркальный Sony Alpha A6400 Body (ILCE-6400) Черный;1;1;1963.99;Y;True;Фотоаппарат беззеркальный Sony Alpha A6400 Body (ILCE-6400) Черный
+746;Игровая приставка Sony PlayStation 5 PRO (2 ревизия;3;3;5699.0;Y;True;Игровая приставка Sony PlayStation 5 PRO (2 ревизия)
+747;Газовая плита ПГ 6100-02 0010;1;1;1001.82;Y;True;Газовая плита ПГ 6100-02 0010
+748;EOS/Sony Nex Yongnuo с поддержкой автофокуса;1;1;315.0;A;True;EOS/Sony Nex Yongnuo с поддержкой автофокуса
+749;"6.7"" Смартфон Samsung Galaxy A56 256 ГБ черный";3;1;1399.0;Y;True;"6.7"" Смартфон Samsung Galaxy A56 256 ГБ черный"
+750;Кольцо помолвочное с бриллиантом;38;11;1338.01;Y;True;Кольцо помолвочное с Бриллиантом 1,71гр. 1 Бр Кр-57 3/5А 0.057ct.
+751;Yamaha TF1;0;;;;;
+752;Sony PlayStation 5 Slim + EA Sports FC;1;1;3420.0;H;True;Sony PlayStation 5 Slim + EA Sports FC 26 (PS5)
+753;Адаптер Milwaukee 4932367166;1;1;28.0;Y;True;Адаптер Milwaukee 4932367166
+754;Адаптер Viltrox EF-NEX IV (Canon EF - Sony;0;;;;;
+755;Акустическая гитара Yamaha F310 TBS;1;1;540.0;Y;True;Акустическая гитара Yamaha F310 TBS
+756;Процессор AMD Ryzen Threadripper Pro 7995WX;1;1;31715.0;Y;True;Процессор AMD Ryzen Threadripper Pro 7995WX
+757;Футболка KLTR «DARK KINDNESS» черная;1;1;150.0;Y;True;Футболка KLTR «DARK KINDNESS» черная
+758;Кровать ГМ 8804;2;1;1601.26;Y;True;Кровать  ГМ 8804
+759;Наушники Yamaha TW-E7B Blue;1;1;1024.0;Y;True;Наушники Yamaha TW-E7B Blue
+760;Холодильник Atlant ХМ-4423-060-N;1;1;2021.0;Y;True;Холодильник Atlant ХМ-4423-060-N
+761;Процессор AMD Ryzen 5 3600;2;1;342.73;Y;True;Процессор AMD Ryzen 5 3600
+762;ПЭВМ-309268/Ryzen 5-7500F/16GB/SSD-1000GB/RTX-5060 8GB;0;;;;;
+763;BOSCH diy SDS-plus Бур 8-460/400 (2609255515) Bosch;1;1;32.58;L;True;BOSCH diy SDS-plus Бур 8-460/400 (2609255515) Bosch
+764;Процессор AMD Ryzen 5 7500F OEM;1;1;433.0;Y;True;Процессор AMD Ryzen 5 7500F OEM
+765;Фотоаппарат Canon EOS R1 Body;1;1;17640.0;Y;True;Фотоаппарат Canon EOS R1 Body
+766;Apple iPhone 17 Pro Max 1Tb Silver;1;1;5640.0;Y;True;Apple iPhone 17 Pro Max 1Tb Silver
+767;Вампирский Манчкин;1;1;54.0;Y;True;Вампирский Манчкин
+768;Керамическая плитка Керамин Стоунхендж 7 600х300;1;1;27.65;Y;True;Керамическая плитка Керамин Стоунхендж 7 600х300
+769;Монополия: Биткоин;1;1;161.0;Y;True;Монополия: Биткоин
+770;Мозаика шестигранная - игра Stellar 01034, 2399619;1;1;14.5;Y;True;Мозаика шестигранная - игра Stellar 01034, 2399619
+771;Цифровое пианино Yamaha DGX-670B;1;1;4992.0;Y;True;Цифровое пианино Yamaha DGX-670B
+772;Ламинат Tulesna Selene Parquet 12 Патагония LF504-30;1;1;130.2;Y;True;Ламинат Tulesna Selene Parquet 12 Патагония LF504-30
+773;Подвесная люстра Cloyd Apolliner 11537;1;1;65364.79;Y;True;Подвесная люстра Cloyd Apolliner 11537
+774;Диван-кресло БАТЕРФЛЯЙ;1;1;1150.0;Y;True;Диван-кресло БАТЕРФЛЯЙ
+775;Ламинат Ideal Look Сосна Шик ID08;0;;;;;
+776;Часы Ретро Механика - 77390264;1;1;879.0;Y;True;Часы Ретро Механика - 77390264
+777;Процессор Ryzen 5 5500;1;1;347.0;Y;True;Процессор Ryzen 5 5500
+778;Ламинат Tarkett ANGLETERRE Ричмонд (Планка А);1;1;57.5;Y;True;Ламинат Tarkett ANGLETERRE Ричмонд (Планка А)
+779;Газовая плита GEFEST ПГ 6100-01 0301;1;1;936.0;Y;True;Газовая плита GEFEST ПГ 6100-01 0301
+780;Бланк А4 с гос.символикой Почетная грамота, бумага мелованная;1;1;0.42;Y;True;Бланк А4 с гос.символикой Почетная грамота, бумага мелованная 200 г/м.кв.
+781;Коробка с карандашами: тексты, рисунки, дизайн;1;1;130.0;Y;True;Коробка с карандашами: тексты, рисунки, дизайн
+782;Настенное бра Odeon Light Kasali 4990/1W;1;1;141.75;Y;True;Настенное бра Odeon Light Kasali 4990/1W
+783;Диван-тахта б/у;0;;;;;
+784;Степлер - скобосшиватель №10 до 12 листов Deli;2;2;3.9;Y;True;Степлер - скобосшиватель №10 до 12 листов Deli
+785;Смартфон Apple iPhone 16 128GB зелёный;1;1;2898.0;Y;True;Смартфон Apple iPhone 16 128GB зелёный
+786;Gothic 1 Classic (PS5);1;1;89.0;Y;True;Gothic 1 Classic (PS5)
+787;Видеокарта Asus RTX 5070 Prime OC Edition (PRIME-RTX5070-O12G);1;1;5686.7;Y;True;Видеокарта Asus RTX 5070 Prime OC Edition (PRIME-RTX5070-O12G)
+788;Беспружинный матрас Action Classic 160 x 200;1;1;1361.0;Y;True;Беспружинный матрас Action Classic 160 x 200
+789;Диван-кровать Тойво Malmo 81 (turquoise);1;1;1442.0;Y;True;Диван-кровать Тойво Malmo 81 (turquoise)
+790;Опоры ходунки RO510;1;1;350.0;Y;True;Опоры ходунки RO510
+791;Небулайзер компрессорный Prolife PN Compact;0;;;;;
+792;Экомебель тахта Алиса 4 В.1;0;;;;;
+793;Домашний солевой галоингалятор СолаВита;1;1;777.0;Y;True;Домашний солевой галоингалятор СолаВита
+794;Монитор Xiaomi Mi Gaming Monitor G25i 2026 ELA6734EU;1;1;579.0;Y;True;Монитор Xiaomi Mi Gaming Monitor G25i 2026 ELA6734EU
+795;Посудомоечная машина Bosch SPV2IKX10E;1;1;1366.4;Y;True;Посудомоечная машина Bosch SPV2IKX10E
+796;Кукла Barbie на пижамной вечеринке, BHV06 Mattel;1;1;33.99;Y;True;Кукла Barbie на пижамной вечеринке, BHV06 Mattel
+797;Кровать SIGNAL ASPEN Velvet Bluvel 14 серый/дуб 180/200;1;1;1910.0;Y;True;Кровать SIGNAL ASPEN Velvet Bluvel 14 серый/дуб 180/200
+798;Apple iPhone 18 Pro Max eSim 512GB;0;;;;;
+799;Apple iPhone 18 Pro 256GB (черный);1;1;5599.0;Y;True;Apple iPhone 18 Pro 256GB (черный)
+800;Кофемолки Bosch MKM 6000;1;1;123.01;Y;True;Кофемолки Bosch MKM 6000
+801;Apple iPhone 14 Pro Max 128GB Space Black;1;1;1065.0;Y;True;Apple iPhone 14 Pro Max 128GB Space Black, Model A2894, Не Китайский Реф!
+802;Зонт RiSETIME Golf Automatic Umbrella Apple Green (Зеленое;0;;;;;
+803;Шампунь-пенка для смягчения себорейных корочек 150 мл Biolane;0;;;;;
+804;Шуруповерт Makita DTD153Z (без АКБ);1;1;396.0;Y;True;Шуруповерт Makita DTD153Z (без АКБ)
+805;Кровать Фелиция ММ-444-02/18М;0;;;;;
+806;Масло Yamaha KEY OIL MEDIUM;1;1;42.9;Y;True;Масло  Yamaha KEY OIL MEDIUM
+807;Тонометр автоматический PIC Solution mobileRAPID;1;1;350.0;Y;True;Тонометр автоматический PIC Solution mobileRAPID
+808;Электроакустическая гитара Yamaha FGX-820CBLK;1;1;2386.5;Y;True;Электроакустическая гитара Yamaha FGX-820CBLK
+809;Скрипка Yamaha V3SKA 1/2;1;1;1346.84;Y;True;Скрипка Yamaha V3SKA 1/2
+810;3D принтер Bambu Lab H3C Combo;1;1;14699.0;Y;True;3D принтер Bambu Lab H3C Combo
+811;"Диван-кровать Финка ДК на НПБ ""Регина-45.2"" (Siesta Grey)";0;;;;;
+812;ТОНОМЕТР OMRON RS1;1;1;127.0;Y;True;ТОНОМЕТР OMRON RS1
+813;Гитара классическая CS40 Yamaha;1;1;645.0;Y;True;Гитара классическая CS40 Yamaha
+814;Кровать 2-х ярусная Мийа А -Дуб молочный/Венге (МК;1;1;968.0;Y;True;Кровать 2-х ярусная Мийа А -Дуб молочный/Венге (МК Стиль А)
+815;Yamaha MG06X Микшерный пульт;0;;;;;
+816;iPhone 17e;0;;;;;
+817;Материнская плата ASUS B850 Max Gaming WiFi;2;1;781.41;Y;True;Материнская плата ASUS B850 Max Gaming WiFi
+818;God of War (Хиты PlayStation) [PS4, русские субтитры];0;;;;;
+819;Варочная панель Bosch PIE631HB1E;1;1;1349.0;Y;True;Варочная панель Bosch PIE631HB1E
+820;Yamaha SC-KB851 Softcase;1;1;960.0;A;True;Yamaha SC-KB851 Softcase
+821;Кровать Норсан ИВ-125.04;0;;;;;
+822;Гитара акустическая Yamaha FG800 NT;0;;;;;
+823;Телефон Samsung Galaxy S25 Ultra SM-S938B 12GB/256GB (черный;2;1;2749.0;Y;True;Телефон Samsung Galaxy S25 Ultra SM-S938B 12GB/256GB (черный титан)
+824;Накладка LOCKSTYLE ET R цвет BBN (графит);1;1;26.0;Y;True;Накладка LOCKSTYLE ET R цвет BBN (графит)
+825;Степлер №10 15л Nowa-10/S Kangaro розовый;1;1;10.84;Y;True;Степлер №10 15л Nowa-10/S Kangaro розовый
+826;А. С. Пушкин. Комплект из 5 книг;0;;;;;
+827;Монитор Samsung ViewFinity S8 LS27B800PXIXCI;1;1;1457.0;Y;True;Монитор Samsung ViewFinity S8 LS27B800PXIXCI
+828;Краска Luxium Окна и Двери п/мат BW 0,75л;0;;;;;
+829;Маркеры перманентные STAEDTLER Lumocolor 314;0;;;;;
+830;Степлер №10 до 12 листов FORPUS;1;1;3.36;Y;True;Степлер №10 до 12 листов FORPUS
+831;Компьютер AMD Ryzen 7 5700G ( 1N2113 );0;;;;;
+832;Диван «Беллини» (15EL15ER), ткань, 19 группа, выдвижной электрический;1;1;4077.0;Y;True;Диван «Беллини» (15EL15ER), ткань, 19 группа, выдвижной электрический
+833;"Степлер скобозабивной Kangaro ""TS-414R/Z""";1;1;58.6;Y;True;"Степлер скобозабивной Kangaro ""TS-414R/Z"""
+834;"Ручка-роллер ""EnerGel BLN15""";1;1;9.36;Y;True;"Ручка-роллер ""EnerGel BLN15"", 0.5 мм, синий, стерж. синий"
+835;Кольцо переходное Pentax 67 на Canon EOS;1;1;108.41;A;True;Кольцо переходное Pentax 67 на Canon EOS
+836;Yamaha FG800;3;3;1236.0;Y;True;Yamaha FG800 SB
+837;Межкомнатная дверь Исток Дорс Некст 601;1;1;612.0;Y;True;Межкомнатная дверь Исток Дорс Некст 601
+838;"Lenovo A3300. Тач скрин 7"", Black AP070207 207011100025";1;1;54.56;L;True;"Lenovo A3300. Тач скрин 7"", Black   AP070207 207011100025 A2"
+839;Лестница Bestway 58395/58336/58097 (4 ступ.);1;1;229.0;A;True;Лестница Bestway 58395/58336/58097 (4 ступ.)
+840;Кондиционер Samsung AR18BXHQASINUA;1;1;3704.22;Y;True;Кондиционер Samsung AR18BXHQASINUA
+841;DDR IV 32Gb KiTof2 PC-32000 4000MHz G.Skill Ripjaws;1;1;1206.3;H;True;DDR IV 32Gb KiTof2 PC-32000 4000MHz G.Skill Ripjaws V (F4-4000C18D-32GVK) CL18
+842;Усилитель интегрированный Yamaha A-S701 Black;1;1;2960.0;Y;True;Усилитель интегрированный Yamaha A-S701 Black
+843;Смеситель для кухни Ledeme L4395;1;1;33.37;Y;True;Смеситель для кухни Ledeme L4395
+844;Ламинат EGGER Pro Large Aqua+ 4V EPL185 Дуб;1;1;12.1;Y;True;Ламинат EGGER Pro Large Aqua+ 4V EPL185 Дуб Шерман серый
+845;Смеситель для умывальника высокий Raglo R20.15.03, золотой сатин;1;1;380.0;Y;True;Смеситель для умывальника высокий Raglo R20.15.03, золотой сатин
+846;Компьютер игровой RAMBY Gamer на базе процессора AMD;42;34;5015.49;Y;True;Компьютер игровой RAMBY Gamer на базе процессора AMD Ryzen 5 8400F
+847;Кольцо с лунным камнем и шпинелью;3;2;203.71;Y;True;Кольцо с лунным камнем и шпинелью
+848;Мини-ПК Ninkear M7 (AMD Ryzen 5 7430U, 16GB/512GB);1;1;1745.0;Y;True;Мини-ПК Ninkear M7 (AMD Ryzen 5 7430U, 16GB/512GB)
+849;FELIMAХ ДУ-16/1050Э(462100000)FELIMAX ДУ-16/1050Э FELIMAX, Дрель ударная, 220 В/50;0;;;;;
+850;Пильный диск по дереву Milwaukee CSB P W;22;1;89.0;L;True;Пильный диск по дереву Milwaukee CSB P W 140 x 20 x 1.6 x 18ATB для циркулярной пилы - 4932471310
+851;Сушильная машина Bosch WQG1417EPL;1;1;2536.12;Y;True;Сушильная машина Bosch WQG1417EPL
+852;Sigma USB Dock;1;1;260.0;A;True;Sigma USB Dock
+853;Кабель акустический, 2х0.25мм, красно-черный, 100м PROCONNECT;1;1;0.88;Y;True;Кабель акустический, 2х0.25мм, красно-черный, 100м PROCONNECT
+854;Процессор AMD Ryzen 7 5800X;2;1;873.17;Y;True;Процессор AMD Ryzen 7 5800X
+855;Citilux Гера-1 CL444130 Люстра подвесная витражная Бронза;1;1;1249.0;Y;True;Citilux Гера-1 CL444130 Люстра подвесная витражная Бронза
+856;"Кольцо ""Клевер"" с бриллиантами и танзанитом из белого";1;1;1716.0;Y;True;"Кольцо ""Клевер"" с бриллиантами и танзанитом из белого золота 585 пробы"
+857;Смартфон SAMSUNG Galaxy S25 Ultra SM-S938B 1TB (черный;1;1;6999.0;Y;True;Смартфон SAMSUNG Galaxy S25 Ultra SM-S938B 1TB (черный титан)
+858;Наушники Samsung Galaxy Buds 3 Pro (серебристый);20;19;480.0;Y;True;Наушники Samsung Galaxy Buds 3 Pro (серебристый)
+859;Комплект инсталляции GROHE Rapid SL 3 в 1;0;;;;;
+860;Телефон Apple iPhone 17 Pro 256GB (серебристый);2;1;4959.36;Y;True;Телефон Apple iPhone 17 Pro 256GB (серебристый)
+861;Штукатурка Люкс 25кг цемент.защит.отдел.***;1;1;8.3;Y;True;Штукатурка Люкс 25кг цемент.защит.отдел.***
+862;Xiaomi 33W 10000mah pocket edition Pro Pale (синий);1;1;123.0;Y;True;Xiaomi 33W 10000mah pocket edition Pro Pale (синий)
+863;Кабель межблочный Van Den Hul The Second RCA;1;1;1400.0;Y;True;Кабель межблочный Van Den Hul The Second RCA
+864;География. География Беларуси. 9 класс. Тетрадь для практических;1;1;6.4;Y;True;География. География Беларуси. 9 класс. Тетрадь для практических работ. ГРИФ
+865;Люстра потолочная YW301/6 золото;1;1;460.0;Y;True;Люстра потолочная YW301/6 золото
+866;Миксер Bosch MFQ 3010;1;1;169.95;Y;True;Миксер Bosch MFQ 3010
+867;Люстра подвесная NewRgy 8775/12CR CHROME+WHITE, 12×40 Вт, хромированная;1;1;580.5;Y;True;Люстра подвесная NewRgy 8775/12CR CHROME+WHITE, 12×40 Вт, хромированная и белая
+868;iPhone 17 PRO MAX;1;1;6490.0;j;False;iPhone 17 PRO MAX
+869;Шпаклевка КНАУФ Фуген, 10 кг, гипсовая, шт.;1;1;7.5;Y;True;Шпаклевка КНАУФ Фуген, 10 кг, гипсовая, шт.
+870;Tissot Pr 100;20;11;948.6;Y;True;Tissot PR 100
+871;Смартфон Samsung Galaxy S25 Ultra 12GB/256GB (SM-S938BZKBCAU) черный;1;1;6499.0;Y;True;Смартфон Samsung Galaxy S25 Ultra 12GB/256GB (SM-S938BZKBCAU) черный титан
+872;Холодильник ATLANT ХМ 6024-031;1;1;1379.0;Y;True;Холодильник ATLANT ХМ 6024-031
+873;Холодильник TECHNO FN2-47S SS;1;1;2099.0;Y;True;Холодильник TECHNO FN2-47S SS
+874;Кондиционер Samsung AR24BXHQASINUA;1;1;4219.98;Y;True;Кондиционер Samsung AR24BXHQASINUA
+875;Щиток в морозильную камеру холодильника широкая Indesit, Ariston;1;1;40.0;L;True;Щиток в морозильную камеру холодильника широкая Indesit, Ariston 283521 (C00772964,...
+876;Apple iPhone 14 512GB (полуночный);1;1;2233.0;Y;True;Apple iPhone 14 512GB (полуночный)
+877;Аккумулятор Canon BP-709;1;1;77.0;L;True;Аккумулятор Canon BP-709
+878;Телефон Apple iPhone 15 Pro Max 256GB воcстановленный;8;8;3099.0;u;False;Телефон Apple iPhone 15 Pro Max 256GB воcстановленный by ELNU, грейд B (белый титан)
+879;Смеситель с гигиеническим душем Shevanik S9905T;2;1;213.93;Y;True;Смеситель с гигиеническим душем Shevanik S9905T
+880;Смартфон Apple iPhone 16 128GB (розовый);1;1;2380.0;Y;True;Смартфон Apple iPhone 16 128GB (розовый)
+881;Стиральная машина с фронтальной загрузкой Bosch WGE03209PL;1;1;1680.0;u;False;Стиральная машина с фронтальной загрузкой Bosch WGE03209PL
+882;Модуль Ippon 1180662 Dry Contacts card Innova RT33;1;1;253.55;L;True;Модуль Ippon 1180662 Dry Contacts card Innova RT33
+883;Casio Collection MTP-VD01D-1E2;1;1;151.0;Y;True;Casio Collection MTP-VD01D-1E2
+884;Серебряное кольцо с фианитом;30;12;61.0;Y;True;Серебряное кольцо с фианитом
+885;Процессор AMD Ryzen 9 3900X;1;1;768.18;Y;True;Процессор  AMD Ryzen 9 3900X
+886;E0250 Аккумуляторная дрель-шуруповерт Profipower MKBL-18BM;1;1;335.0;Y;True;E0250 Аккумуляторная дрель-шуруповерт Profipower MKBL-18BM
+887;Футорка Valfex НР 1″ — ВР 3/4″ (180/10);0;;;;;
+888;Ручки для раздвижных дверей Punto - Soft LINE;4;4;25.0;Y;True;Ручки для раздвижных дверей Punto - Soft LINE SL-010 AB
+889;Диван-кровать Cтелла прямой 195 см коричневый;0;;;;;
+890;Casio PRW-B1000-1E;1;1;1741.0;Y;True;Casio PRW-B1000-1E
+891;Бумага для записей (блок для заметок) 85мм*85мм*90мм ЭКО;0;;;;;
+892;"Детский конструктор ""Классик"" ""Город. Пожарная часть-1.6"" (187 элементов)";1;1;29.4;Y;True;"Детский конструктор ""Классик"" ""Город. Пожарная часть-1.6"" (187 элементов) (в коробке) арт. 81926 аналог LEGO (ЛЕГО)"
+893;Акриловая ванна Asten Readle Weber AR0420-15070 (150x70);1;1;429.0;Y;True;Акриловая ванна Asten Readle Weber AR0420-15070 (150x70)
+894;ТОНОМЕТР OMRON M1 Basic (HEM-7121-J-AF);1;1;114.0;Y;True;ТОНОМЕТР OMRON M1 Basic (HEM-7121-J-AF)
+895;Вертикальный беспроводной моющий пылесос Kitfort KT-5232;2;1;120.0;u;False;Вертикальный беспроводной моющий пылесос Kitfort KT-5232
+896;Блендер стационарный DEXP SB-1800A;1;1;90.0;Y;True;Блендер стационарный DEXP SB-1800A
+897;Процессор AMD Ryzen 7 5700X;1;1;561.4;Y;True;Процессор AMD Ryzen 7 5700X
+898;Robux Roblox на Xbox Series X/S;1;1;65.0;Y;True;Robux Roblox на Xbox Series X/S
+899;Наручные часы Casio / BMS-500D-1ADF;0;;;;;
+900;Кровать «Мия» (сп. место 160х200см);0;;;;;
+901;Монитор Samsung Essential S3 LS27F320GAIXCI;0;;;;;
+902;Сверло центровочное MAYKESTAG HSS DIN 333, форма A;11;1;14.85;Y;True;Сверло центровочное MAYKESTAG HSS  DIN 333, форма A, d 1,60 мм
+903;Холодильник Bosch Serie 4 KIN86VFE0;1;1;4645.0;Y;True;Холодильник Bosch Serie 4 KIN86VFE0
+904;"Настольная карточная игра ""Мафия. Вся семья в сборе""";1;1;7.0;Y;True;"Настольная карточная игра ""Мафия. Вся семья в сборе"" арт. BT2310608(0134R-14)"
+905;6537/8C MODERNI LN23 112 золотой Люстра потолочная G9;1;1;807.0;Y;True;6537/8C MODERNI LN23 112 золотой Люстра потолочная G9 8*25W 220V GEORGIA
+906;Компактная игра в дорогу Бархатные Раскраски (Арт. ВВ2182);1;1;13.5;Y;True;Компактная игра в дорогу Бархатные Раскраски (Арт. ВВ2182)
+907;Дрель-шуруповерт TOTAL TDLI122061;1;1;109.65;Y;True;Дрель-шуруповерт TOTAL TDLI122061
+908;Детская коляска Pituso Mayla Plus 2 в 1;1;1;1291.0;Y;True;Детская коляска Pituso Mayla Plus 2 в 1
+909;Книга канцелярская А4, 96л, клетка, твердый переплет, офсет;5;5;10.68;Y;True;"Книга канцелярская ""Office book"" А4, 96л, клетка, твердый переплет, офсет (цветной блок), арт.11с123.1"
+910;БУ процессор AMD Ryzen 5 5600G (Socket AM4);0;;;;;
+911;Картридж Hi-Black (HB-CB435A/ CB436A/ CE285A) для HP LJ;1;1;25.0;Y;True;Картридж Hi-Black (HB-CB435A/ CB436A/ CE285A) для HP LJ P1005/ P1505/ M1120/ Canon725, Унив, 2K
+912;Игровой ноутбук Lenovo LOQ;0;;;;;
+913;Ламинат Kastamonu Floorpan Amber Дуб Неман (FP1106);1;1;39.5;Y;True;Ламинат Kastamonu Floorpan Amber Дуб Неман (FP1106)
+914;Смартфон Samsung Galaxy S26;8;8;3199.0;Y;True;Смартфон Samsung Galaxy S26 12GB/256GB (голубой)
+915;Камера Xiaomi Smart Camera C302;1;1;139.0;Y;True;Камера Xiaomi Smart Camera C302
+916;Смартфон Apple iPhone 16 128GB (белый);1;1;2834.0;Y;True;Смартфон Apple iPhone 16 128GB (белый)
+917;Samsung Galaxy S26 FE;3;2;1652.8;Y;True;Samsung Galaxy S26 FE SM-S741B 8/128GB
+918;Вытяжка AKPO Classic 50;3;1;409.2;Y;True;Вытяжка AKPO Classic 50 WK-4 ECO (белая) white
+919;SAMSUNG Смартфон Samsung Galaxy;20;20;429.0;Y;True;SAMSUNG Смартфон Samsung Galaxy A07 SM-A075 4GB/128GB (лаванда)
+920;Приточно-вытяжная установка Mitsubishi Electric;1;1;6672.6;Y;True;Приточно-вытяжная установка Mitsubishi Electric Lossnay LGH-15RVX-E
+921;Смартфон Apple iPhone 18;0;;;;;
+922;Детский игровой конструктор Lego;7;3;65.0;Y;True;"Детский игровой конструктор Lego Minecraft \ Лего Майнкрафт ""Приключение на болоте"" 21251"
+923;Компьютер на базе AMD;20;13;2205.0;Y;True;Компьютер на базе AMD Ryzen 3 3200G и GeForce GTX 1650 4Gb
+924;Стол журнальный FLIP, орех/черный;1;1;221.4;Y;True;Стол журнальный FLIP, орех/черный, d 400*420
+925;Евроограждение 3d забор (1,73;0;;;;;
+926;Телефон Apple iPhone 17;5;14;3338.23;Y;True;Телефон Apple iPhone 17 256GB (голубой)
+927;Bambu lab PLA Silk+;2;2;60.0;Y;True;Bambu lab PLA Silk+ 1.75 мм 1кг., конфетно-красный (Candy red) — 13205
+928;Компьютер SkySystems модель Sky-A;2;7;531.6;j;False;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/250W
+929;Матрас анатомический PurEnergy Support;1;1;468.0;Y;True;Матрас анатомический PurEnergy Support 80x200
+930;Гитара электроакустическая Cort AD810E-OP;1;1;706.0;Y;True;Гитара электроакустическая Cort AD810E-OP
+931;Люлька Cybex Cot S;13;3;496.8;Y;True;Люлька Cybex Cot S Lava Grey
+932;Кофемашина Jura Impressa S9;0;;;;;
+933;Кровать «Монако» с подъемным;4;4;479.0;Y;True;Кровать «Монако» с подъемным механизмом (1200)
+934;Процессор AMD Ryzen 5;13;5;374.0;Y;True;Процессор AMD Ryzen 5 5500
+935;Asus ROG Strix G16;6;2;6190.0;Y;True;Asus ROG Strix G16 2025 G614PH-RV044
+936;Диван угловой Бристоль 261-169см;0;;;;;
+937;Sony PlayStation 5 DualSense;2;1;359.0;A;True;Sony PlayStation 5 DualSense White
+938;Увлажняющие перчатки маска для;3;1;16.8;Y;True;Увлажняющие перчатки маска для рук RolanJona, 1 пара
+939;Игровая приставка Sony Playstation;5;2;2799.0;Y;True;Игровая приставка Sony Playstation 5
+940;Cybex Gazelle S Cot;1;1;750.0;Y;True;Cybex Gazelle S Cot люлька для коляски Gazelle S
+941;KEF Ci130.2CS;1;1;657.0;Y;True;KEF Ci130.2CS
+942;Игровой ноутбук ASUS TUF;2;1;3392.0;Y;True;Игровой ноутбук ASUS TUF Gaming F16 FX607VJR-C515W
+943;Lenovo IdeaPad 520-15IKB;1;1;900.0;Y;True;Lenovo IdeaPad 520-15IKB
+944;BM 40 Тонометр плечевой;2;2;162.17;Y;True;BM 40 Тонометр плечевой
+945;Bosch WLF 16261;1;1;480.0;u;False;Bosch WLF 16261
+946;Диван-кровать Клик-кляк 8 ДК;18;4;991.0;Y;True;Диван-кровать Клик-кляк 8 ДК Регина-45.1 Боска 19 Темно-серый
+947;Портландцемент М500 Д20 25;0;;;;;
+948;Ламинат Tarkett Дуб светлый;2;1;42.99;Y;True;Ламинат Tarkett Дуб светлый (054464003)
+949;Apple iPhone Air 256GB;1;1;2890.0;Y;True;Apple iPhone Air 256GB небесно-голубой eSIM
+950;Focal Access 130 AC;1;1;395.0;Y;True;Focal Access 130 AC
+951;Замена дисплейного модуля iPhone;31;9;50.0;V;True;Замена дисплейного модуля iPhone 4
+952;Xiaomi Портативная колонка Speaker;4;2;35.0;Y;True;Xiaomi Портативная колонка Speaker Mini XMYX02YM, золотистый
+953;кольцо артикул: С930400226773;0;;;;;
+954;English Vocabulary. Тетрадь-словарь по;2;2;4.5;Y;True;English Vocabulary. Тетрадь-словарь по английскому язык... (2022)
+955;Степлер Berlingo, скобы №24/6-26/6;6;1;15.88;E;True;Степлер Berlingo , скоб ы № 24 / 6-26 /6, 30 л., 120 мм, черный
+956;Кожный клей медицинский хирургический;1;1;130.0;Y;True;Кожный клей медицинский хирургический Dermabond (объём 0,5 мл)
+957;Тонометр автоматический PIC Solution;1;1;146.0;Y;True;Тонометр автоматический PIC Solution liteRAPID
+958;Розетка переносная 213 2Р+РЕ;1;1;10.21;Y;True;Розетка переносная 213 2Р+РЕ 16А 220В IP44 EKF
+959;Александр Сергеевич Пушкин. Биография;3;3;13.78;Y;True;Александр Сергеевич Пушкин: биография писателя
+960;Акустическая гитара Joie J-38AC;2;1;157.5;Y;True;Акустическая гитара Joie J-38AC (SB)
+961;Моющий пылесос BORK V810;0;;;;;
+962;Межкомнатная дверь Antique Luxe;6;3;701.9;Y;True;Межкомнатная дверь Antique Luxe 1 ДГ Белая эмаль
+963;Фотоаппарат Canon EOS 2000D;1;1;1243.0;k;False;Фотоаппарат Canon EOS 2000D Kit 18-55mm III
+964;Кукла модельная Demi Star;25;8;10.8;Y;True;Кукла модельная Demi Star Fashion show
+965;Автоматический тонометр для измерения;19;14;68.02;Y;True;Автоматический тонометр на плечо для измерения артериального давления sertsa®/СЭРЦА Стандарт Оптыма (DBP-1209)
+966;Sony PlayStation Portal (Black);1;1;949.0;Y;True;Sony PlayStation Portal (Black) (PS5)
+967;Фотоаппарат беззеркальный Sony Alpha;14;2;1963.99;Y;True;Фотоаппарат беззеркальный Sony Alpha A6400 Body (ILCE-6400) Черный
+968;Fotokvant TF-334 (адаптер 1/4;1;1;65.0;A;True;Fotokvant TF-334 (адаптер 1/4 – горячий башмак Sony на Canon/Nikon )
+969;Газовая плита ПГ 6100-03;4;1;1164.78;Y;True;Газовая плита ПГ 6100-03
+970;PlayStation 5 Pro c;1;1;6189.0;k;False;PlayStation 5 Pro c дисководом + EA Sports FC 27 (PS5)
+971;Кольцо с бриллиантами;39;35;1069.99;Y;True;Кольцо с Бриллиантами 15 БрКр 0.115 2/2А, вес 0,91гр.
+972;Адаптер Milwaukee 4932430465;1;1;51.0;Y;True;Адаптер Milwaukee 4932430465
+973;Акустическая гитара Yamaha FG720SL;1;1;1853.0;Y;True;Акустическая гитара Yamaha FG720SL
+974;Yamaha TF3;0;;;;;
+975;Процессор AMD Ryzen 3;12;1;157.0;Y;True;Процессор AMD Ryzen 3 3200G
+976;Микроволновая печь встраиваемая Bosch;15;14;849.0;Y;True;Микроволновая печь встраиваемая Bosch BEL623MX3
+977;Встраиваемая посудомоечная машина Bosch;0;;;;;
+978;"6.7"" Смартфон Samsung Galaxy";20;1;554.9;Y;True;"6.7"" Смартфон Samsung Galaxy A08 64 ГБ зеленый"
+979;Футболка KLTR «KINDNESS» черная;1;1;150.0;Y;True;Футболка KLTR «KINDNESS» черная
+980;Кровать ГМ 6581-1;1;1;1302.84;Y;True;Кровать ГМ 6581-1
+981;Холодильник Atlant ХМ 4421-069;1;1;2212.0;p;False;Холодильник Atlant ХМ 4421-069 ND
+982;ПЭВМ-303784/Ryzen 5 5600X/16GB/SSD-1000GB/RTX-5050 8GB;0;;;;;
+983;Легендарный Манчкин;1;1;54.0;Y;True;Легендарный Манчкин
+984;BOSCH Круг отрезной SfM;3;3;4.55;L;True;BOSCH Круг отрезной SfM 125-25-2223 по металлу 2608603166 (2608603166)
+985;Адаптер Viltrox EF-NEX IV;0;;;;;
+986;Керамическая плитка Керамин Морена;2;1;20.45;Y;True;Керамическая плитка Керамин Морена 7Д 600х300
+987;Объектив Canon RF 20mm;3;3;1899.0;g;False;Объектив Tamron 11-20mm F/2.8 Di III-A RXD Canon RF (B060R)
+988;Дракончик - логическая игра;1;1;6.5;Y;True;Дракончик - логическая игра Деревянный город Л055-ANT
+989;Процессор AMD Ryzen 7;0;;;;;
+990;Кресло-кровать АККОРД;1;1;1400.0;Y;True;Кресло-кровать АККОРД
+991;Цифровое пианино Yamaha Arius;7;6;5145.0;Y;True;Цифровое пианино Yamaha Arius YDP-144WH
+992;Процессор AMD Ryzen 9;0;;;;;
+993;Ламинат Tulesna Selene Parquet;8;7;130.2;Y;True;Ламинат Tulesna Selene Parquet 12 Басеги LF504-26
+994;Люстра на штанге Cloyd;24;9;1813.69;Y;True;Люстра на штанге Cloyd Karass 10138
+995;Бланк А4 с гос.символикой;2;1;0.42;Y;True;Бланк А4 с гос.символикой Почетная грамота, бумага мелованная 200 г/м.кв.
+996;Ламинат Ideal Look Дуб;6;3;38.2;Y;True;Ламинат Ideal Look Дуб Файн ID11
+997;Часы Casual - 71650548;1;1;509.0;Y;True;Часы Casual - 71650548
+998;Ламинат Tarkett ANGLETERRE Белгравия;1;1;49.9;Y;True;Ламинат Tarkett ANGLETERRE Белгравия
+999;Диван Ганновер 2 угловой;3;2;2847.0;Y;True;Диван Ганновер 2 угловой 282 см — Belkraft Grand 11 Dove
+1000;Процессор Ryzen 5 5600;1;1;461.0;Y;True;Процессор Ryzen 5 5600
+1001;Газовая плита GEFEST ПГ;10;2;698.0;Y;True;Газовая плита GEFEST ПГ 1200 С7 К38
+1002;Коробка с карандашами: тексты;1;1;130.0;Y;True;Коробка с карандашами: тексты, рисунки, дизайн
+1003;Наушники Yamaha TW-E7B Black;1;1;1024.0;Y;True;Наушники Yamaha TW-E7B Black
+1004;Tomb Raider I-III Remastered;2;1;99.0;Y;True;Tomb Raider I-III Remastered (PS4)
+1005;Степлер Kangaro HS-J10 (20;1;1;9.3;Y;True;Степлер Kangaro HS-J10 (20 листов)
+1006;Бра настенное Axel Loft;0;;;;;
+1007;Диван-кровать Тойво Malmo 72;1;1;1442.0;Y;True;Диван-кровать Тойво Malmo 72 (mint)
+1008;Посудомоечная машина Bosch SMS25AI05E;1;1;2026.35;Y;True;Посудомоечная машина Bosch SMS25AI05E
+1009;Тонометр механический Microlife AG1-30;1;1;76.0;Y;True;Тонометр механический Microlife AG1-30
+1010;Галоингалятор сухой солевой аэрозольтерапии;1;1;2760.0;Y;True;Галоингалятор сухой солевой аэрозольтерапии индивидуальный настольный Гиса-01
+1011;Беспружинный матрас Action Classic;6;6;882.0;Y;True;Беспружинный матрас Action Classic 90 x 200
+1012;Кровать с под. мех.;1;1;737.0;Y;True;Кровать с под. мех. 0.9 м КР-001 Палермо-3 Юниор - Ясень шимо светлый /Белый глянец (МК Стиль)
+1013;Экомебель тахта Алиса 4;0;;;;;
+1014;Apple iPhone 17 Pro;9;16;3700.0;Y;True;Apple iPhone 17 Pro 256Gb Cosmic Orange
+1015;Электронный термометр PROLIFE PDT500;0;;;;;
+1016;Миксеры Bosch MFQ 3010;1;1;154.35;Y;True;Миксеры Bosch MFQ 3010
+1017;Шкаф 2-х дверный модульная;2;2;764.0;Y;True;Шкаф 2-х дверный МОДУЛЬНАЯ СИСТЕМА ЙОРК белый жемчуг/белый глянец
+1018;Apple iPhone Duo 1TB;0;;;;;
+1019;Apple iPhone 14 Pro;0;;;;;
+1020;Смартфон Xiaomi Redmi Note;0;;;;;
+1021;Дрель-шуруповерт Makita DDF482Z (без;1;1;339.0;Y;True;Дрель-шуруповерт Makita DDF482Z (без АКБ)
+1022;Кровать Лоренцо ММ-438-02/18М;0;;;;;
+1023;Смартфон Apple iPhone 17;5;4;3499.0;Y;True;Смартфон Apple iPhone 17 256GB чёрный
+1024;Кукла Hasbro Baby Alive;3;2;99.9;Y;True;Кукла Hasbro Baby Alive C0963 Малышка хочет есть
+1025;Видеокарта Asus RTX 5070Ti;4;4;4748.74;Y;True;Видеокарта Asus RTX 5070Ti TUF Gaming BTF White OC Edition (TUF-RTX5070TI-O16G-BTF-WHITE)
+1026;KERASYS ADVANCED KERATIN BOND;2;3;41.47;Y;True;KERASYS ADVANCED KERATIN BOND Бальзам для волос Сила и объем, 600 мл
+1027;Монополия: Рик и Морти;1;1;145.0;Y;True;Монополия: Рик и Морти
+1028;Сменные насадки Xiaomi MiJia;1;1;49.0;L;True;Сменные насадки Xiaomi MiJia Sonic Electric Toothbrush T700 MBS304 (2шт)
+1029;Масло Yamaha ROTOR Oil;2;2;36.96;m;False;Масло  Yamaha ROTOR SPINDLE OIL
+1030;Скрипка Yamaha V3SKA 3/4;1;1;1372.37;Y;True;Скрипка Yamaha V3SKA 3/4
+1031;Лазерный станок Bambu Lab;1;1;12530.0;Y;True;Лазерный станок Bambu Lab R1
+1032;Гитара классическая R65S Kremona;1;1;1374.0;Y;True;Гитара классическая R65S Kremona
+1033;Гитара акустическая Yamaha F310;1;1;638.34;Y;True;Гитара акустическая Yamaha F310 NT
+1034;Wi-Fi система ASUS ZenWiFi;3;3;2238.59;Y;True;Wi-Fi система ASUS ZenWiFi Pro ET12 2 Pack
+1035;Yamaha MG10XU Микшерный пульт;0;;;;;
+1036;Акустическая гитара Yamaha FS-820;3;3;1330.98;Y;True;Акустическая гитара Yamaha FS-820 Ruby Red
+1037;Кровать 900 3я Сноули;1;1;385.0;Y;True;Кровать 900 3я Сноули ИВ-121.17
+1038;iPhone Air;0;;;;;
+1039;God of War (Хиты;3;4;49.99;Y;True;God of War (Хиты PlayStation) [PS4, Русские субтитры]
+1040;Электрический чайник Bosch TWK8611P;1;1;275.69;Y;True;Электрический чайник Bosch TWK8611P
+1041;Смартфон Apple iPhone 16;7;4;2898.0;Y;True;Смартфон Apple iPhone 16 128GB чёрный
+1042;Степлер №24 25л. Nowa-35/S-Pink;1;1;13.54;Y;True;Степлер №24 25л. Nowa-35/S-Pink Kangaro розовый
+1043;Накладка LOCKSTYLE ET R;2;1;26.0;Y;True;Накладка LOCKSTYLE ET R цвет BBN (графит)
+1044;Телефон Samsung Galaxy A57;10;8;1306.87;Y;True;Телефон Samsung Galaxy A57 SM-A576B 8GB/128GB (серый)
+1045;Краска FLAGMAN 38 обои;4;4;13.07;Y;True;Краска FLAGMAN 38 обои, стены, потолок (ВД-АК-2038) белая матовая 1л (1,4 кг)
+1046;"Ручка-роллер ""Think""";1;1;3.83;Y;True;"Ручка-роллер ""Think"", 0.5 мм, синий, стерж. синий"
+1047;"Степлер скобозабивной Miles ""M53110/T""";1;1;29.54;Y;True;"Степлер скобозабивной Miles ""M53110/T"""
+1048;Монитор Samsung ViewFinity S7;2;1;838.0;Y;True;Монитор Samsung ViewFinity S7 LS27D700EAIXCI
+1049;А. С. Пушкин. Стихи;2;2;11.55;t;False;А. С. Пушкин. Сказки. Стихи
+1050;Thomann Cover Yamaha MG10XU;1;1;75.0;A;True;Thomann Cover Yamaha MG10XU
+1051;Степлер KANEX NR-10, цвета;1;1;3.86;Y;True;Степлер KANEX NR-10, цвета ассорти, скоба №10
+1052;Угловой диван «Адалон 1»;1;1;5161.0;Y;True;Угловой диван «Адалон 1» (2ML/R.8MR/L), 19 группа, тик-так
+1053;Кольцо переходное Veber T2;1;1;15.8;A;True;Кольцо переходное Veber T2 на Canon EOS
+1054;Lenovo A3300. Тач скрин;1;1;54.56;L;True;"Lenovo A3300. Тач скрин 7"", Black   AP070207 207011100025 A2"
+1055;Ручки шариковые STAEDTLER ball;3;4;1.22;Y;True;Ручки шариковые STAEDTLER ball 432 F
+1056;Yamaha C-40M;1;1;549.0;Y;True;Yamaha C-40M
+1057;Саундбар Samsung HW-B650F;1;1;825.73;Y;True;Саундбар Samsung HW-B650F
+1058;Вертикальный беспроводной моющий пылесос;6;1;120.0;u;False;Вертикальный беспроводной моющий пылесос Kitfort KT-5232
+1059;Фильтр песочный Aquaviva HS1050;1;1;18674.0;Y;True;Фильтр песочный Aquaviva HS1050 (43 м³/ч, 2,5 бар, 1,2м засыпка)
+1060;Компьютер AMD Ryzen 5;29;1;2295.0;Y;True;Компьютер AMD Ryzen 5 5600G ( 1N2037 )
+1061;Усилитель интегрированный Yamaha A-S3200;1;1;20350.0;Y;True;Усилитель интегрированный Yamaha A-S3200 Black
+1062;Межкомнатная дверь Исток Дорс;24;12;277.92;Y;True;Межкомнатная дверь Исток Дорс Некст 01
+1063;Смеситель для кухни Ledeme;24;1;24.12;Y;True;Смеситель для кухни Ledeme L4295
+1064;Смеситель для умывальника Raglo;5;2;250.0;Y;True;Смеситель для умывальника Raglo R20.10.03, золотой сатин
+1065;Компьютер игровой RAMBY Storm;42;25;5193.12;Y;True;Компьютер игровой RAMBY Storm на базе процессора AMD Ryzen 5 7500F
+1066;Пильный диск по алюминию;8;1;157.25;L;True;Пильный диск по алюминию Milwaukee CSB P Alu 160 x 20 x 2.2 x 52TF для циркулярной пилы - 4932471292
+1067;Мини-ПК Ninkear M6 (AMD;0;;;;;
+1068;Кабель ШГЭС-2, 2 жилы;1;1;1.2;Y;True;Кабель ШГЭС-2, 2 жилы, плоский, чёрный, PROCONNECT
+1069;Стиральная машина Bosch Serie;2;1;2342.53;Y;True;Стиральная машина Bosch Serie 2 WLZ24210ME загр.фронтальная макс.:8кг (англ. панель)
+1070;"Кольцо ""Сердце"" с сапфиром";1;1;4167.0;Y;True;"Кольцо ""Сердце"" с сапфиром и бриллиантами из белого золота 585 пробы"
+1071;Телефон Apple iPhone 18;0;;;;;
+1072;Xiaomi 4K Monitor A27U;1;1;834.0;Y;True;Xiaomi 4K Monitor A27U Type-C P27UCB-RA
+1073;DDR IV 32Gb KiTof2;2;1;1206.3;H;True;DDR IV 32Gb KiTof2 PC-32000 4000MHz G.Skill Ripjaws V (F4-4000C18D-32GVK) CL18
+1074;Комплект инсталляции GROHE Rapid;0;;;;;

@@ -1,0 +1,36 @@
+﻿q_id;query;before_id;before_title;candidate_id;candidate_title;candidate_price;review;after_id;after_title;after_price;aligned;old_eligibility;shop
+1;Lenovo;16;Системный блок Lenovo;18;Lenovo G585;490.0;Lenovo G585 с моделью вместо безымянного системного блока;18;Lenovo G585;490.0;True;True;byki
+9;playstation;14;Игровая приставка Sony PlayStation 5 Slim Digital Edition (2025) (Fortnite Flowering Chaos);17;Игровая приставка Sony PlayStation 5 Slim Digital Edition;2299.0;Консоль без добавленной игры;17;Игровая приставка Sony PlayStation 5 Slim Digital Edition;2299.0;True;True;gamepark
+13;котята;5;Взрывные котята 18+;4;Взрывные котята;35.9;Базовая игра без ограничения 18+;4;Взрывные котята;35.9;True;True;znaemigraem
+25;yamaha;100;Ключ Yamaha DK15;74;Блок-флейта Yamaha YRS-20GP;28.98;Самостоятельный инструмент вместо ключа;74;Блок-флейта Yamaha YRS-20GP;28.98;True;True;musicmarket
+27;Electronics;3;Chord Electronics Huei;;;;Отдельное слово из названия Chord Electronics;;;;True;;
+55;canon;113;Canon UV 58mm;64;Объектив Canon EF-S 18-55mm f/3.5-5.6 IS II;393.99;Объектив Canon вместо защитного фильтра;64;Объектив Canon EF-S 18-55mm f/3.5-5.6 IS II;393.99;True;True;fotomagazin
+63;sony;3;EOS/Sony Nex Yongnuo с поддержкой автофокуса;15;Карта памяти Sony 64GB SF-M Tough UHS-II SDXC (SF-M64T);379.9;Карта Sony вместо стороннего изделия для Sony;15;Карта памяти Sony 64GB SF-M Tough UHS-II SDXC (SF-M64T);379.9;True;True;interfoto
+71;монополия;4;Монополия: Рик и Морти;1;Hasbro Монополия классическая новая G0009R101;178.0;Классическая Монополия;1;Hasbro Монополия классическая новая G0009R101;178.0;True;True;igromaster
+73;игра;8;Собирай пазл - игра-купоны ЛАС ИГРАС 7153615;49;"Настольная карточная игра ""Uno Dos"" арт.BT2304443";5.0;Самостоятельная игра вместо купонов;49;"Настольная карточная игра ""Uno Dos"" арт.BT2304443";5.0;True;True;vovka
+82;Коробка;2;Больше, чем коробка. О безграничном потенциале ограниченного пространства;;;;Название книги, не упаковка;;;;True;;
+96;Yamaha;16;Decksaver Yamaha SEQTRAK;17;Акустическое пианино Yamaha b1 SC3 PEC;32890.0;Пианино вместо чехла или блока питания. В живом каталоге дешевле гитара;1;Yamaha PA-300 C;390.0;False;False;musicshop
+99;"Lenovo A5000. Тач скрин 7"", Black";1;"Lenovo A5000. Тач скрин 7"", Black";;;;Семидюймовый сенсор для планшета. Уточнить модификацию A5000 до назначения лидером;1;"Lenovo A5000. Тач скрин 7"", Black";54.56;False;False;nbparts
+100;Xiaomi;10;Xiaomi MiiiW Wireless Office Mouse (белый);15;Xiaomi Redmi Buds 4 (белый, китайская версия);54.0;Redmi вместо товара MiiiW;10;Xiaomi MiiiW Wireless Office Mouse (белый);19.0;False;False;netbox
+104;bestway;3;Лестница Bestway 58395/58336/58097 (4 ступ.);2;Детский надувной бассейн Bestway 57241 (152x38);1564.0;Бассейн вместо лестницы;2;Детский надувной бассейн Bestway 57241 (152x38);1564.0;True;True;poolstore
+108;sigma;5;SIGMA BP-41;12;Sigma 10-20mm F4-5.6 EX DC HSM;1060.0;Объектив вместо батареи. В магазине назначение из описания;5;SIGMA BP-41;120.0;False;False;sigmafoto
+151;Гарри Поттер;37;HarPotГП\Блокнот. Гарри Поттер. Коллекци;42;Гарри Поттер. Тайная комната;28.23;Самостоятельный том, не справочник по миру;42;Гарри Поттер. Тайная комната;28.23;True;True;belkniga
+173;shure;26;SHURE WA371;3;SHURE SV100-A;157.0;Микрофон вместо держателя, раздел аксессуаров виден в живой ссылке;26;SHURE WA371;66.35;False;False;globalsound
+199;Roland;13;Roland PSD-230 EU;;;;Блоки питания и расширенные наборы;13;Roland PSD-230 EU;225.0;False;False;musicshop
+216;книга;10;Книга учета 7БЦ, А4, 96 л. газетка, линейка, арт. КУ-412;;;;Бухгалтерские книги не относятся к литературе;;;;True;;
+223;longines;10;Longines Conquest;;;;У часов нет референса в снимке. В текущей выдаче извлекается из URL;10;Longines Conquest;3480.0;False;False;swisstime
+226;Apple iPhone 16;1;Apple iPhone 16;;;;Смартфон без ёмкости в исторической выдаче;;;;True;;
+228;Ariston;5;Регулятор температуры в водонагреватель ARISTON TAS 15А 990112;;;;Запчасть для техники, производитель детали не установлен;;;;True;;
+268;Компьютер SkySystems модель;7;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/250W;8;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/DDR4 4Gb/SSD 120GB/250W;741.6;Полная конфигурация с накопителем;8;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/DDR4 4Gb/SSD 120GB/250W;741.6;True;True;amd
+276;Диван Сити Комбо-2;1;Диван Сити Комбо-2 вар 140L(R).4.100R(L);;;;Сторона и исполнение не подтверждены;;;;True;;
+368;Дрель-шуруповерт Wortex DR;2;Дрель-шуруповерт WORTEX LX DR 1023-1 в коробке;1;Дрель-шуруповерт Wortex DR 1023 D DR1023D0029;139.3;Серия DR без дополнительного индекса LX;1;Дрель-шуруповерт Wortex DR 1023 D DR1023D0029;139.3;True;True;megaliner
+392;Угловой диван «Куби;1;Угловой диван «Куби А» (2ML.6MR) - Только онлайн, 18 группа, тик-так;2;Угловой диван «Куби» (2ML.6MR), 18 группа, тик-так;4551.0;Совпадает название коллекции без дополнительной буквы;2;Угловой диван «Куби» (2ML.6MR), 18 группа, тик-так;4551.0;True;True;pinskdrev
+393;Степлер скобозабивной Deli;1;"Степлер скобозабивной Deli ""EDL238104"", 3-в-1 + скоба, желтый";;;;Степлер со скобами в комплекте;;;;True;;
+400;Lenovo A5000. Тач;1;"Lenovo A5000. Тач скрин 7"", Black";;;;Семидюймовый сенсор для планшета. Уточнить модификацию A5000 до назначения лидером;1;"Lenovo A5000. Тач скрин 7"", Black";54.56;False;False;nbparts
+492;Компьютер SkySystems модель Sky-A, AMD;7;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/250W;8;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/DDR4 4Gb/SSD 120GB/250W;741.6;Полная конфигурация с накопителем;8;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/DDR4 4Gb/SSD 120GB/250W;741.6;True;True;amd
+645;Apple iPhone 18 Pro;1;Apple iPhone 18 Pro;;;;Смартфон без ёмкости в исторической выдаче;;;;True;;
+868;iPhone 17 PRO MAX;1;iPhone 17 PRO MAX;;;;Смартфон без ёмкости в исторической выдаче;;;;True;;
+928;Компьютер SkySystems модель Sky-A;7;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/250W;8;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/DDR4 4Gb/SSD 120GB/250W;741.6;Полная конфигурация с накопителем;8;Компьютер SkySystems модель Sky-A, AMD Athlon 300GE/A520M/DDR4 4Gb/SSD 120GB/250W;741.6;True;True;amd
+981;Холодильник Atlant ХМ 4421-069;1;Холодильник Atlant ХМ 4421-069 ND;;;;Дополнительный индекс ND;;;;True;;
+1029;Масло Yamaha ROTOR Oil;2;Масло  Yamaha ROTOR SPINDLE OIL;1;Масло  Yamaha ROTOR Oil 40 ml;38.82;Масло для ротора, не шпинделя;1;Масло  Yamaha ROTOR Oil 40 ml;38.82;True;True;muz
+1049;А. С. Пушкин. Стихи;2;А. С. Пушкин. Сказки. Стихи;;;;Смешанный сборник со сказками;;;;True;;

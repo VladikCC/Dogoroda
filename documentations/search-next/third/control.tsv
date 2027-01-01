@@ -1,0 +1,501 @@
+query	title	expected
+Шуруповерт Patriot BR201	Шуруповерт Patriot BR201	1
+Шуруповерт Patriot BR201	Шуруповерт Patriot BR202	0
+Patriot BR201	Шуруповерт Patriot BR201	1
+Patriot BR201	Аккумулятор для Patriot BR201	0
+Шуруповерт BR201	Шуруповерт Patriot BR201	1
+Шуруповерт BR201	Ремонт Шуруповерт Patriot BR201	0
+BR201 Patriot	Шуруповерт Patriot BR201	1
+BR201 Patriot	Patriot BR202 Шуруповерт	0
+BR201 Шуруповерт	Шуруповерт Patriot BR201	1
+BR201 Шуруповерт	Шуруповерт Patriot BR202 в комплекте	0
+Дрель Einhell TCID650	Дрель Einhell TCID650	1
+Дрель Einhell TCID650	Дрель Einhell TCID720	0
+Einhell TCID650	Дрель Einhell TCID650	1
+Einhell TCID650	Патрон для Einhell TCID650	0
+Дрель TCID650	Дрель Einhell TCID650	1
+Дрель TCID650	Ремонт Дрель Einhell TCID650	0
+TCID650 Einhell	Дрель Einhell TCID650	1
+TCID650 Einhell	Einhell TCID720 Дрель	0
+TCID650 Дрель	Дрель Einhell TCID650	1
+TCID650 Дрель	Дрель Einhell TCID720 в комплекте	0
+Фен BaByliss D572DE	Фен BaByliss D572DE	1
+Фен BaByliss D572DE	Фен BaByliss D570DE	0
+BaByliss D572DE	Фен BaByliss D572DE	1
+BaByliss D572DE	Диффузор для BaByliss D572DE	0
+Фен D572DE	Фен BaByliss D572DE	1
+Фен D572DE	Ремонт Фен BaByliss D572DE	0
+D572DE BaByliss	Фен BaByliss D572DE	1
+D572DE BaByliss	BaByliss D570DE Фен	0
+D572DE Фен	Фен BaByliss D572DE	1
+D572DE Фен	Фен BaByliss D570DE в комплекте	0
+Утюг Tefal FV9845	Утюг Tefal FV9845	1
+Утюг Tefal FV9845	Утюг Tefal FV9844	0
+Tefal FV9845	Утюг Tefal FV9845	1
+Tefal FV9845	Подошва для Tefal FV9845	0
+Утюг FV9845	Утюг Tefal FV9845	1
+Утюг FV9845	Ремонт Утюг Tefal FV9845	0
+FV9845 Tefal	Утюг Tefal FV9845	1
+FV9845 Tefal	Tefal FV9844 Утюг	0
+FV9845 Утюг	Утюг Tefal FV9845	1
+FV9845 Утюг	Утюг Tefal FV9844 в комплекте	0
+Холодильник Beko RDSA240	Холодильник Beko RDSA240	1
+Холодильник Beko RDSA240	Холодильник Beko RDSA280	0
+Beko RDSA240	Холодильник Beko RDSA240	1
+Beko RDSA240	Уплотнитель для Beko RDSA240	0
+Холодильник RDSA240	Холодильник Beko RDSA240	1
+Холодильник RDSA240	Ремонт Холодильник Beko RDSA240	0
+RDSA240 Beko	Холодильник Beko RDSA240	1
+RDSA240 Beko	Beko RDSA280 Холодильник	0
+RDSA240 Холодильник	Холодильник Beko RDSA240	1
+RDSA240 Холодильник	Холодильник Beko RDSA280 в комплекте	0
+Телевизор Toshiba 43C350	Телевизор Toshiba 43C350	1
+Телевизор Toshiba 43C350	Телевизор Toshiba 50C350	0
+Toshiba 43C350	Телевизор Toshiba 43C350	1
+Toshiba 43C350	Пульт для Toshiba 43C350	0
+Телевизор 43C350	Телевизор Toshiba 43C350	1
+Телевизор 43C350	Ремонт Телевизор Toshiba 43C350	0
+43C350 Toshiba	Телевизор Toshiba 43C350	1
+43C350 Toshiba	Toshiba 50C350 Телевизор	0
+43C350 Телевизор	Телевизор Toshiba 43C350	1
+43C350 Телевизор	Телевизор Toshiba 50C350 в комплекте	0
+Принтер Pantum P2500W	Принтер Pantum P2500W	1
+Принтер Pantum P2500W	Принтер Pantum P2500	0
+Pantum P2500W	Принтер Pantum P2500W	1
+Pantum P2500W	Картридж для Pantum P2500W	0
+Принтер P2500W	Принтер Pantum P2500W	1
+Принтер P2500W	Ремонт Принтер Pantum P2500W	0
+P2500W Pantum	Принтер Pantum P2500W	1
+P2500W Pantum	Pantum P2500 Принтер	0
+P2500W Принтер	Принтер Pantum P2500W	1
+P2500W Принтер	Принтер Pantum P2500 в комплекте	0
+Фотокамера Fujifilm X100VI	Фотокамера Fujifilm X100VI	1
+Фотокамера Fujifilm X100VI	Фотокамера Fujifilm X100V	0
+Fujifilm X100VI	Фотокамера Fujifilm X100VI	1
+Fujifilm X100VI	Чехол для Fujifilm X100VI	0
+Фотокамера X100VI	Фотокамера Fujifilm X100VI	1
+Фотокамера X100VI	Ремонт Фотокамера Fujifilm X100VI	0
+X100VI Fujifilm	Фотокамера Fujifilm X100VI	1
+X100VI Fujifilm	Fujifilm X100V Фотокамера	0
+X100VI Фотокамера	Фотокамера Fujifilm X100VI	1
+X100VI Фотокамера	Фотокамера Fujifilm X100V в комплекте	0
+Микрофон Audio-Technica AT2020	Микрофон Audio-Technica AT2020	1
+Микрофон Audio-Technica AT2020	Микрофон Audio-Technica AT2035	0
+Audio-Technica AT2020	Микрофон Audio-Technica AT2020	1
+Audio-Technica AT2020	Стойка для Audio-Technica AT2020	0
+Микрофон AT2020	Микрофон Audio-Technica AT2020	1
+Микрофон AT2020	Ремонт Микрофон Audio-Technica AT2020	0
+AT2020 Audio-Technica	Микрофон Audio-Technica AT2020	1
+AT2020 Audio-Technica	Audio-Technica AT2035 Микрофон	0
+AT2020 Микрофон	Микрофон Audio-Technica AT2020	1
+AT2020 Микрофон	Микрофон Audio-Technica AT2035 в комплекте	0
+Пылесос Thomas XT100	Пылесос Thomas XT100	1
+Пылесос Thomas XT100	Пылесос Thomas XT200	0
+Thomas XT100	Пылесос Thomas XT100	1
+Thomas XT100	Шланг для Thomas XT100	0
+Пылесос XT100	Пылесос Thomas XT100	1
+Пылесос XT100	Ремонт Пылесос Thomas XT100	0
+XT100 Thomas	Пылесос Thomas XT100	1
+XT100 Thomas	Thomas XT200 Пылесос	0
+XT100 Пылесос	Пылесос Thomas XT100	1
+XT100 Пылесос	Пылесос Thomas XT200 в комплекте	0
+Магнитола Pioneer MVHS120	Магнитола Pioneer MVHS120	1
+Магнитола Pioneer MVHS120	Магнитола Pioneer MVHS110	0
+Pioneer MVHS120	Магнитола Pioneer MVHS120	1
+Pioneer MVHS120	Рамка для Pioneer MVHS120	0
+Магнитола MVHS120	Магнитола Pioneer MVHS120	1
+Магнитола MVHS120	Ремонт Магнитола Pioneer MVHS120	0
+MVHS120 Pioneer	Магнитола Pioneer MVHS120	1
+MVHS120 Pioneer	Pioneer MVHS110 Магнитола	0
+MVHS120 Магнитола	Магнитола Pioneer MVHS120	1
+MVHS120 Магнитола	Магнитола Pioneer MVHS110 в комплекте	0
+Смартфон Realme C67	Смартфон Realme C67	1
+Смартфон Realme C67	Смартфон Realme C65	0
+Realme C67	Смартфон Realme C67	1
+Realme C67	Чехол для Realme C67	0
+Смартфон C67	Смартфон Realme C67	1
+Смартфон C67	Ремонт Смартфон Realme C67	0
+C67 Realme	Смартфон Realme C67	1
+C67 Realme	Realme C65 Смартфон	0
+C67 Смартфон	Смартфон Realme C67	1
+C67 Смартфон	Смартфон Realme C65 в комплекте	0
+Планшет Blackview Tab16	Планшет Blackview Tab16	1
+Планшет Blackview Tab16	Планшет Blackview Tab18	0
+Blackview Tab16	Планшет Blackview Tab16	1
+Blackview Tab16	Стекло для Blackview Tab16	0
+Планшет Tab16	Планшет Blackview Tab16	1
+Планшет Tab16	Ремонт Планшет Blackview Tab16	0
+Tab16 Blackview	Планшет Blackview Tab16	1
+Tab16 Blackview	Blackview Tab18 Планшет	0
+Tab16 Планшет	Планшет Blackview Tab16	1
+Tab16 Планшет	Планшет Blackview Tab18 в комплекте	0
+Ноутбук Chuwi CoreBookX	Ноутбук Chuwi CoreBookX	1
+Ноутбук Chuwi CoreBookX	Ноутбук Chuwi CoreBookY	0
+Chuwi CoreBookX	Ноутбук Chuwi CoreBookX	1
+Chuwi CoreBookX	Зарядное устройство для Chuwi CoreBookX	0
+Ноутбук CoreBookX	Ноутбук Chuwi CoreBookX	1
+Ноутбук CoreBookX	Ремонт Ноутбук Chuwi CoreBookX	0
+CoreBookX Chuwi	Ноутбук Chuwi CoreBookX	1
+CoreBookX Chuwi	Chuwi CoreBookY Ноутбук	0
+CoreBookX Ноутбук	Ноутбук Chuwi CoreBookX	1
+CoreBookX Ноутбук	Ноутбук Chuwi CoreBookY в комплекте	0
+Триммер Husqvarna 128R	Триммер Husqvarna 128R	1
+Триммер Husqvarna 128R	Триммер Husqvarna 129R	0
+Husqvarna 128R	Триммер Husqvarna 128R	1
+Husqvarna 128R	Катушка для Husqvarna 128R	0
+Триммер 128R	Триммер Husqvarna 128R	1
+Триммер 128R	Ремонт Триммер Husqvarna 128R	0
+128R Husqvarna	Триммер Husqvarna 128R	1
+128R Husqvarna	Husqvarna 129R Триммер	0
+128R Триммер	Триммер Husqvarna 128R	1
+128R Триммер	Триммер Husqvarna 129R в комплекте	0
+Снегоуборщик Champion ST656	Снегоуборщик Champion ST656	1
+Снегоуборщик Champion ST656	Снегоуборщик Champion ST556	0
+Champion ST656	Снегоуборщик Champion ST656	1
+Champion ST656	Ремень для Champion ST656	0
+Снегоуборщик ST656	Снегоуборщик Champion ST656	1
+Снегоуборщик ST656	Ремонт Снегоуборщик Champion ST656	0
+ST656 Champion	Снегоуборщик Champion ST656	1
+ST656 Champion	Champion ST556 Снегоуборщик	0
+ST656 Снегоуборщик	Снегоуборщик Champion ST656	1
+ST656 Снегоуборщик	Снегоуборщик Champion ST556 в комплекте	0
+Бензопила Stihl MS180	Бензопила Stihl MS180	1
+Бензопила Stihl MS180	Бензопила Stihl MS170	0
+Stihl MS180	Бензопила Stihl MS180	1
+Stihl MS180	Цепь для Stihl MS180	0
+Бензопила MS180	Бензопила Stihl MS180	1
+Бензопила MS180	Ремонт Бензопила Stihl MS180	0
+MS180 Stihl	Бензопила Stihl MS180	1
+MS180 Stihl	Stihl MS170 Бензопила	0
+MS180 Бензопила	Бензопила Stihl MS180	1
+MS180 Бензопила	Бензопила Stihl MS170 в комплекте	0
+Тонометр Microlife B3	Тонометр Microlife B3	1
+Тонометр Microlife B3	Тонометр Microlife B2	0
+Microlife B3	Тонометр Microlife B3	1
+Microlife B3	Манжета для Microlife B3	0
+Тонометр B3	Тонометр Microlife B3	1
+Тонометр B3	Ремонт Тонометр Microlife B3	0
+B3 Microlife	Тонометр Microlife B3	1
+B3 Microlife	Microlife B2 Тонометр	0
+B3 Тонометр	Тонометр Microlife B3	1
+B3 Тонометр	Тонометр Microlife B2 в комплекте	0
+Глюкометр CareSens N12	Глюкометр CareSens N12	1
+Глюкометр CareSens N12	Глюкометр CareSens N13	0
+CareSens N12	Глюкометр CareSens N12	1
+CareSens N12	Тест-полоски для CareSens N12	0
+Глюкометр N12	Глюкометр CareSens N12	1
+Глюкометр N12	Ремонт Глюкометр CareSens N12	0
+N12 CareSens	Глюкометр CareSens N12	1
+N12 CareSens	CareSens N13 Глюкометр	0
+N12 Глюкометр	Глюкометр CareSens N12	1
+N12 Глюкометр	Глюкометр CareSens N13 в комплекте	0
+Видеорегистратор Mio C430	Видеорегистратор Mio C430	1
+Видеорегистратор Mio C430	Видеорегистратор Mio C440	0
+Mio C430	Видеорегистратор Mio C430	1
+Mio C430	Крепление для Mio C430	0
+Видеорегистратор C430	Видеорегистратор Mio C430	1
+Видеорегистратор C430	Ремонт Видеорегистратор Mio C430	0
+C430 Mio	Видеорегистратор Mio C430	1
+C430 Mio	Mio C440 Видеорегистратор	0
+C430 Видеорегистратор	Видеорегистратор Mio C430	1
+C430 Видеорегистратор	Видеорегистратор Mio C440 в комплекте	0
+Самокат Ninebot F30	Самокат Ninebot F30	1
+Самокат Ninebot F30	Самокат Ninebot F40	0
+Ninebot F30	Самокат Ninebot F30	1
+Ninebot F30	Колесо для Ninebot F30	0
+Самокат F30	Самокат Ninebot F30	1
+Самокат F30	Ремонт Самокат Ninebot F30	0
+F30 Ninebot	Самокат Ninebot F30	1
+F30 Ninebot	Ninebot F40 Самокат	0
+F30 Самокат	Самокат Ninebot F30	1
+F30 Самокат	Самокат Ninebot F40 в комплекте	0
+Велосипед Aist XC100	Велосипед Aist XC100	1
+Велосипед Aist XC100	Велосипед Aist XC200	0
+Aist XC100	Велосипед Aist XC100	1
+Aist XC100	Седло для Aist XC100	0
+Велосипед XC100	Велосипед Aist XC100	1
+Велосипед XC100	Ремонт Велосипед Aist XC100	0
+XC100 Aist	Велосипед Aist XC100	1
+XC100 Aist	Aist XC200 Велосипед	0
+XC100 Велосипед	Велосипед Aist XC100	1
+XC100 Велосипед	Велосипед Aist XC200 в комплекте	0
+Палатка BTrace Cave3	Палатка BTrace Cave3	1
+Палатка BTrace Cave3	Палатка BTrace Cave4	0
+BTrace Cave3	Палатка BTrace Cave3	1
+BTrace Cave3	Дуга для BTrace Cave3	0
+Палатка Cave3	Палатка BTrace Cave3	1
+Палатка Cave3	Ремонт Палатка BTrace Cave3	0
+Cave3 BTrace	Палатка BTrace Cave3	1
+Cave3 BTrace	BTrace Cave4 Палатка	0
+Cave3 Палатка	Палатка BTrace Cave3	1
+Cave3 Палатка	Палатка BTrace Cave4 в комплекте	0
+Компрессор Fubag OL195	Компрессор Fubag OL195	1
+Компрессор Fubag OL195	Компрессор Fubag OL196	0
+Fubag OL195	Компрессор Fubag OL195	1
+Fubag OL195	Фильтр для Fubag OL195	0
+Компрессор OL195	Компрессор Fubag OL195	1
+Компрессор OL195	Ремонт Компрессор Fubag OL195	0
+OL195 Fubag	Компрессор Fubag OL195	1
+OL195 Fubag	Fubag OL196 Компрессор	0
+OL195 Компрессор	Компрессор Fubag OL195	1
+OL195 Компрессор	Компрессор Fubag OL196 в комплекте	0
+Сварочник Ресанта САИ190	Сварочник Ресанта САИ190	1
+Сварочник Ресанта САИ190	Сварочник Ресанта САИ220	0
+Ресанта САИ190	Сварочник Ресанта САИ190	1
+Ресанта САИ190	Кабель для Ресанта САИ190	0
+Сварочник САИ190	Сварочник Ресанта САИ190	1
+Сварочник САИ190	Ремонт Сварочник Ресанта САИ190	0
+САИ190 Ресанта	Сварочник Ресанта САИ190	1
+САИ190 Ресанта	Ресанта САИ220 Сварочник	0
+САИ190 Сварочник	Сварочник Ресанта САИ190	1
+САИ190 Сварочник	Сварочник Ресанта САИ220 в комплекте	0
+Пила Worx WX427	Пила Worx WX427	1
+Пила Worx WX427	Пила Worx WX429	0
+Worx WX427	Пила Worx WX427	1
+Worx WX427	Диск для Worx WX427	0
+Пила WX427	Пила Worx WX427	1
+Пила WX427	Ремонт Пила Worx WX427	0
+WX427 Worx	Пила Worx WX427	1
+WX427 Worx	Worx WX429 Пила	0
+WX427 Пила	Пила Worx WX427	1
+WX427 Пила	Пила Worx WX429 в комплекте	0
+Мультиварка Polaris PMC0517	Мультиварка Polaris PMC0517	1
+Мультиварка Polaris PMC0517	Мультиварка Polaris PMC0518	0
+Polaris PMC0517	Мультиварка Polaris PMC0517	1
+Polaris PMC0517	Чаша для Polaris PMC0517	0
+Мультиварка PMC0517	Мультиварка Polaris PMC0517	1
+Мультиварка PMC0517	Ремонт Мультиварка Polaris PMC0517	0
+PMC0517 Polaris	Мультиварка Polaris PMC0517	1
+PMC0517 Polaris	Polaris PMC0518 Мультиварка	0
+PMC0517 Мультиварка	Мультиварка Polaris PMC0517	1
+PMC0517 Мультиварка	Мультиварка Polaris PMC0518 в комплекте	0
+Кофеварка Kitfort KT702	Кофеварка Kitfort KT702	1
+Кофеварка Kitfort KT702	Кофеварка Kitfort KT703	0
+Kitfort KT702	Кофеварка Kitfort KT702	1
+Kitfort KT702	Рожок для Kitfort KT702	0
+Кофеварка KT702	Кофеварка Kitfort KT702	1
+Кофеварка KT702	Ремонт Кофеварка Kitfort KT702	0
+KT702 Kitfort	Кофеварка Kitfort KT702	1
+KT702 Kitfort	Kitfort KT703 Кофеварка	0
+KT702 Кофеварка	Кофеварка Kitfort KT702	1
+KT702 Кофеварка	Кофеварка Kitfort KT703 в комплекте	0
+Кофемашина Melitta E950	Кофемашина Melitta E950	1
+Кофемашина Melitta E950	Кофемашина Melitta E953	0
+Melitta E950	Кофемашина Melitta E950	1
+Melitta E950	Фильтр для Melitta E950	0
+Кофемашина E950	Кофемашина Melitta E950	1
+Кофемашина E950	Ремонт Кофемашина Melitta E950	0
+E950 Melitta	Кофемашина Melitta E950	1
+E950 Melitta	Melitta E953 Кофемашина	0
+E950 Кофемашина	Кофемашина Melitta E950	1
+E950 Кофемашина	Кофемашина Melitta E953 в комплекте	0
+Миксер Bork B711	Миксер Bork B711	1
+Миксер Bork B711	Миксер Bork B712	0
+Bork B711	Миксер Bork B711	1
+Bork B711	Венчик для Bork B711	0
+Миксер B711	Миксер Bork B711	1
+Миксер B711	Ремонт Миксер Bork B711	0
+B711 Bork	Миксер Bork B711	1
+B711 Bork	Bork B712 Миксер	0
+B711 Миксер	Миксер Bork B711	1
+B711 Миксер	Миксер Bork B712 в комплекте	0
+Соковыжималка Hurom H310A	Соковыжималка Hurom H310A	1
+Соковыжималка Hurom H310A	Соковыжималка Hurom H320N	0
+Hurom H310A	Соковыжималка Hurom H310A	1
+Hurom H310A	Сетка для Hurom H310A	0
+Соковыжималка H310A	Соковыжималка Hurom H310A	1
+Соковыжималка H310A	Ремонт Соковыжималка Hurom H310A	0
+H310A Hurom	Соковыжималка Hurom H310A	1
+H310A Hurom	Hurom H320N Соковыжималка	0
+H310A Соковыжималка	Соковыжималка Hurom H310A	1
+H310A Соковыжималка	Соковыжималка Hurom H320N в комплекте	0
+Водонагреватель Ariston ABS80	Водонагреватель Ariston ABS80	1
+Водонагреватель Ariston ABS80	Водонагреватель Ariston ABS100	0
+Ariston ABS80	Водонагреватель Ariston ABS80	1
+Ariston ABS80	ТЭН для Ariston ABS80	0
+Водонагреватель ABS80	Водонагреватель Ariston ABS80	1
+Водонагреватель ABS80	Ремонт Водонагреватель Ariston ABS80	0
+ABS80 Ariston	Водонагреватель Ariston ABS80	1
+ABS80 Ariston	Ariston ABS100 Водонагреватель	0
+ABS80 Водонагреватель	Водонагреватель Ariston ABS80	1
+ABS80 Водонагреватель	Водонагреватель Ariston ABS100 в комплекте	0
+Котел Protherm KTV24	Котел Protherm KTV24	1
+Котел Protherm KTV24	Котел Protherm KTV28	0
+Protherm KTV24	Котел Protherm KTV24	1
+Protherm KTV24	Плата для Protherm KTV24	0
+Котел KTV24	Котел Protherm KTV24	1
+Котел KTV24	Ремонт Котел Protherm KTV24	0
+KTV24 Protherm	Котел Protherm KTV24	1
+KTV24 Protherm	Protherm KTV28 Котел	0
+KTV24 Котел	Котел Protherm KTV24	1
+KTV24 Котел	Котел Protherm KTV28 в комплекте	0
+Плита Hansa FCCW53000	Плита Hansa FCCW53000	1
+Плита Hansa FCCW53000	Плита Hansa FCCW53001	0
+Hansa FCCW53000	Плита Hansa FCCW53000	1
+Hansa FCCW53000	Ручка для Hansa FCCW53000	0
+Плита FCCW53000	Плита Hansa FCCW53000	1
+Плита FCCW53000	Ремонт Плита Hansa FCCW53000	0
+FCCW53000 Hansa	Плита Hansa FCCW53000	1
+FCCW53000 Hansa	Hansa FCCW53001 Плита	0
+FCCW53000 Плита	Плита Hansa FCCW53000	1
+FCCW53000 Плита	Плита Hansa FCCW53001 в комплекте	0
+Мойка Karcher K5	Мойка Karcher K5	1
+Мойка Karcher K5	Мойка Karcher K7	0
+Karcher K5	Мойка Karcher K5	1
+Karcher K5	Шланг для Karcher K5	0
+Мойка K5	Мойка Karcher K5	1
+Мойка K5	Ремонт Мойка Karcher K5	0
+K5 Karcher	Мойка Karcher K5	1
+K5 Karcher	Karcher K7 Мойка	0
+K5 Мойка	Мойка Karcher K5	1
+K5 Мойка	Мойка Karcher K7 в комплекте	0
+Сканер Avision AD240	Сканер Avision AD240	1
+Сканер Avision AD240	Сканер Avision AD250	0
+Avision AD240	Сканер Avision AD240	1
+Avision AD240	Ролик для Avision AD240	0
+Сканер AD240	Сканер Avision AD240	1
+Сканер AD240	Ремонт Сканер Avision AD240	0
+AD240 Avision	Сканер Avision AD240	1
+AD240 Avision	Avision AD250 Сканер	0
+AD240 Сканер	Сканер Avision AD240	1
+AD240 Сканер	Сканер Avision AD250 в комплекте	0
+Монитор AOC Q27G2	Монитор AOC Q27G2	1
+Монитор AOC Q27G2	Монитор AOC Q27G3	0
+AOC Q27G2	Монитор AOC Q27G2	1
+AOC Q27G2	Кронштейн для AOC Q27G2	0
+Монитор Q27G2	Монитор AOC Q27G2	1
+Монитор Q27G2	Ремонт Монитор AOC Q27G2	0
+Q27G2 AOC	Монитор AOC Q27G2	1
+Q27G2 AOC	AOC Q27G3 Монитор	0
+Q27G2 Монитор	Монитор AOC Q27G2	1
+Q27G2 Монитор	Монитор AOC Q27G3 в комплекте	0
+Проектор BenQ W2700	Проектор BenQ W2700	1
+Проектор BenQ W2700	Проектор BenQ W2710	0
+BenQ W2700	Проектор BenQ W2700	1
+BenQ W2700	Лампа для BenQ W2700	0
+Проектор W2700	Проектор BenQ W2700	1
+Проектор W2700	Ремонт Проектор BenQ W2700	0
+W2700 BenQ	Проектор BenQ W2700	1
+W2700 BenQ	BenQ W2710 Проектор	0
+W2700 Проектор	Проектор BenQ W2700	1
+W2700 Проектор	Проектор BenQ W2710 в комплекте	0
+Синтезатор Korg PA700	Синтезатор Korg PA700	1
+Синтезатор Korg PA700	Синтезатор Korg PA600	0
+Korg PA700	Синтезатор Korg PA700	1
+Korg PA700	Стойка для Korg PA700	0
+Синтезатор PA700	Синтезатор Korg PA700	1
+Синтезатор PA700	Ремонт Синтезатор Korg PA700	0
+PA700 Korg	Синтезатор Korg PA700	1
+PA700 Korg	Korg PA600 Синтезатор	0
+PA700 Синтезатор	Синтезатор Korg PA700	1
+PA700 Синтезатор	Синтезатор Korg PA600 в комплекте	0
+Микроскоп Levenhuk D320L	Микроскоп Levenhuk D320L	1
+Микроскоп Levenhuk D320L	Микроскоп Levenhuk D420L	0
+Levenhuk D320L	Микроскоп Levenhuk D320L	1
+Levenhuk D320L	Окуляр для Levenhuk D320L	0
+Микроскоп D320L	Микроскоп Levenhuk D320L	1
+Микроскоп D320L	Ремонт Микроскоп Levenhuk D320L	0
+D320L Levenhuk	Микроскоп Levenhuk D320L	1
+D320L Levenhuk	Levenhuk D420L Микроскоп	0
+D320L Микроскоп	Микроскоп Levenhuk D320L	1
+D320L Микроскоп	Микроскоп Levenhuk D420L в комплекте	0
+Осциллограф Rigol DS1054Z	Осциллограф Rigol DS1054Z	1
+Осциллограф Rigol DS1054Z	Осциллограф Rigol DS1074Z	0
+Rigol DS1054Z	Осциллограф Rigol DS1054Z	1
+Rigol DS1054Z	Щуп для Rigol DS1054Z	0
+Осциллограф DS1054Z	Осциллограф Rigol DS1054Z	1
+Осциллограф DS1054Z	Ремонт Осциллограф Rigol DS1054Z	0
+DS1054Z Rigol	Осциллограф Rigol DS1054Z	1
+DS1054Z Rigol	Rigol DS1074Z Осциллограф	0
+DS1054Z Осциллограф	Осциллограф Rigol DS1054Z	1
+DS1054Z Осциллограф	Осциллограф Rigol DS1074Z в комплекте	0
+Мультиметр Fluke F117	Мультиметр Fluke F117	1
+Мультиметр Fluke F117	Мультиметр Fluke F115	0
+Fluke F117	Мультиметр Fluke F117	1
+Fluke F117	Чехол для Fluke F117	0
+Мультиметр F117	Мультиметр Fluke F117	1
+Мультиметр F117	Ремонт Мультиметр Fluke F117	0
+F117 Fluke	Мультиметр Fluke F117	1
+F117 Fluke	Fluke F115 Мультиметр	0
+F117 Мультиметр	Мультиметр Fluke F117	1
+F117 Мультиметр	Мультиметр Fluke F115 в комплекте	0
+Весы Beurer BF700	Весы Beurer BF700	1
+Весы Beurer BF700	Весы Beurer BF800	0
+Beurer BF700	Весы Beurer BF700	1
+Beurer BF700	Крышка для Beurer BF700	0
+Весы BF700	Весы Beurer BF700	1
+Весы BF700	Ремонт Весы Beurer BF700	0
+BF700 Beurer	Весы Beurer BF700	1
+BF700 Beurer	Beurer BF800 Весы	0
+BF700 Весы	Весы Beurer BF700	1
+BF700 Весы	Весы Beurer BF800 в комплекте	0
+Квадрокоптер Autel Evo2	Квадрокоптер Autel Evo2	1
+Квадрокоптер Autel Evo2	Квадрокоптер Autel Evo3	0
+Autel Evo2	Квадрокоптер Autel Evo2	1
+Autel Evo2	Пропеллер для Autel Evo2	0
+Квадрокоптер Evo2	Квадрокоптер Autel Evo2	1
+Квадрокоптер Evo2	Ремонт Квадрокоптер Autel Evo2	0
+Evo2 Autel	Квадрокоптер Autel Evo2	1
+Evo2 Autel	Autel Evo3 Квадрокоптер	0
+Evo2 Квадрокоптер	Квадрокоптер Autel Evo2	1
+Evo2 Квадрокоптер	Квадрокоптер Autel Evo3 в комплекте	0
+Эхолот Lowrance Hook4	Эхолот Lowrance Hook4	1
+Эхолот Lowrance Hook4	Эхолот Lowrance Hook5	0
+Lowrance Hook4	Эхолот Lowrance Hook4	1
+Lowrance Hook4	Датчик для Lowrance Hook4	0
+Эхолот Hook4	Эхолот Lowrance Hook4	1
+Эхолот Hook4	Ремонт Эхолот Lowrance Hook4	0
+Hook4 Lowrance	Эхолот Lowrance Hook4	1
+Hook4 Lowrance	Lowrance Hook5 Эхолот	0
+Hook4 Эхолот	Эхолот Lowrance Hook4	1
+Hook4 Эхолот	Эхолот Lowrance Hook5 в комплекте	0
+Навигатор Garmin Drive52	Навигатор Garmin Drive52	1
+Навигатор Garmin Drive52	Навигатор Garmin Drive53	0
+Garmin Drive52	Навигатор Garmin Drive52	1
+Garmin Drive52	Держатель для Garmin Drive52	0
+Навигатор Drive52	Навигатор Garmin Drive52	1
+Навигатор Drive52	Ремонт Навигатор Garmin Drive52	0
+Drive52 Garmin	Навигатор Garmin Drive52	1
+Drive52 Garmin	Garmin Drive53 Навигатор	0
+Drive52 Навигатор	Навигатор Garmin Drive52	1
+Drive52 Навигатор	Навигатор Garmin Drive53 в комплекте	0
+Гравер Dremel 3000	Гравер Dremel 3000	1
+Гравер Dremel 3000	Гравер Dremel 4000	0
+Dremel 3000	Гравер Dremel 3000	1
+Dremel 3000	Насадка для Dremel 3000	0
+Гравер 3000	Гравер Dremel 3000	1
+Гравер 3000	Ремонт Гравер Dremel 3000	0
+3000 Dremel	Гравер Dremel 3000	1
+3000 Dremel	Dremel 4000 Гравер	0
+3000 Гравер	Гравер Dremel 3000	1
+3000 Гравер	Гравер Dremel 4000 в комплекте	0
+Сервер Dell R740	Сервер Dell R740	1
+Сервер Dell R740	Сервер Dell R750	0
+Dell R740	Сервер Dell R740	1
+Dell R740	Блок питания для Dell R740	0
+Сервер R740	Сервер Dell R740	1
+Сервер R740	Ремонт Сервер Dell R740	0
+R740 Dell	Сервер Dell R740	1
+R740 Dell	Dell R750 Сервер	0
+R740 Сервер	Сервер Dell R740	1
+R740 Сервер	Сервер Dell R750 в комплекте	0
+Плоттер Silhouette Cameo4	Плоттер Silhouette Cameo4	1
+Плоттер Silhouette Cameo4	Плоттер Silhouette Cameo5	0
+Silhouette Cameo4	Плоттер Silhouette Cameo4	1
+Silhouette Cameo4	Нож для Silhouette Cameo4	0
+Плоттер Cameo4	Плоттер Silhouette Cameo4	1
+Плоттер Cameo4	Ремонт Плоттер Silhouette Cameo4	0
+Cameo4 Silhouette	Плоттер Silhouette Cameo4	1
+Cameo4 Silhouette	Silhouette Cameo5 Плоттер	0
+Cameo4 Плоттер	Плоттер Silhouette Cameo4	1
+Cameo4 Плоттер	Плоттер Silhouette Cameo5 в комплекте	0
+Мотоблок Weima WM900	Мотоблок Weima WM900	1
+Мотоблок Weima WM900	Мотоблок Weima WM1000	0
+Weima WM900	Мотоблок Weima WM900	1
+Weima WM900	Редуктор для Weima WM900	0
+Мотоблок WM900	Мотоблок Weima WM900	1
+Мотоблок WM900	Ремонт Мотоблок Weima WM900	0
+WM900 Weima	Мотоблок Weima WM900	1
+WM900 Weima	Weima WM1000 Мотоблок	0
+WM900 Мотоблок	Мотоблок Weima WM900	1
+WM900 Мотоблок	Мотоблок Weima WM1000 в комплекте	0

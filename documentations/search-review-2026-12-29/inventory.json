@@ -1,0 +1,22 @@
+{
+  "shops": 234,
+  "spelling_shop": 1804,
+  "errors": 26,
+  "unique_queries": 1055,
+  "spellings": 1074,
+  "checks": 47246,
+  "saved": 18658,
+  "initial_pass": 19596,
+  "initial_reject": 27650,
+  "snapshot_groups": 100,
+  "without_checks": 52,
+  "semantic_pass": 19867,
+  "semantic_groups": 182,
+  "unclear": 596,
+  "recovered": 355,
+  "unclear_rows": 820,
+  "control": 95,
+  "candidate_sets": 350,
+  "ungrouped_sets": 168,
+  "delta": 938
+}

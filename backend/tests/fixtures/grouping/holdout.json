@@ -1,0 +1,15 @@
+[
+  {"id": 1, "shop": "21vek", "title": "Электрический духовой шкаф Bosch HBG536EB4", "price": "1698.0", "group": "HBG536EB4", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 2, "shop": "21vek", "title": "Беспроводные наушники Sony WH-1000XM5 (серебристый)", "price": "1475.2", "group": "WH-1000XM5 серебристый)", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 3, "shop": "21vek", "title": "Конструктор Lego Technic Экскаватор-погрузчик 42197", "price": "45.47", "group": "lego 42197", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 4, "shop": "5element", "title": "BOSCH Духовой шкаф Bosch Serie 6 HBG536EB4", "price": "1698.0", "group": "HBG536EB4", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 5, "shop": "5element", "title": "SONY Наушники Sony WH-1000XM5 (черный)", "price": "899.0", "group": "WH-1000XM5 черный)", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 6, "shop": "detmir", "title": "Конструктор LEGO Technic 42197 Экскаватор-погрузчик", "price": "47.3", "group": "lego 42197", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 7, "shop": "onliner", "title": "Электрический духовой шкаф Bosch Serie 6 HBG536EB4", "price": "1541.4", "group": "HBG536EB4", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 8, "shop": "onliner", "title": "Наушники Sony WH-1000XM5 (серый)", "price": "1014.82", "group": "WH-1000XM5 серый)", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 9, "shop": "onliner", "title": "Наушники Sony WH-1000XM5 (черный)", "price": "1049.76", "group": "WH-1000XM5 черный)", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 10, "shop": "onliner", "title": "Наушники Sony WH-1000XM5 (темно-синий)", "price": "1072.26", "group": "WH-1000XM5 темно-синий)", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 11, "shop": "onliner", "title": "Наушники Sony WH-1000XM5 (розовый)", "price": "1159.0", "group": "WH-1000XM5 розовый)", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 12, "shop": "onliner", "title": "Конструктор LEGO Technic 42197 Экскаватор-погрузчик", "price": "60.0", "group": "lego 42197", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"},
+  {"id": 13, "shop": "ultra", "title": "Электрический духовой шкаф Bosch Serie 6 HBG536EB4", "price": "1698.0", "group": "HBG536EB4", "basis": "parser, manufacturer model and variant", "confidence": "reviewed"}
+]

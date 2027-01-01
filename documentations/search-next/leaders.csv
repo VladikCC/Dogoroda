@@ -1,0 +1,9 @@
+﻿q_id;query;shop;initial;historical_after;live_after;price;partial;reason
+96;Yamaha;musicshop;Yamaha PA-300 C;Yamaha PA-300 C;Электрогитара Yamaha Pacifica 112VMX YNS RL;1700.0;True;PA-300 C в разделе блоков питания, роль не подтверждена как инструмент. Лидер электрогитара.
+99;"Lenovo A5000. Тач скрин 7"", Black";nbparts;"Lenovo A5000. Тач скрин 7"", Black";;;;False;В разделе планшетов. Диагональ и цвет не устанавливают ревизию сенсора. Показывать без выделения.
+100;Xiaomi;netbox;Xiaomi MiiiW Wireless Office Mouse (белый);Xiaomi MiiiW Wireless Office Mouse (белый);Xiaomi Redmi Buds 4 (белый, китайская версия);54.0;True;Мышь только под заказ. Сравнивать доступные товары с обычной ценой.
+108;sigma;sigmafoto;SIGMA BP-41;SIGMA BP-41;Sigma 10-20mm F4-5.6 EX DC HSM;1060.0;False;BP-41 и AML72-01 имеют роль аксессуара в карточках. Лидер объектив.
+173;shure;globalsound;SHURE WA371;SHURE WA371;SHURE SV100-A;157.0;True;WA371 в каталоге принадлежностей микрофонов. Лидер SV100-A.
+199;Roland;musicshop;Roland PSD-230 EU;Roland PSD-230 EU;;;True;PSD-230 EU в аксессуарах, пианино в составе расширенных комплектов. Нет надёжного лидера.
+223;longines;swisstime;Longines Conquest;Longines Conquest;Longines Conquest L37594586;3480.0;True;У Conquest несколько референсов с одной ценой. В текущей выдаче извлечены разные артикулы.
+400;Lenovo A5000. Тач;nbparts;"Lenovo A5000. Тач скрин 7"", Black";;;;False;Усечённый запрос без вида устройства и артикула сенсора. Не выделять.

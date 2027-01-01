@@ -1,0 +1,140 @@
+﻿file;line;shop;query;status;error;partial;limited;next;seconds;cards;eligible_price;eligible_title
+before;1;vsedivany;диван;200;;False;False;False;1.063;2080;886.79;Тахта Эллада New-2-0
+before;2;mersi;диван;200;;False;False;False;1.177;29;;
+before;3;belkniga;пушкин;200;;False;False;False;1.574;100;3.23;Пир во время чумы. Маленькие трагедии — Александр Пушкин
+before;4;vsedivany;кресло;200;;False;False;False;0.076;105;673.0;Кресло Сорренто серое
+before;5;mersi;тахта;200;;False;False;False;0.447;30;;
+before;6;mersi;экомебель тахта алиса;200;;False;False;False;0.273;4;;
+before;7;chitatel;тетрадь;200;;True;False;False;3.522;48;1.88;"Математика. Рабочая тетрадь. 1 класс. Часть 2. ГРИФ Урбан Мария
+                                            (2026)"
+before;8;beurerbelarus;тонометр плечевой beurer;200;;False;False;False;1.819;12;106.41;Тонометр плечевой Beurer BM 23
+before;9;belkniga;сказки пушкин а.с.;200;;False;False;False;4.984;74;3.53;Сказки — Александр Пушкин
+before;10;chitatel;биология. 8 класс.;200;;False;False;False;1.087;6;5.49;"Биология. 8 класс. Тетрадь для лабораторных и практичес... Бедарик Ирина
+                                            (2026)"
+before;11;beurerbelarus;тонометр;200;;False;False;False;2.581;29;106.41;Тонометр плечевой Beurer BM 23
+before;12;eurotechnika;индукционная панель bosch;200;;False;False;False;1.426;9;1299.0;Индукционная панель Bosch PUE611BB5D
+before;13;belkniga;гарри поттер;200;;False;False;False;4.279;46;18.01;HarPotГП\Блокнот. Гарри Поттер. Коллекци
+before;14;eurotechnika;микроволновая печь встраиваемая bosch;200;;False;False;False;0.302;16;1415.71;Микроволновая печь встраиваемая Bosch BFL554MB0
+before;15;santehall;комплект инсталляции grohe rapid sl;200;;False;False;False;0.597;6;;
+before;16;hobbygames;манчкин;200;;False;False;False;5.948;17;54.0;Манчкин
+before;17;hobbygames;каркассон;200;;False;False;False;2.418;8;73.0;Каркассон
+before;18;4mobile;samsung;200;;False;False;True;2.88;1;34.0;АКБ Samsung EB585157LU 2000mAh, Bebat
+before;19;magicgames;ps5;200;;False;False;False;6.419;77;;
+before;20;medoptica;линзы;200;;False;False;False;0.984;16;18.0;Контактные линзы Optima FW ( цена за   1  линзу)
+before;21;magicgames;игра ps5;200;;False;False;False;0.819;0;;
+before;22;mamashop;коляска;200;;False;False;True;9.289;17;345.0;BubaGo LUNA Коляска детская прогулочная (Синий)
+before;23;musicshop;yamaha;200;;True;False;False;10.222;102;1700.0;Электрогитара Yamaha Pacifica 112VMX YNS RL
+before;24;3db;bambu;200;;False;False;False;10.471;99;1000.0;3D принтер Bambu Lab A1 mini (EU-версия)
+before;25;mwi;creality;200;;False;False;False;3.524;0;;
+before;26;mwi;bambu;200;;False;False;False;7.446;90;1100.0;3D принтер Bambu Lab A1
+before;27;musicshop;roland;200;;True;False;False;8.791;110;;
+before;28;toptech;samsung;200;;False;False;False;0.733;186;120.0;Samsung SmartTag 2 Белый
+before;29;gefestshop;6500;200;;True;False;False;10.215;0;;
+before;30;gefestshop;плита;200;;False;False;False;7.778;174;593.52;Газовая плита ПГ 3200-08
+before;31;kseon;hp;200;;True;False;False;13.308;10;;
+before;32;technobar;iphone 16 128;200;;False;False;False;0.542;1;3980.0;Apple iPhone 16 8/128GB Розовый
+before;33;technobar;iphone 16 розовый;200;;False;False;False;0.203;1;3980.0;Apple iPhone 16 8/128GB Розовый
+before;34;texnomir;samsung;200;;False;True;False;0.204;58;113.72;Наушники Samsung EO-IC100 (черный)
+before;35;texnomir;apple iphone 13;200;;False;True;False;0.066;1;2130.88;Телефон Apple iPhone 13 512GB (синий)
+before;36;zasvetom;люстра;200;;False;False;False;10.252;200;156.0;8062/4C COMFI LN24 000 черный/тонированный металл/стекло Люстра потолочная E27 4*60W 220V ERENA
+before;37;justmobile;iphone;200;;False;True;False;0.305;50;2130.88;Телефон Apple iPhone 13 512GB (синий)
+before;38;santehboom;смеситель;200;;False;True;False;0.336;126;101.79;Смеситель Frud R22158
+before;39;penbox;ручки;200;;False;False;False;0.631;4;1.22;Ручки шариковые STAEDTLER ball 432 F
+before;40;penbox;staedtler;200;;False;False;False;0.36;6;1.22;Ручки шариковые STAEDTLER ball 432 F
+before;41;tonometr;манжета для тонометра;200;;False;False;False;1.407;14;12.6;МАНЖЕТА AND стандартная (22–32 см) для механического тонометра
+before;42;oz;пушкин;200;;False;False;False;0.328;4;23.63;А. С. Пушкин. Стихи и сказки
+before;43;life;samsung;200;;False;False;False;26.492;76;198.0;Беспроводные наушники Samsung Galaxy Buds Core чёрные
+before;44;oz;толстой;200;;False;False;False;0.35;2;21.36;Лев Толстой. Исповедь. В чем моя вера? О жизни
+before;45;veryby;бумага;200;;False;False;False;0.767;39;1.4;Цветная бумага А4, 16 листов, 8 цветов, на скобе,ПИФАГОР,200х283 мм,Мишка сладкоежка (129564)
+before;46;officemag;степлер до 20;200;;False;False;False;0.415;1;6.83;Степлер до 20 листов FO61218
+before;47;igromaster;манчкин;200;;False;False;False;4.504;12;52.0;МАНЧКИН / Munchkin
+before;48;radiomarket;samsung;200;;True;False;False;9.987;45;14.0;Samsung 3F14-00038-091
+changed;1;sigmafoto;sigma;200;;False;False;False;0.312;14;1060.0;Sigma 10-20mm F4-5.6 EX DC HSM
+changed;2;sigmafoto;объектив;200;;False;False;False;0.33;1;;
+changed;3;asusshop;vivobook;200;;False;False;False;0.679;48;2690.0;Asus Vivobook 15 A1504VA-BQ455
+changed;4;eurotechnika;индукционная панель bosch;200;;True;False;False;3.539;25;872.11;Варочная панель Bosch PUG611AA5E — индукционная
+changed;5;magicgames;ps5;200;;False;False;False;6.028;19;;
+changed;6;eurotechnika;микроволновая печь встраиваемая bosch;200;;True;False;False;1.544;32;943.5;Микроволновая печь Bosch Serie 2 BFL523MB4 — встраиваемая
+changed;7;mwi;creality;200;;False;False;False;3.455;2;;
+changed;8;beurerbelarus;тонометр плечевой beurer;200;;False;False;False;1.388;12;106.41;Тонометр плечевой Beurer BM 23
+changed;9;beurerbelarus;тонометр;200;;False;False;False;2.329;29;106.41;Тонометр плечевой Beurer BM 23
+changed;10;magicgames;игра ps5;200;;False;False;False;5.686;58;55.0;Ведьмак 3: Дикая охота. Полное Издание (PS5, без русс. озвучки)
+changed;11;gefestshop;6500;200;;False;False;False;0.2;13;1295.04;Газовая плита ПГ 6500-02 0113
+changed;12;gefestshop;плита;200;;False;False;False;0.558;174;593.52;Газовая плита ПГ 3200-08
+changed;13;mwi;bambu;200;;False;False;False;7.505;90;1100.0;3D принтер Bambu Lab A1
+changed;14;deal;замена дисплейного модуля iphone 6 plus;200;;False;False;False;0.507;1;80.0;Замена дисплейного модуля iPhone 6 Plus
+changed;15;tehnomir;dj63-00672d;200;;False;False;False;1.39;0;;
+changed;16;officemag;степлер до 20;200;;False;False;False;0.397;4;4.76;Степлер  KANEX HD-10NR (HS-10H) на 20 л., скоба №10, цвет зеленый
+changed;17;swisstime;longines;200;;True;False;False;6.849;76;3480.0;Longines Conquest
+changed;18;veryby;бумага;200;;False;False;False;0.628;48;0.4;Блок самоклеящийся (стикеры), НЕОНОВЫЙ, 38х51 мм, 50 листов, ассорти, STAFF (129347)
+changed;19;penbox;ручки;200;;False;False;False;0.486;4;1.22;Ручки шариковые STAEDTLER ball 432 F
+changed;20;penbox;staedtler;200;;False;False;False;0.351;6;1.22;Ручки шариковые STAEDTLER ball 432 F
+changed;21;globalsound;shure;200;;True;False;False;13.249;155;157.0;SHURE SV100-A
+changed;22;oz;пушкин;200;;False;False;False;0.39;4;23.63;А. С. Пушкин. Стихи и сказки
+changed;23;belkniga;пушкин;200;;False;False;False;4.31;100;3.23;Пир во время чумы. Маленькие трагедии — Александр Пушкин
+changed;24;oz;толстой;200;;False;False;False;0.495;2;21.36;Лев Толстой. Исповедь. В чем моя вера? О жизни
+changed;25;belkniga;сказки пушкин а.с.;200;;False;False;False;4.669;87;2.8;Сказка о рыбаке и рыбке — Александр Пушкин
+changed;26;musicshop;yamaha;200;;True;False;False;9.849;100;1700.0;Электрогитара Yamaha Pacifica 112VMX YNS RL
+changed;27;belkniga;гарри поттер;200;;False;False;False;4.08;46;19.81;ГарриПоттер(Вс\Волшебные факты о мире Га — Ткачева А.А.
+changed;28;musicshop;roland;200;;True;False;False;9.452;96;;
+fresh;1;magicgames;ps5;200;;False;False;False;6.316;2;;
+fresh;2;magicgames;игра ps5;200;;False;False;False;5.792;75;55.0;Ведьмак 3: Дикая охота. Полное Издание (PS5, без русс. озвучки)
+fresh;3;magicgames;игры для ps4;200;;False;False;False;8.154;101;35.0;Battlefield 2042 (PS4)
+fresh;4;oz;пушкин;200;;False;False;False;0.454;4;23.63;А. С. Пушкин. Стихи и сказки
+fresh;5;oz;толстой;200;;False;False;False;1.888;4;21.36;Лев Толстой. Исповедь. В чем моя вера? О жизни
+fresh;6;oz;пушкин. избранная лирика с иллюстрациями;200;;False;False;False;2.495;4;24.92;Стихи о России. Избранная лирика с иллюстрациями — Сергей Есенин, Александр Пушкин, Роберт Рождественский
+fresh;7;swisstime;longines;200;;True;False;False;6.562;75;3480.0;Longines Conquest L37594586
+fresh;8;swisstime;tissot;200;;True;False;False;6.411;81;1044.9;Tissot Lovely Square T0581091104100
+fresh;9;mwi;creality;200;;False;False;False;3.467;2;;
+fresh;10;mwi;bambu;200;;False;False;False;7.49;90;1100.0;3D принтер Bambu Lab A1
+fresh;11;tehnomir;dj63-00672d;200;;False;False;False;0.484;1;14.0;Фильтр в пылесос Samsung HEPA DJ63-00672D/hsm45
+fresh;12;1k;холодильник атлант;200;;False;False;False;0.357;20;865.0;ATLANT МХ 2822-80
+fresh;13;1k;часы casio;200;;True;False;False;0.295;0;;
+fresh;14;1k;фен dyson;200;;False;False;False;0.266;20;990.0;Dyson HD07 Supersonic 390244-01 (фуксия/никель)
+fresh;15;shopby;bosch hbg536eb4;200;;False;False;False;0.737;16;1440.0;Духовой шкаф Bosch HBG536EB4
+fresh;16;nbparts;lenovo a5000. тач;200;;False;False;False;5.73;1;54.56;"Lenovo A5000. Тач скрин 7"", Black"
+fresh;17;audiohifi;electronics;200;;False;False;False;1.507;3;4390.0;Chord Electronics Huei
+fresh;18;netbox;xiaomi;200;;True;False;False;18.155;36;54.0;Xiaomi Redmi Buds 4 (белый, китайская версия)
+platform;1;magicgames;ps5;200;;False;False;False;6.423;0;;
+platform;2;magicgames;игра ps5;200;;False;False;False;6.056;75;55.0;Ведьмак 3: Дикая охота. Полное Издание (PS5, без русс. озвучки)
+platform;3;magicgames;игры для ps4;200;;False;False;False;8.403;101;35.0;Battlefield 2042 (PS4)
+retry;1;1k;холодильник атлант;200;;False;False;False;0.604;20;865.0;ATLANT МХ 2822-80
+retry;2;1k;часы casio;200;;False;False;False;0.27;1;78.86;Будильник Casio TQ-148-8EF
+retry;3;1k;casio g-shock;200;;False;False;False;0.208;0;;
+retry;4;1k;фен dyson;200;;False;False;False;0.254;20;990.0;Dyson HD07 Supersonic 390244-01 (фуксия/никель)
+retry;5;oz;пушкин;200;;False;False;False;0.313;4;23.63;А. С. Пушкин. Стихи и сказки
+retry;6;oz;толстой;200;;False;False;False;1.894;4;21.36;Лев Толстой. Исповедь. В чем моя вера? О жизни
+retry;7;oz;пушкин. избранная лирика с иллюстрациями;200;;False;False;False;2.338;4;26.69;Пушкин. Избранная лирика с иллюстрациями
+retry;8;audiohifi;electronics;200;;False;False;False;1.64;3;;
+books;1;belkniga;пушкин;200;;False;False;False;1.908;100;3.23;Пир во время чумы. Маленькие трагедии — Александр Пушкин
+books;2;belkniga;сказки пушкин а.с.;200;;False;False;False;2.648;87;2.8;Сказка о рыбаке и рыбке — Александр Пушкин
+books;3;belkniga;гарри поттер;200;;False;False;False;1.734;45;28.23;Гарри Поттер. Тайная комната
+more;1;santehall;комплект инсталляции grohe rapid sl;200;;False;False;False;0.901;6;;
+more;2;chitatel;тетрадь;200;;True;False;False;3.815;48;1.88;"Математика. Рабочая тетрадь. 1 класс. Часть 2. ГРИФ Урбан Мария
+                                            (2026)"
+more;3;chitatel;биология. 8 класс.;200;;False;False;False;1.333;6;5.49;"Биология. 8 класс. Тетрадь для лабораторных и практичес... Бедарик Ирина
+                                            (2026)"
+more;4;tonometr;манжета для тонометра;200;;False;False;False;1.368;14;12.6;МАНЖЕТА AND стандартная (22–32 см) для механического тонометра
+more;5;zasvetom;люстра;200;;False;False;False;10.987;200;156.0;8062/4C COMFI LN24 000 черный/тонированный металл/стекло Люстра потолочная E27 4*60W 220V ERENA
+more;6;toptech;samsung;200;;False;False;False;0.858;186;120.0;Samsung SmartTag 2 Белый
+more;7;justmobile;iphone;200;;False;True;False;0.276;50;2135.93;Телефон Apple iPhone 13 512GB (синий)
+more;8;texnomir;samsung;200;;False;True;False;0.273;57;114.05;Наушники Samsung EO-IC100 (черный)
+more;9;texnomir;apple iphone 13;200;;False;True;False;0.084;1;2135.93;Телефон Apple iPhone 13 512GB (синий)
+more;10;santehboom;смеситель;200;;False;True;False;0.266;118;138.93;Смеситель Frud R40302
+followup;1;4mobile;samsung;200;;False;False;True;12.925;0;;
+followup;2;radiomarket;samsung;200;;True;False;False;10.546;38;14.0;Samsung 3F14-00038-091
+followup;3;hobbygames;манчкин;200;;False;False;False;5.286;17;54.0;Манчкин
+followup;4;hobbygames;каркассон;200;;False;False;False;2.529;8;73.0;Каркассон
+followup;5;hobbygames;каркассон башня;200;;False;False;False;1.128;1;54.0;Дополнение Каркассон: Башня
+followup;6;igromaster;манчкин;200;;False;False;False;4.209;11;52.0;МАНЧКИН / Munchkin
+followup;7;igromaster;10 искривляние времени;200;;False;False;False;0.631;1;36.0;Манчкин 10. Искривляние времени. Дополнение к игре
+followup;8;nbparts;lenovo a5000. тач;200;;False;False;False;6.595;1;54.56;"Lenovo A5000. Тач скрин 7"", Black"
+followup;9;nbparts;"lenovo a5000. тач скрин 7"", black";200;;False;False;False;1.707;1;54.56;"Lenovo A5000. Тач скрин 7"", Black"
+followup;10;mersi;диван;200;;False;False;False;0.761;29;;
+followup;11;mersi;тахта;200;;False;False;False;0.488;30;;
+followup;12;mersi;экомебель тахта алиса;200;;False;False;False;0.292;4;;
+followup;13;vsedivany;диван;200;;False;False;False;12.48;2080;886.79;Тахта Эллада New-2-0
+followup;14;vsedivany;кресло;200;;False;False;False;0.215;105;673.0;Кресло Сорренто серое
+radio;1;radiomarket;samsung;200;;True;False;False;10.678;38;;
+radio;2;radiomarket;пульт samsung;200;;True;False;False;11.602;45;14.0;Samsung 3F14-00038-091
+radio;3;radiomarket;пульт lg;200;;True;False;False;13.722;0;;

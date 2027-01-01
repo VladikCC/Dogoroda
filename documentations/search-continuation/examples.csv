@@ -1,0 +1,46 @@
+﻿set;query;variant;shop;title;expected;actual;observation
+original;bosch hbg536eb4;bosch hbg536eb4;shopby;Духовой шкаф Serie 6 HBG536EB4;True;False;Производитель отсутствует в тексте. В Shop.by есть полные имена
+typo;bosch hbg536eb4;boch hbg536eb4;shopby;Духовой шкаф Serie 6 HBG536EB4;True;False;Производитель отсутствует в тексте. В Shop.by есть полные имена
+typo;bosch hbg536eb4;bocsh hbg536eb4;shopby;Духовой шкаф Serie 6 HBG536EB4;True;False;Производитель отсутствует в тексте. В Shop.by есть полные имена
+original;манжета для тонометра;манжета для тонометра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;Прибор из категории, модель AD2240 найдена на Tonometr
+typo;манжета для тонометра;манета для тонометра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;Прибор из категории, модель AD2240 найдена на Tonometr
+typo;манжета для тонометра;манежта для тонометра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;Прибор из категории, модель AD2240 найдена на Tonometr
+typo;манжета для тонометра;манжета для тоноетра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;Прибор из категории, модель AD2240 найдена на Tonometr
+typo;манжета для тонометра;манжета для тоноемтра;tonometr;МАНЖЕТА АДЬЮТОР AD2240  (24–42 СМ);True;False;Прибор из категории, модель AD2240 найдена на Tonometr
+original;холодильник атлант;холодильник атлант;1k;ATLANT ХМ 4008-022;True;False;Категория 1k. ХМ 4008-022 найден
+typo;холодильник атлант;холодильник атлнт;1k;ATLANT ХМ 4008-022;True;False;Категория 1k. ХМ 4008-022 найден
+typo;холодильник атлант;холодильник атлнат;1k;ATLANT ХМ 4008-022;True;False;Категория 1k. ХМ 4008-022 найден
+typo;холодильник атлант;холодльник атлант;1k;ATLANT ХМ 4008-022;True;False;Категория 1k. ХМ 4008-022 найден
+typo;холодильник атлант;холодлиьник атлант;1k;ATLANT ХМ 4008-022;True;False;Категория 1k. ХМ 4008-022 найден
+original;чехол iphone 16;чехол iphone 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphne 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphnoe 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеол iphone 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеохл iphone 16;shopby;Чехол для телефона Momax CaseForm Play Magnetic для iPhone 16 Plus CPAP24LD (черный);True;False;Другая модификация, старая положительная метка спорна
+original;чехол iphone 16;чехол iphone 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphne 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphnoe 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеол iphone 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеохл iphone 16;shopby;Чехол для телефона Spigen Thin Fit Mag Magsafe для iPhone 16 Pro Max Gunmetal;True;False;Другая модификация, старая положительная метка спорна
+original;чехол iphone 16;чехол iphone 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphne 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphnoe 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеол iphone 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеохл iphone 16;21vek;Чехол-накладка G-Case Для iPhone 16 Pro Max / 6601110761F (черный/черный);True;False;Другая модификация, старая положительная метка спорна
+original;чехол iphone 16;чехол iphone 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphne 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чехол iphnoe 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеол iphone 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;Другая модификация, старая положительная метка спорна
+typo;чехол iphone 16;чеохл iphone 16;21vek;Чехол-накладка Ringke Fusion Magnetic Magsafe для iPhone 16 Pro Max (Clear);True;False;Другая модификация, старая положительная метка спорна
+original;фен dyson;фен dyson;1k;Dyson HD16 Supersonic Nural Straight+Wavy (с переходником на евровилку, янтарный шелк);True;False;Категория 1k, вариант Straight+Wavy отдельно от Curly+Coily
+typo;фен dyson;фен dyon;1k;Dyson HD16 Supersonic Nural Straight+Wavy (с переходником на евровилку, янтарный шелк);True;False;Категория 1k, вариант Straight+Wavy отдельно от Curly+Coily
+typo;фен dyson;фен dyosn;1k;Dyson HD16 Supersonic Nural Straight+Wavy (с переходником на евровилку, янтарный шелк);True;False;Категория 1k, вариант Straight+Wavy отдельно от Curly+Coily
+original;часы casio;часы casio;1k;CASIO G-SHOCK GBA-800-1A;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+typo;часы casio;часы caio;1k;CASIO G-SHOCK GBA-800-1A;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+typo;часы casio;часы caiso;1k;CASIO G-SHOCK GBA-800-1A;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+original;часы casio;часы casio;1k;CASIO G-SHOCK GST-B100D-1A;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+typo;часы casio;часы caio;1k;CASIO G-SHOCK GST-B100D-1A;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+typo;часы casio;часы caiso;1k;CASIO G-SHOCK GST-B100D-1A;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+original;часы casio;часы casio;1k;CASIO EDIFICE ECB-900DB-1B;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+typo;часы casio;часы caio;1k;CASIO EDIFICE ECB-900DB-1B;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено
+typo;часы casio;часы caiso;1k;CASIO EDIFICE ECB-900DB-1B;True;False;Категория часов. На 1k проверен G-Shock без цен, наличие Edifice не подтверждено

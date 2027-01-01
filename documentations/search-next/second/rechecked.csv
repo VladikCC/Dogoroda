@@ -1,0 +1,11 @@
+﻿id;query;title;expected;before;after;reason
+82;термос;Пробка термоса Biostal NB-1000;0;True;False;Пробка вместо термоса
+86;Biostal NB-1000;Пробка термоса Biostal NB-1000;0;True;False;Пробка вместо термоса
+88;NB1000;Пробка термоса Biostal NB-1000;0;True;False;Пробка вместо термоса
+90;термос Biostal;Пробка термоса Biostal NB-1000;0;True;False;Пробка вместо термоса
+119;Globen 320 политический;Глобус политический Globen 320 мм;1;False;True;Диаметр глобуса без единицы
+213;Lemark LM0505C;Смеситель для кухни Lemark LM0505C;1;False;True;Назначение смесителя
+215;LM0505C;Смеситель для кухни Lemark LM0505C;1;False;True;Назначение смесителя
+247;лампа е27;Лампа светодиодная Jazzway E27 12 Вт;1;False;True;Кириллица в цоколе
+405;кошек 2 кг;Корм для кошек Brit Care 2 кг;1;False;True;Целевая аудитория корма
+409;Brit Care кошек;Корм для кошек Brit Care 2 кг;1;False;True;Целевая аудитория корма

@@ -1,0 +1,71 @@
+{
+  "approved": 86,
+  "members": 382,
+  "browser": 17,
+  "cards": 572,
+  "partial": 5,
+  "sorted": 17,
+  "api-start1": {
+    "db_s": 4.104,
+    "api_s": 4.276
+  },
+  "api-start2": {
+    "db_s": 4.195,
+    "api_s": 4.284
+  },
+  "api-new1": {
+    "db_s": 4.263,
+    "api_s": 4.256
+  },
+  "api-new2": {
+    "db_s": 4.145,
+    "api_s": 4.101
+  },
+  "api-final": {
+    "db_s": 4.177,
+    "api_s": 4.139
+  },
+  "start": {
+    "filter_s": 1.3524,
+    "group_s": 0.959,
+    "total_s": 2.3176
+  },
+  "new": {
+    "filter_s": 1.2503,
+    "group_s": 0.8735,
+    "total_s": 2.1236
+  },
+  "before": {
+    "TP": 19679,
+    "TN": 27085,
+    "FN": 423,
+    "?": 12,
+    "FP": 47,
+    "precision": 0.9976173578018859,
+    "recall": 0.9789573176798329
+  },
+  "after": {
+    "TP": 19688,
+    "TN": 27085,
+    "FN": 414,
+    "?": 12,
+    "FP": 47,
+    "precision": 0.9976184443881428,
+    "recall": 0.9794050343249427
+  },
+  "pool-final": {
+    "requests": 3,
+    "elapsed": 2.596,
+    "errors": 0
+  },
+  "storefront": {
+    "requests": 16,
+    "elapsed": 41.356,
+    "errors": 0
+  },
+  "santime": {
+    "requests": 3,
+    "elapsed": 0.444,
+    "errors": 0
+  }
+}

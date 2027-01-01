@@ -1,0 +1,32 @@
+{
+  "snapshot": {
+    "TP": 19525,
+    "TN": 27066,
+    "FP": 66,
+    "FN": 577,
+    "?": 12
+  },
+  "leaders": {
+    "False": 34,
+    "True": 849,
+    "none": 191
+  },
+  "groups": {
+    "total": 86,
+    "missing": 0,
+    "added": 0
+  },
+  "changed_groups": [],
+  "control": {
+    "TP": 80,
+    "TN": 80
+  },
+  "examples": {
+    "('original', 'TN')": 249,
+    "('typo', 'TN')": 613,
+    "('original', 'FN')": 15,
+    "('typo', 'FN')": 42,
+    "('original', 'TP')": 462,
+    "('typo', 'TP')": 977
+  }
+}

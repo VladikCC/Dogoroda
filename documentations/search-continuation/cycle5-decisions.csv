@@ -1,0 +1,601 @@
+﻿q_id;signed_id;query;shop;title;category;extra;expected;prior;actual;result
+2;62;samsung;21vek;Защитная пленка для телефона Samsung Для Galaxy Z Flip6 / EF-UF741CTEGRU (2шт);;[];True;False;True;TP
+2;208;samsung;ozon;Щетка для пылесосов Samsung DJ97-00111D Opигинал;;[];True;False;False;FN
+2;218;samsung;ozon;Кабель для быстрой зарядки телефона Samsung USB Type-C to USB Type-C, 5A, 1 м, черный ep-dn975;;[];True;False;True;TP
+2;227;samsung;ozon;Беспроводное быстрое зарядное устройство Samsung для телефона EP-N3300 black/чёрный;;[];True;False;True;TP
+2;273;samsung;ozon;Блок питания, сетевой адаптер 5А Samsung EP-T4511 45W PD Power Adapter USB-C с кабелем 1.8 м, черный, для Samsung S23 S24 S25 S26 Ultra Plus;;[];True;False;True;TP
+2;284;samsung;ozon;Пылесос для дома Samsung VC18M31A0HP/EV ,1800Вт ,бордовый;;[];True;False;True;TP
+2;289;samsung;ozon;Сетевое зарядное устройство Samsung USB Type-C (EP-T1510), адаптер для быстрой зарядки, 15 Вт, белый;;[];True;False;True;TP
+2;305;samsung;ozon;Samsung Сетевое зарядное устройство EP-T2510 25W Type-C, черный, для Samsung S23 S24 S25 Ultra Plus;;[];True;False;True;TP
+2;318;samsung;ozon;Кабель для быстрой зарядки телефона Samsung USB Type-C to USB Type-C, 5A, 1.8 м, белый ep-dx510;;[];True;False;True;TP
+2;333;samsung;ozon;Чехол Samsung S25 Ultra Kindsuit case, голубой;;[];True;False;False;FN
+2;399;samsung;wildberries;Смартфон андроид S25 Ultra, 16ГБ ОЗУ + 1024ГБ ПЗУ;;[];True;False;False;FN
+2;408;samsung;wildberries;Смартфон Samsung Galaxy S26 Ultra 22+1048ГБ Глобальная верси;;[];;True;True;?
+2;409;samsung;wildberries;телефон Galaxy S26 Ultra 16+1024 200 МП 5200 мАч Android 16;;[];;True;True;?
+2;418;samsung;wildberries;Смартфон S23 ultra, 12+256ГБ, Чёрный;;[];True;False;False;FN
+2;458;samsung;wildberries;Смартфон Galaxy S26 Ultra Global 16 1024 ГБ 8000 мАч;;[];;True;True;?
+2;462;samsung;wildberries;Смартфон Galaxy S26 Ultra Global 16 1024 ГБ 6000 мАч;;[];;True;True;?
+2;478;samsung;wildberries;Galaxy s21 Global 8 256;;[];True;False;False;FN
+2;495;samsung;wildberries;Galaxy Z Flip 6 12 512 ГБ Черный;;[];True;False;False;FN
+2;920;samsung;tehnomir;Фильтр в пылесос Samsung HEPA DJ63-00672D/hsm45;;[];;False;False;?
+2;932;samsung;inkomservis;Вал заряда Samsung ML-1910/2850 /XEROX 3140;;[];False;True;False;TN
+2;1042;samsung;belkniga;Электронные модули стиральных машин АТЛАНТ, CANDY, ELECTROLUX/ZANUSSI, SAMSUNG, VESTEL, WHIRLPOOL;;[];False;True;False;TN
+2;1055;samsung;mmg;Аксессуары к телефонам Защитная пленка Samsung для Samsung Galaxy A35;;[];True;False;False;FN
+2;1194;samsung;dogmacomp;Шнур к блоку питания ноутбука Samsung 5,5*3,0мм;;[];False;True;False;TN
+2;1246;samsung;impulsetrade;Кронштейн для телевизора Samsung WMN-WM65R;;[];True;False;True;TP
+2;1283;samsung;4mobile;АКБ Samsung EB585157LU 2000mAh, Bebat;;[];False;True;False;TN
+2;1727;samsung;mirpk;Блок питания (зарядное устройство) для ноутбука Samsung 40W, 19V 2.1A, 3.0x1.1, AA-PA2N40S, оригинал с сетевым кабелем;;[];True;False;True;TP
+2;1728;samsung;mirpk;Блок питания (зарядное устройство) для ноутбука Samsung 60W, 19V 3.16A, 5.0x3.0мм, AA-PA2N60W, оригинал с сетевым кабелем;;[];True;False;True;TP
+2;1729;samsung;mirpk;Блок питания (зарядное устройство) для ноутбука Samsung 90W, 19V 4.74A, 5.0x3.0мм, AA-PA0N90W, оригинал с сетевым кабелем;;[];True;False;True;TP
+2;1837;samsung;radiomarket;Samsung	RM-D1175;;[];False;True;False;TN
+2;1842;samsung;radiomarket;Samsung универсальный	RM-D635;;[];False;True;False;TN
+2;1844;samsung;radiomarket;Samsung универсальный	RM-D1078+;;[];False;True;False;TN
+2;1846;samsung;radiomarket;Samsung универсальный	RM-L1015;;[];False;True;False;TN
+2;1849;samsung;radiomarket;Samsung универсальный	RM-L898;;[];False;True;False;TN
+2;1852;samsung;radiomarket;Samsung универсальный	RM-D762;;[];False;True;False;TN
+2;1920;samsung;uni;Коннектор Pitatel DCC.M16 Samsung (14V, 6.0*4.4mm);;[];False;True;False;TN
+2;5339;samsung;24shop;Кронштейн Samsung WMN-55VD;;[];True;False;True;TP
+2;5538;samsung;fotera;Бленда Samsung SCH-B;;[];True;False;True;TP
+2;5564;samsung;fotosale;Samsung NX/М42;;[];False;True;False;TN
+2;5652;samsung;optizona;РФ карта брелок для дверных замков Samsung SHS-AKT200K (Black);;[];True;False;False;FN
+5;930;iphone;wildberries;Смартфон iPhone 18 Pro Max 161024ГБ большая память 8000мАч;;[];;True;True;?
+5;948;iphone;wildberries;Cмартфон IPhone 18 Pro Max Global 16ГБ 1024ГБ 8000 мАч;;[];;True;True;?
+5;949;iphone;wildberries;Смартфон iPhone 18 Pro 1TB nano SIMeSIM;;[];;True;True;?
+5;961;iphone;wildberries;Cмартфон iPhone 18 Pro Max 16 1024 ГБ;;[];;True;True;?
+5;962;iphone;wildberries;Cмартфон iPhone 18 Pro Max 16 1024 ГБ;;[];;True;True;?
+5;1008;iphone;wildberries;айфон iphone 18 про макс мини;;[];;True;True;?
+5;1925;iphone;igromaster;iPhone без страха для тех, кому за...;;[];False;True;False;TN
+8;37;xiaomi;miramax;Фильтр Xiaomi Mijia (AFEP7TFM25) для очистителя воздуха Xiaomi Air Purifier 5 (AC-M25-SC), белый (46304);;[];True;False;False;FN
+8;39;xiaomi;miramax;Оригинал Насадки для зубной щетки Xiaomi Mijia Sonic T300, T500 и T500C 3 шт;;[];True;False;True;TP
+8;41;xiaomi;miramax;Сменные насадки для зубных щеток Xiaomi Mijia Standart T501/T501C 2 шт. MBS307 (черные);;[];True;False;False;FN
+8;42;xiaomi;miramax;Сменные насадки для зубных щеток Xiaomi Mijia Standart T501/T501C 2 шт. MBS307 (белые);;[];True;False;False;FN
+8;43;xiaomi;miramax;Сменное лезвие для машинки-триммера Xiaomi Mijia Hairball Trimmer 2 Blade MQXJQDT01LF (белый);;[];True;False;False;FN
+8;54;xiaomi;miramax;Фильтр Xiaomi Mijia (AFEP7TFM24) для очистителя воздуха Xiaomi Air Purifier 5S (AC-M24-SC), белый (46302);;[];True;False;False;FN
+8;55;xiaomi;miramax;Чехол - клавиатура Xiaomi для планшета Xiaomi Pad 7 / 7Pro (с Английской раскладкой), черный (45692);;[];True;False;True;TP
+9;43;playstation;gamestore;Беспроводной USB адаптер PlayStation Link для PS5 / PC / Mac;;[];True;False;False;FN
+9;77;playstation;gamestore;Автомат PS Move Sharp Shooter для Playstation Move Б/У (PS3);;[];True;False;False;FN
+9;132;playstation;mydevice;Канцелярский набор PlayStation;;[];False;True;False;TN
+10;8;Jura;600;Кофемашины JURA б/у в Минске - купить с гарантией и сервисом | 600.by;;[];False;True;True;FP
+15;194;диван;vsedivany;ZE-EM 274 синий;;[];True;False;False;FN
+15;246;диван;vsedivany;Торонто Люкс прямой 213 см песочный;;[];True;False;False;FN
+15;291;диван;vsedivany;Сити Комбо;;[];True;False;False;FN
+15;305;диван;vsedivany;Браво Комфорт V2 угловой;;[];True;False;False;FN
+15;890;диван;vsedivany;Прямой «Сити-2-160» 1940*1170*990 мм;;[];True;False;False;FN
+15;1084;диван;vsedivany;Галина-2;;[];True;False;False;FN
+15;1094;диван;vsedivany;Руслана-1, ТТ;;[];True;False;False;FN
+15;1124;диван;vsedivany;«Галина-2» 2260 * 1100 * 930мм;;[];True;False;False;FN
+15;1154;диван;vsedivany;Анастасия Прямая 1660*1150*960 мм;;[];True;False;False;FN
+15;1155;диван;vsedivany;«Айпетри Люкс» прямой 3880х1450мм;;[];True;False;False;FN
+15;1164;диван;vsedivany;«Галина1» Прямая 2260*1100*890 мм;;[];True;False;False;FN
+15;1174;диван;vsedivany;Колизей Уют прямой 2150*1160*900 мм;;[];True;False;False;FN
+15;1201;диван;vsedivany;Браво Люкс угловой правый 363×177×101 см;;[];True;False;False;FN
+15;1210;диван;vsedivany;Анастасия 03/02 1660*1100*960 мм;;[];True;False;False;FN
+15;1211;диван;vsedivany;Браво уют прямой (Телескоп)  2350 х 1010 х 990 мм;;[];True;False;False;FN
+15;1220;диван;vsedivany;Айпетри Лайт прямой 2300*1000*970 мм;;[];True;False;False;FN
+15;1229;диван;vsedivany;«Руслана-1» прямая 2380*1100*890 мм;;[];True;False;False;FN
+15;1230;диван;vsedivany;Браво уют прямой (Телескоп) 1860*1010*1010 мм;;[];True;False;False;FN
+15;1249;диван;vsedivany;Оскар+3 подушки 3000*2200*950 мм;;[];True;False;False;FN
+15;1258;диван;vsedivany;Колизей Плюс угловой (Правый)v3 2700*1680* 890 мм;;[];True;False;False;FN
+15;1267;диван;vsedivany;Браво Комфорт угловой (Левый) 3320*2290*1010 мм;;[];True;False;False;FN
+15;1276;диван;vsedivany;Прямой «Оскар люкс» 1920*1050*920 мм;;[];True;False;False;FN
+15;1285;диван;vsedivany;Прямой «Браво комфорт» 2500*1010*1010;;[];True;False;False;FN
+15;1294;диван;vsedivany;Прямой «Верона комфорт» 2210*1010*940 ММ;;[];True;False;False;FN
+15;1303;диван;vsedivany;Айпетри люкс угловой (Правый) 3850*1840*1010 мм;;[];True;False;False;FN
+15;1320;диван;vsedivany;Айпетри Люкс прямой 2780*1050*1010 мм;;[];True;False;False;FN
+15;1329;диван;vsedivany;Угловой «Браво Люкс» 2500*1720*1010 ММ;;[];True;False;False;FN
+15;1338;диван;vsedivany;Прямой «Айпетри Люкс» 3880*1400*1050 мм;;[];True;False;False;FN
+15;1347;диван;vsedivany;Браво люкс угловой (Левый) 3770*1770*990 мм;;[];True;False;False;FN
+15;1505;диван;vsedivany;Сalipso угловой Левый 2700*1850*990 мм;;[];True;False;False;FN
+15;1523;диван;vsedivany;Стокгольм прямой  2300 х 1100 мм;;[];True;False;False;FN
+15;1543;диван;vsedivany;Прямой «Оскар» 2600*1000*990 мм;;[];True;False;False;FN
+15;1563;диван;vsedivany;Премьер-4 прямой 1200 х 940 мм;;[];True;False;False;FN
+15;1573;диван;vsedivany;Palermo на телескопе 2000*1050*940 мм;;[];True;False;False;FN
+15;1593;диван;vsedivany;Сalipso угловой Правый 2700*1850*990 мм;;[];True;False;False;FN
+15;1603;диван;vsedivany;Сalipso угловой  Левый 2700*1850*990 мм;;[];True;False;False;FN
+15;1611;диван;vsedivany;Монреаль-2 прямой 2080*1030*950 мм;;[];True;False;False;FN
+15;1620;диван;vsedivany;Loft Relax прямой 2660*1150*890 мм;;[];True;False;False;FN
+15;1656;диван;vsedivany;Сити 2-140 какао;;[];True;False;False;FN
+15;1681;диван;vsedivany;Сити-140 светло-коричневый;;[];True;False;False;FN
+15;1849;диван;vsedivany;Карат  2170 х 1000мм;;[];True;False;False;FN
+15;1856;диван;vsedivany;Кредо 2770 х 740мм;;[];True;False;False;FN
+15;1877;диван;vsedivany;Кроха-плюс 100 L 1400*820мм;;[];True;False;False;FN
+15;1884;диван;vsedivany;«Карат люкс» угловой (Правый)  2770* 2040* 990 мм;;[];True;False;False;FN
+15;1890;диван;vsedivany;Карат люкс угловой (Правый) 2610*1820*990 мм;;[];True;False;False;FN
+15;1903;диван;vsedivany;Норд прямой 2100*930*970 мм;;[];True;False;False;FN
+15;1931;диван;vsedivany;Угловой «Кредо» (Правый) 2630*1740*990 мм;;[];True;False;False;FN
+15;1938;диван;vsedivany;«Бруно» угловой (Левый) 3640 *1750 *1000 мм;;[];True;False;False;FN
+15;1945;диван;vsedivany;Ретро угловой (Правый) 3130 * 1920 (1810) * 1050 (880) мм;;[];True;False;False;FN
+15;1957;диван;vsedivany;Угловой «Карат Люкс» (Правый) 2600*1820*1010 мм;;[];True;False;False;FN
+15;1963;диван;vsedivany;Кредо угловой (угол непонятно) 2630* 1740*990 мм;;[];True;False;False;FN
+15;1969;диван;vsedivany;Угловой «Карат Люкс» (Левый) 2510*1820*1010 мм;;[];True;False;False;FN
+15;1981;диван;vsedivany;Софт прямой 2280*900*1000 мм;;[];True;False;False;FN
+15;1999;диван;vsedivany;«Карат» прямой 2410*1000*1000 мм;;[];True;False;False;FN
+15;2004;диван;vsedivany;Прямой «Нортон» 2350*1070*970 мм;;[];True;False;False;FN
+15;2112;диван;vsedivany;Набор мебели Александра 1;;[];True;False;False;FN
+15;2117;диван;vsedivany;Набор мебели Азалия;;[];True;False;False;FN
+15;2122;диван;vsedivany;Набор мебели Лидия;;[];True;False;False;FN
+15;2127;диван;vsedivany;Набор мебели Людмила;;[];True;False;False;FN
+15;2132;диван;vsedivany;Набор мебели Николь 1;;[];True;False;False;FN
+15;2137;диван;vsedivany;Набор мебели Юлия;;[];True;False;False;FN
+15;2705;диван;mersi;Бобруйская фабрика Елисей;;[];True;False;False;FN
+15;2706;диван;mersi;AMURA Манзано;;[];True;False;False;FN
+15;2707;диван;mersi;DM-MEBEL Джаз со спальным местом;;[];True;False;False;FN
+15;2708;диван;mersi;DM-MEBEL Мадрид 4 Вариант 4М;;[];True;False;False;FN
+15;2709;диван;mersi;DM-MEBEL Мадрид 4 Вариант;;[];True;False;False;FN
+15;2710;диван;mersi;DM-MEBEL Поло Аккордеон Дубль;;[];True;False;False;FN
+15;2711;диван;mersi;Лама мебель Пингвин 2\6;;[];True;False;False;FN
+15;2712;диван;mersi;DM-MEBEL Поло Аккордеон Дубль Вариант;;[];True;False;False;FN
+15;2713;диван;mersi;ZMF Виктория 1;;[];True;False;False;FN
+15;2714;диван;mersi;ZMF Валенсия дубль;;[];True;False;False;FN
+15;2715;диван;mersi;DM-MEBEL Поло Вариант;;[];True;False;False;FN
+15;2716;диван;mersi;Бобруйская фабрика Алексей;;[];True;False;False;FN
+15;2717;диван;mersi;Бобруйская фабрика Олимп 1 люкс;;[];True;False;False;FN
+15;2718;диван;mersi;ZMF Маргарита 2;;[];True;False;False;FN
+15;2719;диван;mersi;DM-MEBEL Лаура подлокотник аккордеон;;[];True;False;False;FN
+15;2720;диван;mersi;ZMF Маргарита 1;;[];True;False;False;FN
+15;2721;диван;mersi;DM-MEBEL Мадрид 5 Вариант;;[];True;False;False;FN
+15;2722;диван;mersi;Soft city Сенатор Люкс;;[];True;False;False;FN
+15;2723;диван;mersi;DM-MEBEL Лаура подлокотник Аккардеон;;[];True;False;False;FN
+15;2724;диван;mersi;DM-MEBEL Поло 2;;[];True;False;False;FN
+15;2725;диван;mersi;Бобруйская фабрика Феликс;;[];True;False;False;FN
+15;2726;диван;mersi;AMURA Кальяри;;[];True;False;False;FN
+15;2727;диван;mersi;DM-MEBEL Версаль;;[];True;False;False;FN
+15;2728;диван;mersi;ZMF Лорд;;[];True;False;False;FN
+15;2729;диван;mersi;Корсак Одеон В.5;;[];True;False;False;FN
+15;2731;диван;mersi;DIVANTA Оттоман В.5;;[];True;False;False;FN
+15;2732;диван;mersi;Лама мебель Афина;;[];True;False;False;FN
+15;2734;диван;mersi;DM-MEBEL Мадрид 4;;[];True;False;False;FN
+25;146;yamaha;muzzone;Стойка для цифрового пианино Yamaha L-85;;[];True;False;False;FN
+30;2;Пушкин;belkniga;Повести Белкина;;[];True;False;False;FN
+30;3;Пушкин;belkniga;Стихотворения. Поэмы. Маленькие трагедии;;[];True;False;False;FN
+30;4;Пушкин;belkniga;Евгений Онегин;;[];True;False;False;FN
+30;9;Пушкин;belkniga;Повести Белкина;;[];True;False;False;FN
+30;10;Пушкин;belkniga;Евгений Онегин;;[];True;False;False;FN
+30;13;Пушкин;belkniga;The Queen of Spades;;[];True;False;False;FN
+30;16;Пушкин;belkniga;Руслан и Людмила;;[];True;False;False;FN
+30;18;Пушкин;belkniga;Руслан и Людмила;;[];True;False;False;FN
+30;19;Пушкин;belkniga;Сказка о золотом петушке. Иллюстрированный комментарий;;[];True;False;False;FN
+30;20;Пушкин;belkniga;Сказки;;[];True;False;False;FN
+30;21;Пушкин;belkniga;Сказки;;[];True;False;False;FN
+30;22;Пушкин;belkniga;МирКлас Я вас любил;;[];True;False;False;FN
+30;25;Пушкин;belkniga;Капитанская дочка. Дубровский;;[];True;False;False;FN
+30;28;Пушкин;belkniga;Евгений Онегин. Драмы;;[];True;False;False;FN
+30;31;Пушкин;belkniga;Сказка о мертвой царевне и о семи богаты;;[];True;False;False;FN
+30;32;Пушкин;belkniga;Евгений Онегин: роман в стихах;;[];True;False;False;FN
+30;35;Пушкин;belkniga;Лирика;;[];True;False;False;FN
+30;38;Пушкин;belkniga;Капитанская дочка;;[];True;False;False;FN
+30;44;Пушкин;belkniga;ЯрСтр\Евгений Онегин;;[];True;False;False;FN
+30;45;Пушкин;belkniga;ПССНо\Полное собрание стихотворений в од;;[];True;False;False;FN
+30;48;Пушкин;belkniga;Руслан и Людмила;;[];True;False;False;FN
+30;49;Пушкин;belkniga;Сказки;;[];True;False;False;FN
+30;50;Пушкин;belkniga;ЭксклюзивПоэзи\Я вас люблю ? хоть я бешу;;[];True;False;False;FN
+30;51;Пушкин;belkniga;Пир во время чумы. Маленькие трагедии;;[];True;False;False;FN
+30;52;Пушкин;belkniga;Сказки;;[];True;False;False;FN
+30;55;Пушкин;belkniga;ШкольноеЧтение\Стихотворения. Поэмы. Мал;;[];True;False;False;FN
+30;58;Пушкин;belkniga;ЧитДоШкол\Сказка о рыбаке и рыбке и друг;;[];True;False;False;FN
+30;59;Пушкин;belkniga;Повести Белкина;;[];True;False;False;FN
+30;60;Пушкин;belkniga;Руслан и Людмила;;[];True;False;False;FN
+30;61;Пушкин;belkniga;И сердце бьётся в упоенье... Стихи;;[];True;False;False;FN
+30;64;Пушкин;belkniga;СтихиСказк\Сказки (ил. А. Власовой);;[];True;False;False;FN
+30;65;Пушкин;belkniga;Сказка о царе Салтане;;[];True;False;False;FN
+30;66;Пушкин;belkniga;Капитанская дочка;;[];True;False;False;FN
+30;67;Пушкин;belkniga;ЭксклюзивКласР\Я вас люблю ? хоть я бешу;;[];True;False;False;FN
+30;70;Пушкин;belkniga;ШкольноеЧтение\Медный всадник. Поэмы. Ст;;[];True;False;False;FN
+30;74;Пушкин;belkniga;Дубровский;;[];True;False;False;FN
+30;78;Пушкин;belkniga;Маленькие трагедии;;[];True;False;False;FN
+30;80;Пушкин;belkniga;Маленькие трагедии;;[];True;False;False;FN
+30;82;Пушкин;belkniga;Сказки. Золотая коллекция;;[];True;False;False;FN
+30;85;Пушкин;belkniga;Сказка о царе Салтане;;[];True;False;False;FN
+30;90;Пушкин;belkniga;ЯрСтр/Дубровский (с иллюстрациями);;[];True;False;False;FN
+30;95;Пушкин;belkniga;Борис Годунов. Маленькие трагедии;;[];True;False;False;FN
+30;96;Пушкин;belkniga;Пиковая дама. Повести;;[];True;False;False;FN
+30;97;Пушкин;belkniga;Маленькие трагедии;;[];True;False;False;FN
+30;100;Пушкин;belkniga;Золотой том. Собрание сочинений;;[];True;False;False;FN
+30;150;Пушкин;chitatel;"Урод Олег Ждан-Пушкин
+                                            (2023)";;[];False;True;False;TN
+37;37;bosch;mmg;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch GBA 18В 1600A00163 (1607A3514R) (18В/4 Ah);;[];True;False;True;TP
+37;38;bosch;mmg;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch GBA 18В 1600A001Z9 (18В/5 Ah);;[];True;False;True;TP
+37;39;bosch;mmg;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch GBA 12В (12В/3 Ah);;[];True;False;True;TP
+37;40;bosch;mmg;Запчасти для электроинструмента Пылесборник для электроинструмента Bosch GDE 12 1600A02BW0 (без АКБ);;[];True;False;False;FN
+37;41;bosch;mmg;Аккумуляторы и зарядные устройства для инструмента Аккумулятор Bosch 1607A350MA (18В/2 Ah);;[];True;False;False;FN
+37;82;bosch;eurotechnika;Соединительный элемент для стиральной машины Bosch WTZ 11310;;[];True;False;False;FN
+37;87;bosch;eurotechnika;Таблетки для чистки кофемашин Bosch TCZ8002A;;[];True;False;False;FN
+41;9;тетрадь;chitatel;История Беларуси с древнейших времен до конца XV в. 6 к... Темушев Степан;;[];True;False;False;FN
+41;10;тетрадь;chitatel;"География. Глобальные проблемы человечества. 11 класс. ... Витченко Александр
+                                            (2026)";;[];True;False;False;FN
+41;17;тетрадь;chitatel;"Magic Box 2 класс. Workbook-2. Английский язык. Рабочая... Севрюкова Татьяна
+                                            (2026)";;[];True;False;False;FN
+41;22;тетрадь;chitatel;"Всемирная история Нового времени, XIX – начало XX в. 8 ... Кошелева Наталия
+                                            (2026)";;[];True;False;False;FN
+41;26;тетрадь;chitatel;"Факультативные занятия. Математическая радуга. 2 класс.... Гин Светлана
+                                            (2025)";;[];True;False;False;FN
+41;28;тетрадь;chitatel;"Факультативные занятия ""В мире слов"". 3 класс. Рабочая ... Антипова Маргарита
+                                            (2025)";;[];True;False;False;FN
+41;32;тетрадь;chitatel;"Основы безопасности жизнедеятельности. 3 класс. Рабочая... Одновол Людмила
+                                            (2026)";;[];True;False;False;FN
+41;33;тетрадь;chitatel;"Факультативные занятия. Математика. 2 класс. Решение те... Герасимов Валерий
+                                            (2026)";;[];True;False;False;FN
+46;322;ручка;veryby;"Подарочный ежедневник недатированный, А5 ""Эстетика. Тихая пристань"", на гребне в подарочной коробке ( ручка в комплекте) BG (DuA5_67323)";;[];False;True;False;TN
+48;45;кукла;mirdetstva;"Игровой набор ""Создаем прическу"", 8056 Defa";;[];True;False;False;FN
+48;77;кукла;vovka;Набор для купания кукол №1 с аксессуарами и пупсом (в пакете) арт. 47243;;[];True;False;False;FN
+55;188;canon;fotosale;Радиосинхронизатор Yongnuo RF-603 II Canon (1 шт.);;[];False;True;False;TN
+57;10;кресло;kramba;Диван Айпетри Люкс 388 см с креслом-реклайнером;;[];True;False;False;FN
+63;22;sony;fotosale;Тросик Sony Meike S1;;[];False;True;False;TN
+63;24;sony;fotosale;EOS/Sony Nex Yongnuo с поддержкой автофокуса;;[];False;True;False;TN
+63;38;sony;interfoto;Водонепроницаемый чехол Sony LCM-AKA1;;[];True;False;False;FN
+66;2;milwaukee;gost;"Адаптер Milwaukee 1/4"" для M12 FPTR (4932499408)";;[];True;False;False;FN
+66;8;milwaukee;gost;Аккумулятор Milwaukee 4932430063, M18, B4, 4 Ач (замена для 4931440022);;[];True;False;True;TP
+66;9;milwaukee;gost;Аккумулятор Milwaukee 4932430483, M18, B5, 5Ач (замена для 4931447978);;[];True;False;True;TP
+66;26;milwaukee;redtool;Насадка высоторез для многофункционального привода Milwaukee M18 FOPH-CSA - 4932464957;;[];True;False;True;TP
+66;27;milwaukee;redtool;Насадка удлинитель для многофункционального привода Milwaukee M18 FOPH-EXA - 4932464960;;[];True;False;True;TP
+66;28;milwaukee;redtool;Насадка кусторез для многофункционального привода Milwaukee M18 FOPH-HTA - 4932464959;;[];True;False;True;TP
+66;29;milwaukee;redtool;Насадка щётка щетинистая для многофункционального привода Milwaukee M18 FOPH-BBA - 4932479985;;[];True;False;False;FN
+66;30;milwaukee;redtool;Насадка щётка резиновая для многофункционального привода Milwaukee M18 FOPH-RBA - 4932479984;;[];True;False;False;FN
+67;2;Манчкин;hobbygames;Манчкин: Мемы;;[];False;True;True;FP
+67;8;Манчкин;hobbygames;Манчкин: Хипстеры;;[];False;True;True;FP
+67;9;Манчкин;hobbygames;Манчкин: Котэ;;[];False;True;True;FP
+67;10;Манчкин;hobbygames;Манчкин: Рыцари;;[];False;True;True;FP
+67;11;Манчкин;hobbygames;Манчкин: Принцессы;;[];False;True;True;FP
+67;12;Манчкин;hobbygames;Манчкин: Ведьмы;;[];False;True;True;FP
+67;14;Манчкин;hobbygames;Манчкин: Драконы;;[];False;True;True;FP
+67;15;Манчкин;hobbygames;Манчкин: Вкусняшки;;[];False;True;True;FP
+67;17;Манчкин;hobbygames;Манчкин 3. Клирические ошибки;;[];False;True;True;FP
+67;18;Манчкин;hobbygames;Манчкин 2. Дикий Топор;;[];False;True;True;FP
+67;19;Манчкин;hobbygames;Манчкин: Чудо-монстры;;[];False;True;True;FP
+69;50;люстра;svetilnik;Подвесной светильник Лаура 08246,12PA Kink Light;;[];True;False;False;FN
+72;1;бумага;inkomservis;"Альбом для акварели А4 40 л., бумага 160 г-м2, гребень, обложка картон, ЮНЛАНДИЯ, ""Полёт"" (2 вида),";;[];True;False;False;FN
+72;25;бумага;veryby;Блок самоклеящийся (стикеры), НЕОНОВЫЙ, 38х51 мм, 50 листов, ассорти, STAFF (129347);;[];True;False;True;TP
+72;33;бумага;veryby;Блок самоклеящийся, 76х76 мм, 100 листов, розовый Workmate (14-2567);;[];True;False;True;TP
+72;34;бумага;veryby;Блок самоклеящийся (стикеры), 76х76 мм, зеленый, 100 листов в блоке Workmate (14-4293);;[];True;False;True;TP
+72;35;бумага;veryby;Блок самоклеящийся (стикеры), 76х76 мм, голубой, 100 листов в блоке Workmate (14-2160);;[];True;False;True;TP
+72;36;бумага;veryby;Блок самоклеящийся (стикеры), 76х76 мм, желтый, 100 листов в блоке Workmate (14-1461);;[];True;False;True;TP
+72;41;бумага;veryby;Стикер самоклеящийся, 76х76 мм, неоново-зеленый, 100 листов Workmate (14-2871);;[];True;False;True;TP
+72;53;бумага;veryby;Стикеры 76*76мм STAFF PROFIT ПАСТЕЛЬНЫЙ 400 листов, 4 цвета, (129352);;[];True;False;True;TP
+72;55;бумага;veryby;Рулон для принтера 210*25*70;;[];True;False;True;TP
+72;67;бумага;veryby;Стикеры (блок самоклеящийся), НЕОНОВЫЕ, 51х51 мм, 400 листов, 5 цветов, STAFF (129349);;[];True;False;True;TP
+73;2;игра;isu;Эмоции и чувства - умные пазлы ЛАС ИГРАС 5122454;;[];True;False;False;FN
+73;11;игра;isu;Мозаика шестигранная -  Stellar 2399621;;[];True;False;False;FN
+73;18;игра;isu;Коробка с яйцами - сортер ЛАС ИГРАС 6493353;;[];True;False;False;FN
+73;19;игра;isu;Кто где живет? Кто что ест? Играем в ассоциации - пазл Анданте RDI-D592a;;[];True;False;False;FN
+73;70;игра;vovka;Набор детской посуды (22 элемента) (в чемоданчике на колёсиках), арт. 94261 Полесье;;[];True;False;False;FN
+73;73;игра;vovka;"Игровой набор ""Аптечка"" арт. 2553";;[];True;False;False;FN
+73;76;игра;vovka;"Логический паровозик ""Миффи"" с 6 кубиками №1 арт.64240";;[];True;False;False;FN
+73;78;игра;vovka;"Набор ""Доктор №10"" (10 элементов) (в коробке) арт.68613";;[];True;False;False;FN
+73;79;игра;vovka;"Набор ""Доктор №7"" (11 элементов) (в пакете) арт. 59222 Полесье";;[];True;False;False;FN
+73;80;игра;vovka;"Набор ""Доктор №5"" (6 элементов) (в пакете) арт. 59208 Полесье";;[];True;False;False;FN
+73;81;игра;vovka;"Набор ""Доктор №3"" (в чемоданчике) арт. 56559";;[];True;False;False;FN
+73;85;игра;vovka;"Игровой набор ""Весы"" + Набор продуктов (12 элементов) (в сеточке) арт. 53787";;[];True;False;False;FN
+73;115;игра;znaemigraem;Ведьмак. Настольная ролевая игра: Правители и земли;;[];False;True;True;FP
+78;1;PS5;magicgames;Hollow Knight: Silksong (PS5);;[];False;True;True;FP
+78;2;PS5;magicgames;Kingdom Come Deliverance Royal Edition (PS5);;[];False;True;True;FP
+78;3;PS5;magicgames;Gothic 1 Classic (PS5);;[];False;True;True;FP
+78;4;PS5;magicgames;Tomb Raider I-III Remastered (PS5);;[];False;True;True;FP
+78;5;PS5;magicgames;Rayman Legends Retold — Launch Edition (PS5);;[];False;True;True;FP
+78;6;PS5;magicgames;Rayman Legends Retold (PS5);;[];False;True;True;FP
+78;7;PS5;magicgames;Grand Theft Auto VI (PS5, EUR регион);;[];False;True;True;FP
+78;8;PS5;magicgames;Terminator: Resistance Enhanced (PS5);;[];False;True;True;FP
+78;9;PS5;magicgames;Dune: Awakening (PS5);;[];False;True;True;FP
+78;10;PS5;magicgames;Marvel’s Wolverine (PS5);;[];False;True;True;FP
+78;11;PS5;magicgames;SpongeBob SquarePants: The Patrick Star Game (PS5);;[];False;True;True;FP
+78;12;PS5;magicgames;SpongeBob SquarePants: The Cosmic Shake (PS5);;[];False;True;True;FP
+78;13;PS5;magicgames;FC 27 (PS5);;[];False;True;True;FP
+78;14;PS5;magicgames;Pragmata (PS5);;[];False;True;True;FP
+78;15;PS5;magicgames;Slime Rancher 2 (PS5);;[];False;True;True;FP
+78;16;PS5;magicgames;MOUSE: P.I. For Hire (PS5);;[];False;True;True;FP
+85;13;prolife;medprostor;Манжета Prolife для механического тонометра  Prolife Professional 25-36 см,с кольцом;;[];True;False;True;TP
+89;1;тахта;mersi;ZMF Бриз;;[];True;False;False;FN
+89;2;тахта;mersi;Стиль Карина 2;;[];True;False;False;FN
+89;3;тахта;mersi;Бобруйская фабрика Александра В.1;;[];True;False;False;FN
+89;4;тахта;mersi;Стиль Анна 1 В.1;;[];True;False;False;FN
+89;5;тахта;mersi;Бобруйская фабрика Алеся В.1;;[];True;False;False;FN
+89;6;тахта;mersi;Стиль Анна В.1;;[];True;False;False;FN
+89;7;тахта;mersi;DM-MEBEL Сиеста 2;;[];True;False;False;FN
+89;8;тахта;mersi;Стиль Анна 1;;[];True;False;False;FN
+89;9;тахта;mersi;ZMF Бриз В.3;;[];True;False;False;FN
+89;10;тахта;mersi;Бобруйская фабрика Александра В.2;;[];True;False;False;FN
+89;11;тахта;mersi;Лама мебель Эльза 1 В.2;;[];True;False;False;FN
+89;12;тахта;mersi;Экомебель Алиса 2.1;;[];True;False;False;FN
+89;13;тахта;mersi;Лама мебель Эльза 1;;[];True;False;False;FN
+89;14;тахта;mersi;Бобруйская фабрика Алеся;;[];True;False;False;FN
+89;15;тахта;mersi;DM-MEBEL Моника с одной боковиной;;[];True;False;False;FN
+89;16;тахта;mersi;ZMF Сирена Люкс;;[];True;False;False;FN
+89;17;тахта;mersi;Стиль Софи В.1;;[];True;False;False;FN
+89;18;тахта;mersi;Grand Manar Жасмин;;[];True;False;False;FN
+89;19;тахта;mersi;ZMF Бриз В.1;;[];True;False;False;FN
+89;20;тахта;mersi;ZMF Бриз В.2;;[];True;False;False;FN
+89;21;тахта;mersi;Бобруйская фабрика Александра;;[];True;False;False;FN
+89;22;тахта;mersi;Лама мебель Эльза 3 В.2;;[];True;False;False;FN
+89;23;тахта;mersi;Лама мебель Эльза 3;;[];True;False;False;FN
+89;24;тахта;mersi;Экомебель Алиса 4.3 В.1;;[];True;False;False;FN
+89;26;тахта;mersi;Бобруйская фабрика Ника;;[];True;False;False;FN
+89;27;тахта;mersi;Экомебель Алиса 4;;[];True;False;False;FN
+89;28;тахта;mersi;Экомебель Алиса 4.1 1-ин подлокотник;;[];True;False;False;FN
+89;29;тахта;mersi;Лама мебель Пингвин 5;;[];True;False;False;FN
+89;30;тахта;mersi;Экомебель Алиса 2;;[];True;False;False;FN
+96;18;Yamaha;musicshop;Decksaver Yamaha SEQTRAK;;[];False;True;False;TN
+97;3;bambu;mwi;Набор для лампы Bambu Lab LED Lamp Kit-001;;[];True;False;False;FN
+97;14;bambu;mwi;Клей-карандаш Bambu Lab для печатного стола;;[];True;False;False;FN
+117;178;casio;piano;Фирменный чехол Casio SC-800P;;[];True;False;True;TP
+120;11;omron;da;Манжета универсальная Omron Easy Cuff HEM-RML31, 22 - 42 см;;[];True;False;True;TP
+122;2;valfex;vanstrong;Комплект для монтажа радиаторов с 2-мя кронштейнами 1/2″ Valfex (40) РАД пробки 1/2 11;;[];True;False;False;FN
+131;25;Creality;mwi;Сушилка для филамента Creality SpacePi X4;;[];True;False;True;TP
+131;26;Creality;mwi;Сушилка для филамента Creality SpacePi X4 Lite;;[];True;False;True;TP
+135;2;DeLonghi;600;Кофемашины DeLonghi б/у для дома в Минске - купить с гарантией и обслуживанием | 600.by;;[];False;True;True;FP
+141;4;забор;areada;Заборный модульный блок FaBrick;;[];True;False;False;FN
+141;6;забор;areada;"Заборный блок ""Галька""";;[];True;False;False;FN
+146;37;акустика;sound;Усилитель звука Volumio Integro и аудиосистема System Audio SA Saxo 40;;[];True;False;False;FN
+150;56;xbox;gamestore;Геймпад Wired N-1 Black Standard Edition wirless (XBOX Seriex X|S,ONE,360,PS3,PC);;[];False;True;False;TN
+151;21;Гарри Поттер;belkniga;Северус. Глубочайшее исследование фигуры наизагадочнейшего зельевара Хогвартса;;[];True;False;False;FN
+151;24;Гарри Поттер;belkniga;Волшебные головоломки из Хогвартса;;[];True;False;False;FN
+151;26;Гарри Поттер;belkniga;ГП.ПИ\Harry Potter. Мастерская МАГИИ Гар;;[];True;False;False;FN
+151;39;Гарри Поттер;belkniga;КулКнКульт\Кулинарная школа для поттером;;[];True;False;False;FN
+151;40;Гарри Поттер;belkniga;Волшебный мир\Неофициальная кулинарная к;;[];True;False;False;FN
+151;53;Гарри Поттер;belkniga;ГикРисован\Рисование для поттероманов. 4;;[];True;False;False;FN
+151;57;Гарри Поттер;belkniga;КулВсКндТв\Факультет вязания на спицах в;;[];True;False;False;FN
+151;58;Гарри Поттер;belkniga;Реальный английский. Самый захватывающий путеводитель по языку Гарри Поттера, Мстителей и Шерлока Холмса;;[];False;True;True;FP
+151;71;Гарри Поттер;belkniga;Школа чародейства и волшебства. Большой альбом наклеек для фанатов Гарри Поттера;;[];True;False;False;FN
+151;78;Гарри Поттер;belkniga;Школа чародейства и волшебства. Альбом наклеек для фанатов Гарри Поттера (зеленый);;[];True;False;False;FN
+151;82;Гарри Поттер;belkniga;Магия вязания крючком. Вяжем одежду, игрушки и аксессуары из мира Гарри Поттера. Официальное издание;;[];True;False;False;FN
+151;83;Гарри Поттер;belkniga;Школа чародейства и волшебства. Альбом наклеек для фанатов Гарри Поттера (красный);;[];True;False;False;FN
+172;53;6500;magazingefest;Свеча розжига GEFEST для плиты Гефест 6100, 6300, 6500,6102 - 1шт;;[];True;False;False;FN
+176;3;Каркассон;hobbygames;Каркассон: Башня;;[];False;True;True;FP
+176;5;Каркассон;hobbygames;Каркассон: Бродячий цирк;;[];False;True;True;FP
+176;6;Каркассон;hobbygames;Каркассон: Аббатство и мэр;;[];False;True;True;FP
+176;8;Каркассон;hobbygames;Каркассон: Купцы и зодчие;;[];False;True;True;FP
+176;9;Каркассон;hobbygames;Каркассон: Принцесса и дракон;;[];False;True;True;FP
+176;10;Каркассон;hobbygames;Каркассон: Таверны и соборы;;[];False;True;True;FP
+176;14;Каркассон;hobbygames;Каркассон: Холмы и овцы;;[];False;True;True;FP
+176;16;Каркассон;hobbygames;Каркассон: Граф, король и культ;;[];False;True;True;FP
+180;12;манчкин;igromaster;Манчкин: Мемы;;[];False;True;True;FP
+180;15;манчкин;igromaster;Манчкин Вкусняшки;;[];False;True;True;FP
+180;16;манчкин;igromaster;Манчкин 10. Искривляние времени. Дополнение к игре;;[];False;True;False;TN
+180;19;манчкин;igromaster;Манчкин Чудо - монстры;;[];False;True;True;FP
+186;8;lenovo;nbparts;Блок питания (зарядное устройство) для ноутбука Lenovo 65W, 20V 3.25A, 4.0x1.7, 01FR017, оригинал квадратный корпус;;[];True;False;True;TP
+186;13;lenovo;nbparts;Блок питания (зарядное устройство) для ноутбука Lenovo 135W, 20V 6.75A, USB (прямоугольный), оригинал, Slim с сетевым кабелем;;[];True;False;True;TP
+186;17;lenovo;nbparts;Блок питания (зарядное устройство) для ноутбука Lenovo 65W, 20V 3.25A, Type-C (USB-C), оригинал квадратный корпус;;[];True;False;True;TP
+186;19;lenovo;nbparts;Блок питания (зарядное устройство) для ноутбука Lenovo 45W, 20V 2.25A, 4.0x1.7, 01FR021, оригинал квадратный корпус;;[];True;False;True;TP
+193;26;Hasbro;mirdetstva;"Набор для мини-кукол ""В школе"" My Little Pony, b6475 Hasbro";;[];True;False;False;FN
+204;8;лампа;oma;Ночник OMRA Тукан 2,4Вт LJC-164;;[];True;False;True;TP
+204;21;лампа;oma;Ночник Пингвин OMRA 0,3Вт 5500К-6000К 3хААА LJC-129B;;[];True;False;True;TP
+205;2;Толстой;oz;Воскресение;;[];True;False;False;FN
+205;3;Толстой;oz;Воскресение;;[];True;False;False;FN
+207;6;Ручки;penbox;Шариковые ручки;;[];False;True;True;FP
+207;8;Ручки;penbox;Подарочные ручки;;[];False;True;True;FP
+207;9;Ручки;penbox;Гелевые ручки и роллеры;;[];False;True;True;FP
+207;10;Ручки;penbox;Специальные ручки и карандаши;;[];False;True;True;FP
+211;1;"Кабель-переходник USB-&gt;COM Gembird UAS111";radiomarket;Кабель-переходник USB->COM Gembird UAS111;;[];True;False;True;TP
+219;11;Телефон Apple iPhone 15 128GB воcстановленный by ELNU, грейд A (черный);strelaonline;Телефон Apple iPhone 15 Pro 128GB воcстановленный by ELNU, грейд A (черный титан);;[];False;True;False;TN
+224;7;прописи;syndykznaniy;Азбука развития. Пропись для выполнения штриховки. Прописи для дошкольников;;[];True;False;True;TP
+224;8;прописи;syndykznaniy;Азбука развития. Пропись для рисования по точкам. Прописи для дошкольников;;[];True;False;True;TP
+228;13;Ariston;tehnomir;Регулятор температуры в водонагреватель ARISTON TAS 15А 990112;;[];False;True;False;TN
+232;2;Смартфон Apple iPhone 16 128GB (бирюзовый);theapple;Смартфон Apple iPhone 16 Plus 128GB (бирюзовый);;[];True;True;False;FN
+233;1;punto;thedoors;Ручки для раздвижных дверей Punto - Soft LINE SL-010 SN;;[];True;False;True;TP
+233;2;punto;thedoors;Ручки для раздвижных дверей Punto - Soft LINE SL-010 SG;;[];True;False;True;TP
+233;3;punto;thedoors;Ручки для раздвижных дверей Punto - Soft LINE SL-010 CP;;[];True;False;True;TP
+233;4;punto;thedoors;Ручки для раздвижных дверей Punto - Soft LINE SL-010 AB;;[];True;False;True;TP
+235;2;microlife;tonometr;МАНЖЕТА MICROLIFE размер М  (22-32 см);Комплектующие для тонометра;[];True;False;True;TP
+235;4;microlife;tonometr;МАНЖЕТА MICROLIFE размер L (25-40 см) к механическим приборам;Комплектующие для тонометра;[];True;False;True;TP
+235;11;microlife;tonometr;МАНЖЕТА MICROLIFE размер L-XL  (32-52 см);Комплектующие для тонометра;[];True;False;True;TP
+237;44;конструктор;towntoys;"Детская игрушка Автомобиль-самосвал ""Универсал"" с конструктором арт. 1664 Полесье";;[];True;False;True;TP
+237;66;конструктор;towntoys;"Детский игровой набор для мальчика ""MAMMOET"" 214-01. Автомобиль-эвакуатор, конструкторский набор (36 элементов) (в контейнере) арт. 57136";;[];True;False;False;FN
+237;80;конструктор;towntoys;Детский  игровой набор с конструктором с элементом вращения (20 элементов) в коробке (зелёный)  арт. 57990 Полесье;;[];True;False;True;TP
+239;2;Смартфон Apple iPhone 15 128GB (голубой);ultra;Смартфон Apple iPhone 15 Plus 128GB (голубой);;[];True;True;False;FN
+286;2;Тонометр плечевой Beurer;beurerbelarus;BM 28 Тонометр плечевой (с сетевым адаптером);;[];True;False;False;FN
+286;3;Тонометр плечевой Beurer;beurerbelarus;BM 28 Тонометр плечевой (без сетевого адаптера);;[];True;False;False;FN
+286;4;Тонометр плечевой Beurer;beurerbelarus;BM 40 Тонометр плечевой (с сетевым адаптером);;[];True;False;False;FN
+286;5;Тонометр плечевой Beurer;beurerbelarus;BM 95 Тонометр плечевой с ЭКГ;;[];True;False;False;FN
+286;6;Тонометр плечевой Beurer;beurerbelarus;BM 40 Тонометр плечевой;;[];True;False;False;FN
+286;7;Тонометр плечевой Beurer;beurerbelarus;BM 27 Тонометр плечевой;;[];True;False;False;FN
+286;8;Тонометр плечевой Beurer;beurerbelarus;BM 55 Тонометр плечевой;;[];True;False;False;FN
+286;9;Тонометр плечевой Beurer;beurerbelarus;BM 26 Тонометр плечевой;;[];True;False;False;FN
+286;10;Тонометр плечевой Beurer;beurerbelarus;BM 49 Тонометр плечевой;;[];True;False;False;FN
+286;11;Тонометр плечевой Beurer;beurerbelarus;BM 44 Тонометр плечевой;;[];True;False;False;FN
+286;12;Тонометр плечевой Beurer;beurerbelarus;BM 27 Тонометр плечевой Limited Edition;;[];True;False;False;FN
+286;13;Тонометр плечевой Beurer;beurerbelarus;BM 85 Тонометр плечевой;;[];True;False;False;FN
+286;14;Тонометр плечевой Beurer;beurerbelarus;BM 45 Тонометр плечевой;;[];True;False;False;FN
+286;15;Тонометр плечевой Beurer;beurerbelarus;BM 57 Тонометр плечевой;;[];True;False;False;FN
+286;16;Тонометр плечевой Beurer;beurerbelarus;BM 35 Тонометр плечевой;;[];True;False;False;FN
+286;17;Тонометр плечевой Beurer;beurerbelarus;BM 54 Bluetooth Тонометр плечевой;;[];True;False;False;FN
+286;18;Тонометр плечевой Beurer;beurerbelarus;BM 58 Тонометр плечевой;;[];True;False;False;FN
+286;19;Тонометр плечевой Beurer;beurerbelarus;BM 77 Тонометр плечевой;;[];True;False;False;FN
+286;20;Тонометр плечевой Beurer;beurerbelarus;BM 51 EasyClip Тонометр плечевой;;[];True;False;False;FN
+293;5;Биология. 8 класс.;chitatel;"Сшытак для лабараторных і практычных работ па біялогіі ... Лисов Николай
+                                            (2025)";;[];True;False;False;FN
+293;6;Биология. 8 класс.;chitatel;"Сшытак для лабараторных і практычных работ па біялогіі ... Лисов Николай
+                                            (2026)";;[];True;False;False;FN
+322;31;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PIF651FC1E;;[];True;False;False;FN
+322;32;Индукционная панель Bosch;eurotechnika;Варочная поверхность Bosch PUE611BB5E;;[];True;False;False;FN
+322;33;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PUG611AA5E;;[];True;False;False;FN
+322;36;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PUE63RBB5E;;[];True;False;False;FN
+322;37;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PXX675DC1E;;[];True;False;False;FN
+322;38;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PIE631BB5E;;[];True;False;False;FN
+322;39;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PXY875KW1E;;[];True;False;False;FN
+322;40;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PXE601DC1E;;[];True;False;False;FN
+322;44;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PVS631HC1E;;[];True;False;False;FN
+322;45;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PIF612BB1E;;[];True;False;False;FN
+322;46;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PVQ631HC1E;;[];True;False;False;FN
+322;48;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch Serie 6 PIF63KHC1E;;[];True;False;False;FN
+322;49;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch Serie 6 PVS775HC1E;;[];True;False;False;FN
+322;50;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch Serie 6 PVS61RHB1E;;[];True;False;False;FN
+322;53;Индукционная панель Bosch;eurotechnika;Варочная поверхность Bosch PVS651FB5E;;[];True;False;False;FN
+322;54;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PIE611BB5E;;[];True;False;False;FN
+322;57;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PXE631FC1E;;[];True;False;False;FN
+322;58;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch PVQ61RHB1E;;[];True;False;False;FN
+322;59;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch Serie 4 PUE611BB5D;;[];True;False;False;FN
+322;60;Индукционная панель Bosch;eurotechnika;Варочная панель Bosch Serie 6 PXE611FC1E;;[];True;False;False;FN
+325;2;Подушка балансировочная массажная;isu;Подушка балансировочная -  ЛАС ИГРАС 4747377;;[];True;False;False;FN
+353;9;Экомебель тахта Алиса;mersi;Экомебель Алиса 1;;[];True;False;False;FN
+353;10;Экомебель тахта Алиса;mersi;Экомебель Алиса 2;;[];True;False;False;FN
+353;11;Экомебель тахта Алиса;mersi;Экомебель Алиса 2.1;;[];True;False;False;FN
+353;12;Экомебель тахта Алиса;mersi;Экомебель Алиса 3;;[];True;False;False;FN
+367;2;Yamaha полироль Yamaha;muz;Средство для полировки духовых инструментов  Yamaha LACQUER POLISH;;[];True;False;False;FN
+367;3;Yamaha полироль Yamaha;muz;Средство для полировки духовых инструментов  Yamaha METAL POLISH;;[];True;False;False;FN
+368;2;Дрель-шуруповерт Wortex DR;megaliner;Дрель-шуруповерт WORTEX LX DR 1023-1 в коробке;;[];True;True;False;FN
+368;7;Дрель-шуруповерт Wortex DR;megaliner;Дрель-шуруповерт Wortex LX DR 1025 D 1335620;;[];True;True;False;FN
+385;2;Степлер до 20;officemag;Степлер  KANEX HD-10NR (HS-10H) на 20 л., скоба №10, цвет зеленый;;[];True;False;True;TP
+385;3;Степлер до 20;officemag;Степлер KANEX HD-10N скоба №10, на 20 л;;[];True;False;True;TP
+385;5;Степлер до 20;officemag;Степлер №24/6 металлический на 20 листов;;[];True;False;True;TP
+386;2;Монитор Samsung S32D604UAI;multimart;Монитор Samsung ViewFinity S6 S60UD LS32D604UAIXCI;;[];True;False;False;FN
+390;8;Ручки шариковые STAEDTLER;penbox;Ручка шариковая STAEDTLER elance 421 15-5;;[];True;False;True;TP
+393;2;Степлер скобозабивной Deli;officetonmarket;Степлер Deli YS EDL1313, механический, 3-в-1 + комплект скоб (П, U, T);;[];True;False;False;FN
+421;11;Комплект инсталляции GROHE;santehall;Инсталляция для унитаза Grohe Rapid SL [38772001];;[];True;False;False;FN
+421;12;Комплект инсталляции GROHE;santehall;Инсталляция для унитаза Grohe Rapid SL 38536001;;[];True;False;False;FN
+421;13;Комплект инсталляции GROHE;santehall;Инсталляция для унитаза Grohe Rapid SL 38750001;;[];True;False;False;FN
+421;14;Комплект инсталляции GROHE;santehall;Инсталляция для унитаза Grohe Rapid SL 38721001;;[];True;False;False;FN
+435;6;IPPON Innova RTB;tehnobars;Модуль Ippon SNMP Power Management Card (1986298) для Ippon Pacific/Innova TB/TBE/RTB;;[];False;True;False;TN
+441;15;Циркуляционный насос посудомоечной;tehnomir;Двигатель, насос, мотор посудомоечной машины Smeg 695210794 Askoll m261;;[];True;False;False;FN
+441;18;Циркуляционный насос посудомоечной;tehnomir;Насос для посудомоечной машины BOSCH 755078;;[];True;False;False;FN
+441;20;Циркуляционный насос посудомоечной;tehnomir;Насос с ТЭНом в сборе к посудомоечным машинам Bosch, Siemens, Neff, Gaggenau 12019637;;[];True;False;False;FN
+444;42;"Конструктор ""Макси""";towntoys;"Детский Конструктор ""Строитель"" (84 элемента) (в ведре ""Макси"" с крышкой) арт. 37213 Полесье";;[];False;True;False;TN
+444;69;"Конструктор ""Макси""";towntoys;"Детская игрушка Конструктор ""Строитель"" (Макси, 253 элемента) (в мешке) арт. 0552 Полесье";;[];False;True;False;TN
+444;89;"Конструктор ""Макси""";towntoys;"Детская игрушка Конструктор ""Строитель"" (Макси-плюс, 350 элементов) (в мешке) арт. 1016 Полесье";;[];False;True;False;TN
+462;8;Настольная карточная игра;vovka;"Настольная игра ""Уно"" (Hello Kitty), арт. 2345";;[];True;False;False;FN
+462;9;Настольная карточная игра;vovka;"Настольная игра ""Уно"" (Uno), арт. 2332A";;[];True;False;False;FN
+573;1;Сказки Пушкин А.С.;belkniga;Сказки. Руслан и Людмила;;[];True;False;False;FN
+573;4;Сказки Пушкин А.С.;belkniga;Стихи и сказки.Пушкин;;[];True;False;False;FN
+573;7;Сказки Пушкин А.С.;belkniga;Сказка о рыбаке и рыбке;;[];True;False;False;FN
+573;9;Сказки Пушкин А.С.;belkniga;Сказки (ил. А. Власовой);;[];True;False;False;FN
+573;13;Сказки Пушкин А.С.;belkniga;Весь Пушкин для детей;;[];True;False;False;FN
+573;14;Сказки Пушкин А.С.;belkniga;Сказка о золотом петушке. Иллюстрированный комментарий;;[];True;False;False;FN
+573;15;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;16;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;17;Сказки Пушкин А.С.;belkniga;Золотые сказки;;[];True;False;False;FN
+573;18;Сказки Пушкин А.С.;belkniga;Сказка о рыбаке и рыбке;;[];True;False;False;FN
+573;19;Сказки Пушкин А.С.;belkniga;Руслан и Людмила. Сказки (м);;[];True;False;False;FN
+573;22;Сказки Пушкин А.С.;belkniga;ЛучшДетКнига\Сказка о царе Салтане. Сказ;;[];True;False;False;FN
+573;23;Сказки Пушкин А.С.;belkniga;Сказка о царе Салтане;;[];True;False;False;FN
+573;28;Сказки Пушкин А.С.;belkniga;Сказка о мертвой царевне и о семи богаты;;[];True;False;False;FN
+573;29;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;31;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;34;Сказки Пушкин А.С.;belkniga;ЯрСтр\Сказки. Поэмы (лимитированное изда;;[];True;False;False;FN
+573;35;Сказки Пушкин А.С.;belkniga;Сказки Пушкина: книжка-раскраска;;[];True;False;False;FN
+573;39;Сказки Пушкин А.С.;belkniga;Сказка о попе и о работнике его Балде;;[];True;False;False;FN
+573;40;Сказки Пушкин А.С.;belkniga;Сказка о золотом петушке (илл. В. Ненова;;[];True;False;False;FN
+573;42;Сказки Пушкин А.С.;belkniga;Панорамка. Сказка о золотом петушке(рос);;[];True;False;False;FN
+573;45;Сказки Пушкин А.С.;belkniga;ХорКВнекЧ\Сказки. Поэмы;;[];True;False;False;FN
+573;48;Сказки Пушкин А.С.;belkniga;Умка/ЗОЛОТОЙ ПЕТУШОК. А.С. ПУШКИН (КНИЖК;;[];True;False;False;FN
+573;49;Сказки Пушкин А.С.;belkniga;Сказки (ил. А. Власовой);;[];True;False;False;FN
+573;50;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;52;Сказки Пушкин А.С.;belkniga;"Сказки (Сказка о царе Салтане; Сказка о золотом петушке)";;[];True;False;False;FN
+573;53;Сказки Пушкин А.С.;belkniga;Сказка о рыбаке и рыбке;;[];True;False;False;FN
+573;55;Сказки Пушкин А.С.;belkniga;БОЛЬШАЯ КНИГА СКАЗОК ДЛЯ МАЛЫШЕЙ. А.С. П;;[];True;False;False;FN
+573;56;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;59;Сказки Пушкин А.С.;belkniga;Сказки. Пушкин;;[];True;False;False;FN
+573;60;Сказки Пушкин А.С.;belkniga;ХорКВнекЧ\Хрестоматия. Начальная школа.;;[];True;False;False;FN
+573;62;Сказки Пушкин А.С.;belkniga;БолДетБибл\Сказки, поэмы, повести;;[];True;False;False;FN
+573;63;Сказки Пушкин А.С.;belkniga;ЧитДоШкол\Сказка о рыбаке и рыбке и друг;;[];True;False;False;FN
+573;65;Сказки Пушкин А.С.;belkniga;ВсеЛучшееДетям\Все-все-все стихи и сказк;;[];True;False;False;FN
+573;69;Сказки Пушкин А.С.;belkniga;СтихиСказк\Сказки (ил. А. Власовой);;[];True;False;False;FN
+573;70;Сказки Пушкин А.С.;belkniga;МояПервКн\Сказки (ил. А. Власовой);;[];True;False;False;FN
+573;71;Сказки Пушкин А.С.;belkniga;Сказки в картинках для малышей;;[];True;False;False;FN
+573;72;Сказки Пушкин А.С.;belkniga;ЧитаемБезМамы\Сказка о мёртвой царевне и;;[];True;False;False;FN
+573;73;Сказки Пушкин А.С.;belkniga;КнВнЧт\Стихи и сказки (ил. Т. Муравьёвой;;[];True;False;False;FN
+573;74;Сказки Пушкин А.С.;belkniga;Сказка о царе Салтане;;[];True;False;False;FN
+573;78;Сказки Пушкин А.С.;belkniga;Большая книга стихов и сказок. Пушкин;;[];True;False;False;FN
+573;79;Сказки Пушкин А.С.;belkniga;ЗолСказки\Сказки (ил. Т. Муравьевой);;[];True;False;False;FN
+573;80;Сказки Пушкин А.С.;belkniga;Р.Сказки.Пушкин;;[];True;False;False;FN
+573;81;Сказки Пушкин А.С.;belkniga;ЗолСказки\Сказки. Руслан и Людмила (ил.;;[];True;False;False;FN
+573;82;Сказки Пушкин А.С.;belkniga;КармКни\Сказки русских писателей (ил. Л.;;[];True;False;False;FN
+573;83;Сказки Пушкин А.С.;belkniga;Р.Сказки.Пушкин;;[];True;False;False;FN
+573;84;Сказки Пушкин А.С.;belkniga;П-П.ВНЕКЛАССНОЕ ЧТЕНИЕ. А. ПУШКИН. СКАЗК;;[];True;False;False;FN
+573;86;Сказки Пушкин А.С.;belkniga;Сказки Пушкина в картинках. Виммельбух;;[];True;False;False;FN
+573;88;Сказки Пушкин А.С.;belkniga;Любимые сказки Александра Пушкина: сборн;;[];True;False;False;FN
+573;89;Сказки Пушкин А.С.;belkniga;Сказки. Золотая коллекция;;[];True;False;False;FN
+573;90;Сказки Пушкин А.С.;belkniga;Сказки.Пушкин;;[];True;False;False;FN
+573;91;Сказки Пушкин А.С.;belkniga;ВсеЛучшееДетям\Все-все-все сказки и расс;;[];True;False;False;FN
+573;92;Сказки Пушкин А.С.;belkniga;Сказка о царе Салтане;;[];True;False;False;FN
+573;93;Сказки Пушкин А.С.;belkniga;Пушкин А. Сказка о мертвой царевне (БДС);;[];True;False;True;TP
+573;95;Сказки Пушкин А.С.;belkniga;Сказка о царе Салтане;;[];True;False;False;FN
+573;96;Сказки Пушкин А.С.;belkniga;Стихи и сказки;;[];True;False;False;FN
+573;97;Сказки Пушкин А.С.;belkniga;Сказки;;[];True;False;False;FN
+573;99;Сказки Пушкин А.С.;belkniga;СоюзМФ!(бол/su\Сказка о рыбаке и рыбке.;;[];True;False;False;FN
+575;5;Кровать с подъем.мех. 1,6 м;mebio;Кровать с подъемным механизмом Сальма КР 026 Стендмебель;;[];True;False;False;FN
+584;8;Монитор Xiaomi Mi Gaming Monitor;mi;Монитор Xiaomi Mini LED Gaming Monitor G Pro 27i ELA5585EU;;[];True;False;False;FN
+584;9;Монитор Xiaomi Mi Gaming Monitor;mi;Монитор Xiaomi Gaming Monitor G24i ELA5625EU;;[];True;False;False;FN
+584;12;Монитор Xiaomi Mi Gaming Monitor;mi;Монитор Xiaomi Gaming Monitor G27i ELA5375EU;;[];True;False;False;FN
+585;1;Очиститель воздуха Xiaomi Mi Smart;miramax;Очиститель воздуха для домашних животных Xiaomi Smart Pet Care AIR Purifier AC-M30-SC Global (белый);;[];True;False;False;FN
+585;2;Очиститель воздуха Xiaomi Mi Smart;miramax;Очиститель воздуха Xiaomi Smart Air Purifier 4 Compact (AC-M18-SC) Global (белый);;[];True;False;False;FN
+607;2;Пушкин. Избранная лирика с иллюстрациями;oz;Поэзия цветов. Избранная лирика с иллюстрациями;;[];True;False;False;FN
+607;3;Пушкин. Избранная лирика с иллюстрациями;oz;Стихи о России. Избранная лирика с иллюстрациями;;[];True;False;False;FN
+607;4;Пушкин. Избранная лирика с иллюстрациями;oz;Стихи о природе. Избранная лирика с иллюстрациями;;[];True;False;False;FN
+636;3;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro 256GB (серебристый);;[];True;True;False;FN
+636;6;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro 256GB (космический оранжевый);;[];True;True;False;FN
+636;7;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro 256GB (глубокий синий);;[];True;True;False;FN
+636;8;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max 256GB (серебристый);;[];True;True;False;FN
+636;9;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max 256GB (космический оранжевый);;[];True;True;False;FN
+636;10;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max 256GB (глубокий синий);;[];True;True;False;FN
+636;12;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max Dual eSim 256GB (глубокий синий);;[];True;True;False;FN
+636;15;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max Dual eSim 256GB (серебристый);;[];True;True;False;FN
+636;16;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max Dual eSim 256GB (космический оранжевый);;[];True;True;False;FN
+636;17;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Dual eSim 256GB (серебристый);;[];True;True;False;FN
+636;18;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Dual eSim 256GB (космический оранжевый);;[];True;True;False;FN
+637;5;Комплект инсталляции GROHE Rapid SL;santehall;Комплект инсталляции Grohe Rapid SL [38811KF0] с черной матовой кнопкой и подвесной безободковый унитаз SantiLine SL-5005 сиденье микролифт;;[];False;True;True;FP
+637;7;Комплект инсталляции GROHE Rapid SL;santehall;Инсталляция для унитаза Grohe Rapid SL [38772001];;[];True;False;False;FN
+637;8;Комплект инсталляции GROHE Rapid SL;santehall;Инсталляция для унитаза Grohe Rapid SL 38536001;;[];True;False;False;FN
+637;9;Комплект инсталляции GROHE Rapid SL;santehall;Инсталляция для унитаза Grohe Rapid SL 38750001;;[];True;False;False;FN
+637;10;Комплект инсталляции GROHE Rapid SL;santehall;Инсталляция для унитаза Grohe Rapid SL 38721001;;[];True;False;False;FN
+657;6;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (белый);;[];True;True;False;FN
+657;7;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (бирюзовый);;[];True;True;False;FN
+657;8;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (розовый);;[];True;True;False;FN
+657;9;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (ультрамарин);;[];True;True;False;FN
+657;10;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (черный);;[];True;True;False;FN
+657;11;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (белый титан);;[];True;True;False;FN
+657;12;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (природный титан);;[];True;True;False;FN
+657;13;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (пустынный титан);;[];True;True;False;FN
+657;14;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (черный титан);;[];True;True;False;FN
+733;2;Кукла мини L.O.L. Surprise! Mermaids Baby Sisters Tots;detmir;Кукла мини L.O.L. Surprise! Mermaids Tots;;[];True;False;False;FN
+733;3;Кукла мини L.O.L. Surprise! Mermaids Baby Sisters Tots;detmir;Кукла мини L.O.L. Surprise! Mermaids Baby Sisters;;[];True;False;False;FN
+735;13;Замена дисплейного модуля iPhone 6 Plus;deal;Замена дисплея на Apple iPhone 6 Plus;;[];;False;False;?
+735;36;Замена дисплейного модуля iPhone 6 Plus;deal;Замена экрана iPhone 6 Plus;;[];True;False;False;FN
+739;4;Автоматический тонометр для измерения артериального давления Omron/Омрон M2;da;Подарочный набор Тонометр Omron/Омрон M2 Basic (HEM-7121-ALRU) и подарочный пакет Omron + БАД ОРТОМОЛ/ORTHOMOL® Vitamin C depo № 100;;[];True;False;False;FN
+739;5;Автоматический тонометр для измерения артериального давления Omron/Омрон M2;da;Подарочный набор Тонометр Omron/Омрон M2 Classic (HEM-7122-ALRU) и подарочный пакет Omron + БАД ОРТОМОЛ/ORTHOMOL® Vitamin C depo № 100;;[];True;False;False;FN
+739;7;Автоматический тонометр для измерения артериального давления Omron/Омрон M2;da;Автоматический тонометр для измерения артериального давления Omron/Омрон М2 Comfort (HEM-7123-ALRU);;[];True;False;False;FN
+744;4;Адаптер Canon EF-EOS R;fotera;Фотоаппарат Canon EOS R6 Mark II Body + Mount Adapter EF-EOS R;;[];True;False;False;FN
+823;2;Телефон Samsung Galaxy S25 Ultra SM-S938B 12GB/256GB (черный;onliner;Телефон Samsung Galaxy S25 Ultra SM-S938B 12GB/256GB (угольно-черный титан);;[];False;True;False;TN
+829;2;Маркеры перманентные STAEDTLER Lumocolor 314;penbox;Набор маркеров перманентных STAEDTLER 314 WP6;;[];True;False;False;FN
+829;3;Маркеры перманентные STAEDTLER Lumocolor 314;penbox;Набор маркеров перманентных STAEDTLER 314 WP4;;[];True;False;False;FN
+829;4;Маркеры перманентные STAEDTLER Lumocolor 314;penbox;Набор маркеров перманентных STAEDTLER 314 WP8;;[];True;False;False;FN
+880;2;Смартфон Apple iPhone 16 128GB (розовый);theapple;Смартфон Apple iPhone 16 Plus 128GB (розовый);;[];True;True;False;FN
+916;2;Смартфон Apple iPhone 16 128GB (белый);ultra;Смартфон Apple iPhone 16 Pro 128GB (белый титан);;[];True;True;False;FN
+916;3;Смартфон Apple iPhone 16 128GB (белый);ultra;Смартфон Apple iPhone 16 Plus 128GB (белый);;[];True;True;False;FN
+916;4;Смартфон Apple iPhone 16 128GB (белый);ultra;Смартфон Apple iPhone 16 Pro Dual SIM 128GB (белый титан);;[];True;True;False;FN
+959;4;Александр Сергеевич Пушкин. Биография;belkniga;СамПолнБиограф\Пушкин;;[];True;False;False;FN
+959;5;Александр Сергеевич Пушкин. Биография;belkniga;Новиков . Пушкин. Жизнь и лира;;[];True;False;False;FN
+976;12;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL520MB0;;[];True;False;False;FN
+976;13;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BEL554MS0;;[];True;False;False;FN
+976;14;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFR634GW1;;[];True;False;False;FN
+976;16;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL623MS3;;[];True;False;False;FN
+976;18;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL553MS0;;[];True;False;False;FN
+976;19;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BEL620MB3;;[];True;False;False;FN
+976;20;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL7221B1;;[];True;False;False;FN
+976;21;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFR9221B1;;[];True;False;False;FN
+976;22;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFR7221B1;;[];True;False;False;FN
+976;23;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL7221W1;;[];True;False;False;FN
+976;24;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL9221B1;;[];True;False;False;FN
+976;26;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BEL554MB0;;[];True;False;False;FN
+976;29;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BEL554MW2;;[];True;False;False;FN
+976;30;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BEL554MB2;;[];True;False;False;FN
+976;31;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch Serie 2 BFL523MB4;;[];True;False;False;FN
+976;32;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL623MC3;;[];True;False;False;FN
+976;36;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL520MS0;;[];True;False;False;FN
+976;46;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL834GC1;;[];True;False;False;FN
+976;48;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFR634GB1;;[];True;False;False;FN
+976;49;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL523MW3;;[];True;False;False;FN
+976;50;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BFL623MB3;;[];True;False;False;FN
+976;51;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch BEL7321B1;;[];True;False;False;FN
+976;52;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch Serie 4 BFL524MH2;;[];True;False;False;FN
+976;53;Микроволновая печь встраиваемая Bosch;eurotechnika;Микроволновая печь Bosch Serie 4 BFL524MW2;;[];True;False;False;FN
+1028;6;Сменные насадки Xiaomi MiJia;miramax;Оригинал Насадки для зубной щетки Xiaomi Mijia Sonic T300, T500 и T500C 3 шт;;[];True;False;False;FN
+1029;2;Масло Yamaha ROTOR Oil;muz;Масло  Yamaha ROTOR SPINDLE OIL;;[];False;True;False;TN
+1034;2;Wi-Fi система ASUS ZenWiFi;mypc;Wi-Fi роутер ASUS ZenWiFi BT10 1xAP (1 шт., белый);;[];True;False;False;FN
+1036;4;Акустическая гитара Yamaha FS-820;muzforte;Акустическая гитара Yamaha FS-820AB;;[];True;False;False;FN
+1036;5;Акустическая гитара Yamaha FS-820;muzforte;Акустическая гитара Yamaha FS-820N;;[];True;False;False;FN
+1039;5;God of War (Хиты;mydevice;God of War III - Обновленная версия (Хиты PlayStation) [PS4, русская версия];;[];False;True;False;TN
+1048;19;Монитор Samsung ViewFinity S7;multimart;Монитор Samsung LS32H700EAIXCI;;[];True;False;False;FN
+1049;4;А. С. Пушкин. Стихи;oz;Хрестоматия. Практикум. Развиваем навык смыслового чтения. А. С. Пушкин. Стихотворения. 2 класс;;[];True;False;False;FN
+1059;2;Фильтр песочный Aquaviva HS1050;poolstore;Фильтр AquaViva HS1050 (43 м³/час, 1050 мм, 1540 кг, 75 мм, 2,5Бар, 1.2м засыпка);;[];True;False;False;FN
+1074;5;Комплект инсталляции GROHE Rapid;santehall;Комплект инсталляции Grohe Rapid SL [38811KF0] с черной матовой кнопкой и подвесной безободковый унитаз SantiLine SL-5005 сиденье микролифт;;[];False;True;True;FP
+1074;7;Комплект инсталляции GROHE Rapid;santehall;Инсталляция для унитаза Grohe Rapid SL [38772001];;[];True;False;False;FN
+1074;8;Комплект инсталляции GROHE Rapid;santehall;Инсталляция для унитаза Grohe Rapid SL 38536001;;[];True;False;False;FN
+1074;9;Комплект инсталляции GROHE Rapid;santehall;Инсталляция для унитаза Grohe Rapid SL 38750001;;[];True;False;False;FN
+1074;10;Комплект инсталляции GROHE Rapid;santehall;Инсталляция для унитаза Grohe Rapid SL 38721001;;[];True;False;False;FN

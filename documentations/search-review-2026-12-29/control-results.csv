@@ -1,0 +1,1601 @@
+﻿mode;id;query;title;expected;intent;before;after
+exact;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;False;False
+exact;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+exact;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;False;False
+exact;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+exact;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;False;False
+exact;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;False;False
+exact;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;False;False
+exact;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+exact;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+exact;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+exact;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+exact;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+exact;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;False;False
+exact;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+exact;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+exact;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+exact;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+exact;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+exact;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;False;False
+exact;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+exact;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;False;False
+exact;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+exact;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+exact;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+exact;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;False;False
+exact;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+exact;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;False;False
+exact;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+exact;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;False;False
+exact;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+exact;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+exact;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+exact;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;False;False
+exact;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+exact;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;False;False
+exact;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+exact;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+exact;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+exact;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;False;False
+exact;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+exact;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;False;False
+exact;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+exact;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+exact;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+exact;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+exact;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+exact;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+exact;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+exact;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+exact;25;штатив для камеры;Зажим для штатива камеры;False;предмет;False;False
+exact;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+exact;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+exact;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;False;False
+exact;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+exact;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+exact;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+exact;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+exact;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+exact;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+exact;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+exact;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;False;False
+exact;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+exact;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;False;False
+exact;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+exact;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;False;False
+exact;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+exact;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+exact;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+exact;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+exact;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;False;False
+exact;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;False;False
+exact;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+exact;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;False;False
+exact;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+exact;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+exact;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+exact;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+exact;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+exact;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+exact;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+exact;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+exact;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+exact;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+exact;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+exact;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;False;False
+exact;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+exact;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+exact;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+exact;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+exact;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+exact;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+exact;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+exact;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;False;False
+exact;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+exact;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;False;False
+exact;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+exact;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;False;False
+exact;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+exact;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+exact;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+exact;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;False;False
+exact;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+exact;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;False;False
+exact;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+exact;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+exact;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+exact;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+exact;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+exact;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+exact;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;False;False
+exact;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;False;False
+exact;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+exact;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;False;False
+exact;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+exact;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+exact;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+exact;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+exact;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+exact;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+exact;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+exact;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+exact;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+exact;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;False;False
+exact;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+exact;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+exact;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+exact;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+exact;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+exact;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+exact;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+exact;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;False;False
+exact;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+exact;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;False;False
+exact;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+exact;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+exact;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+exact;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+exact;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+exact;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;False;False
+exact;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+exact;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;False;False
+exact;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+exact;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+exact;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+exact;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;False;False
+exact;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+exact;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+exact;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+exact;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+exact;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+exact;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;False;False
+exact;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+exact;77;термомтер электронный;Термометр электронный детский;True;опечатка;False;False
+exact;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+exact;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+exact;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+exact;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+exact;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+exact;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+exact;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+0;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+0;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+0;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+0;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+0;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+0;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+0;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+0;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+0;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+0;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+0;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+0;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+0;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+0;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+0;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+0;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+0;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+0;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+0;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+0;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+0;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+0;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+0;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+0;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+0;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+0;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+0;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+0;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+0;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+0;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+0;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+0;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+0;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+0;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+0;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+0;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+0;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+0;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+0;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;False;False
+0;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+0;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+0;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+0;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+0;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+0;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+0;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+0;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+0;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+0;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+0;25;штатив для камеры;Зажим для штатива камеры;False;предмет;False;False
+0;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+0;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+0;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+0;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+0;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+0;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+0;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+0;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+0;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+0;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+0;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+0;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+0;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;False;False
+0;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+0;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+0;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+0;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+0;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+0;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+0;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;False;False
+0;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+0;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+0;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+0;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+0;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+0;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+0;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+0;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+0;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+0;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+0;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+0;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+0;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+0;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+0;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+0;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+0;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+0;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+0;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+0;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+0;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+0;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+0;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;False;False
+0;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+0;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+0;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+0;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+0;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+0;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+0;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+0;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+0;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+0;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+0;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+0;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+0;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+0;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+0;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+0;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+0;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;False;False
+0;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+0;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+0;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+0;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+0;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+0;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+0;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+0;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+0;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+0;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+0;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+0;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+0;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+0;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+0;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+0;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+0;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+0;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+0;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+0;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+0;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+0;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+0;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+0;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+0;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+0;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+0;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+0;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+0;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+0;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+0;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+0;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+0;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+0;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+0;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+0;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+0;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+0;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+0;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+0;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+0;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+0;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+0;77;термомтер электронный;Термометр электронный детский;True;опечатка;False;False
+0;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+0;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+0;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+0;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+0;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+0;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+0;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+1;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+1;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+1;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+1;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+1;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+1;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+1;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+1;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+1;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+1;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+1;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+1;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+1;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+1;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+1;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+1;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+1;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+1;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+1;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+1;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+1;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+1;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+1;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+1;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+1;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+1;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+1;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+1;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+1;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+1;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+1;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+1;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+1;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+1;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+1;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+1;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+1;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+1;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+1;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;False;False
+1;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+1;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+1;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+1;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+1;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+1;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+1;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+1;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+1;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+1;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+1;25;штатив для камеры;Зажим для штатива камеры;False;предмет;False;False
+1;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+1;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+1;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+1;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+1;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+1;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+1;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+1;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+1;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+1;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+1;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+1;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+1;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;False;False
+1;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+1;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+1;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+1;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+1;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+1;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+1;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;False;False
+1;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+1;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+1;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+1;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+1;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+1;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+1;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+1;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+1;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+1;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+1;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+1;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+1;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+1;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+1;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+1;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+1;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+1;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+1;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+1;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+1;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+1;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+1;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;False;False
+1;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+1;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+1;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+1;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+1;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+1;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+1;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+1;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+1;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+1;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+1;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+1;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+1;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+1;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+1;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+1;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+1;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;False;False
+1;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+1;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+1;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+1;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+1;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+1;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+1;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+1;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+1;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+1;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+1;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+1;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+1;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+1;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+1;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+1;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+1;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+1;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+1;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+1;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+1;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+1;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+1;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+1;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+1;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+1;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+1;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+1;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+1;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+1;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+1;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+1;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+1;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+1;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+1;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+1;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+1;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+1;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+1;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+1;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+1;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+1;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+1;77;термомтер электронный;Термометр электронный детский;True;опечатка;False;False
+1;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+1;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+1;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+1;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+1;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+1;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+1;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+5;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+5;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+5;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+5;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+5;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+5;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+5;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+5;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+5;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+5;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+5;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+5;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+5;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+5;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+5;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+5;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+5;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+5;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+5;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+5;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+5;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+5;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+5;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+5;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+5;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+5;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+5;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+5;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+5;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+5;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+5;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+5;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+5;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+5;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+5;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+5;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+5;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+5;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+5;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+5;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+5;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+5;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+5;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+5;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+5;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+5;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+5;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+5;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+5;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+5;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+5;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+5;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+5;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+5;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+5;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+5;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+5;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+5;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+5;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+5;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+5;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+5;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+5;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+5;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+5;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+5;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+5;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+5;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+5;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+5;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+5;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+5;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+5;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+5;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+5;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+5;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+5;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+5;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+5;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+5;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+5;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+5;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+5;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+5;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+5;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+5;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+5;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+5;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+5;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+5;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+5;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+5;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+5;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+5;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+5;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+5;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+5;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+5;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+5;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+5;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+5;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+5;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+5;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+5;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+5;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+5;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+5;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+5;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+5;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+5;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+5;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+5;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+5;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+5;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+5;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+5;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+5;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+5;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+5;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+5;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+5;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+5;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+5;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+5;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+5;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+5;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+5;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+5;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+5;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+5;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+5;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+5;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+5;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+5;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+5;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+5;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+5;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+5;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+5;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+5;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+5;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+5;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+5;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+5;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+5;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+5;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+5;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+5;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+5;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+5;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+5;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+5;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+5;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+5;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+5;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+5;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+5;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+5;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+5;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+5;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+10;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+10;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+10;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+10;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+10;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+10;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+10;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+10;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+10;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+10;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+10;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+10;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+10;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+10;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+10;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+10;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+10;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+10;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+10;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+10;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+10;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+10;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+10;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+10;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+10;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+10;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+10;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+10;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+10;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+10;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+10;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+10;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+10;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+10;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+10;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+10;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+10;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+10;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+10;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+10;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+10;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+10;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+10;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+10;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+10;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+10;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+10;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+10;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+10;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+10;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+10;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+10;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+10;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+10;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+10;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+10;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+10;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+10;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+10;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+10;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+10;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+10;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+10;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+10;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+10;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+10;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+10;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+10;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+10;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+10;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+10;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+10;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+10;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+10;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+10;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+10;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+10;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+10;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+10;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+10;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+10;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+10;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+10;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+10;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+10;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+10;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+10;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+10;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+10;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+10;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+10;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+10;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+10;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+10;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+10;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+10;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+10;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+10;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+10;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+10;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+10;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+10;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+10;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+10;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+10;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+10;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+10;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+10;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+10;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+10;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+10;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+10;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+10;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+10;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+10;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+10;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+10;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+10;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+10;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+10;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+10;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+10;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+10;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+10;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+10;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+10;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+10;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+10;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+10;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+10;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+10;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+10;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+10;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+10;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+10;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+10;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+10;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+10;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+10;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+10;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+10;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+10;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+10;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+10;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+10;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+10;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+10;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+10;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+10;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+10;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+10;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+10;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+10;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+10;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+10;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+10;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+10;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+10;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+10;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+10;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+15;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+15;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+15;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+15;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+15;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+15;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+15;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+15;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+15;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+15;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+15;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+15;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+15;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+15;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+15;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+15;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+15;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+15;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+15;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+15;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+15;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+15;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+15;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+15;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+15;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+15;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+15;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+15;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+15;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+15;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+15;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+15;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+15;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+15;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+15;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+15;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+15;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+15;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+15;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+15;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+15;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+15;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+15;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+15;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+15;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+15;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+15;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+15;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+15;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+15;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+15;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+15;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+15;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+15;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+15;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+15;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+15;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+15;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+15;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+15;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+15;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+15;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+15;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+15;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+15;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+15;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+15;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+15;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+15;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+15;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+15;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+15;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+15;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+15;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+15;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+15;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+15;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+15;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+15;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+15;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+15;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+15;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+15;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+15;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+15;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+15;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+15;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+15;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+15;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+15;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+15;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+15;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+15;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+15;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+15;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+15;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+15;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+15;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+15;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+15;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+15;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+15;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+15;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+15;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+15;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+15;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+15;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+15;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+15;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+15;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+15;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+15;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+15;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+15;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+15;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+15;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+15;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+15;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+15;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+15;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+15;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+15;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+15;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+15;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+15;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+15;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+15;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+15;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+15;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+15;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+15;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+15;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+15;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+15;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+15;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+15;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+15;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+15;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+15;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+15;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+15;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+15;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+15;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+15;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+15;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+15;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+15;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+15;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+15;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+15;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+15;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+15;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+15;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+15;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+15;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+15;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+15;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+15;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+15;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+15;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+25;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+25;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+25;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+25;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+25;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+25;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+25;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+25;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+25;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+25;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+25;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+25;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+25;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+25;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+25;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+25;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+25;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+25;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+25;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+25;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+25;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+25;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+25;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+25;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+25;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+25;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+25;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+25;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+25;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+25;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+25;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+25;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+25;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+25;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+25;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+25;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+25;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+25;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+25;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+25;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+25;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+25;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+25;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+25;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+25;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+25;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+25;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+25;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+25;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+25;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+25;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+25;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+25;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+25;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+25;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+25;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+25;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+25;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+25;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+25;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+25;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+25;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+25;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+25;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+25;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+25;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+25;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+25;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+25;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+25;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+25;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+25;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+25;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+25;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+25;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+25;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+25;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+25;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+25;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+25;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+25;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+25;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+25;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+25;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+25;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+25;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+25;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+25;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+25;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+25;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+25;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+25;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+25;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+25;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+25;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+25;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+25;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+25;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+25;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+25;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+25;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+25;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+25;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+25;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+25;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+25;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+25;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+25;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+25;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+25;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+25;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+25;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+25;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+25;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+25;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+25;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+25;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+25;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+25;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+25;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+25;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+25;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+25;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+25;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+25;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+25;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+25;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+25;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+25;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+25;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+25;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+25;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+25;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+25;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+25;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+25;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+25;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+25;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+25;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+25;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+25;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+25;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+25;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+25;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+25;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+25;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+25;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+25;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+25;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+25;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+25;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+25;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+25;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+25;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+25;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+25;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+25;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+25;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+25;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+25;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+50;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+50;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+50;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+50;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+50;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+50;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+50;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+50;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+50;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+50;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+50;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+50;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+50;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+50;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+50;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+50;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+50;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+50;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+50;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+50;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+50;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+50;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+50;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+50;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+50;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+50;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+50;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+50;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+50;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+50;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+50;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+50;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+50;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+50;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+50;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+50;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+50;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+50;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+50;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+50;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+50;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+50;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+50;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+50;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+50;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+50;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+50;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+50;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+50;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+50;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+50;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+50;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+50;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+50;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+50;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+50;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+50;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+50;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+50;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+50;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+50;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+50;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+50;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+50;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+50;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+50;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+50;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+50;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+50;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+50;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+50;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+50;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+50;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+50;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+50;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+50;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+50;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+50;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+50;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+50;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+50;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+50;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+50;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+50;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+50;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+50;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+50;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+50;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+50;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+50;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+50;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+50;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+50;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+50;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+50;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+50;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+50;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+50;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+50;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+50;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+50;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+50;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+50;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+50;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+50;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+50;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+50;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+50;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+50;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+50;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+50;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+50;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+50;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+50;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+50;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+50;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+50;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+50;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+50;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+50;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+50;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+50;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+50;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+50;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+50;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+50;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+50;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+50;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+50;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+50;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+50;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+50;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+50;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+50;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+50;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+50;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+50;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+50;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+50;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+50;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+50;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+50;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+50;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+50;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+50;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+50;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+50;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+50;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+50;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+50;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+50;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+50;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+50;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+50;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+50;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+50;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+50;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+50;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+50;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+50;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+99;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+99;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+99;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+99;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+99;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+99;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+99;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+99;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+99;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+99;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+99;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+99;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+99;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+99;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+99;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+99;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+99;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+99;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+99;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+99;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+99;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+99;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+99;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+99;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+99;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+99;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+99;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+99;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+99;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+99;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+99;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+99;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+99;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+99;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+99;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+99;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+99;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+99;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+99;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+99;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+99;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+99;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+99;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+99;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+99;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+99;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+99;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+99;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+99;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+99;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+99;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+99;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+99;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+99;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+99;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+99;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+99;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+99;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+99;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+99;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+99;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+99;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+99;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+99;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+99;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+99;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+99;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+99;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+99;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+99;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+99;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+99;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+99;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+99;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+99;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+99;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+99;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+99;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+99;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+99;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+99;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+99;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+99;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+99;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+99;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+99;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+99;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+99;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+99;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+99;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+99;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+99;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+99;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+99;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+99;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+99;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+99;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+99;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+99;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+99;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+99;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+99;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+99;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+99;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+99;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+99;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+99;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+99;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+99;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+99;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+99;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+99;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+99;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+99;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+99;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+99;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+99;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+99;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+99;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+99;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+99;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+99;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+99;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+99;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+99;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+99;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+99;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+99;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+99;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+99;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+99;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+99;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+99;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+99;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+99;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+99;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+99;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+99;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+99;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+99;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+99;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+99;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+99;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+99;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+99;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+99;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+99;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+99;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+99;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+99;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+99;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+99;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+99;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+99;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+99;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+99;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+99;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+99;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+99;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+99;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False
+100;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 5G 12/512GB синий;True;сеть;True;True
+100;1;redmi note 13 pro 5g 512 гб;Смартфон Xiaomi Redmi Note 13 Pro 4G 12/512GB синий;False;сеть;False;False
+100;2;pixel 8a 128;Google Pixel 8a 128GB Obsidian;True;индекс;True;True
+100;2;pixel 8a 128;Google Pixel 8 128GB Obsidian;False;индекс;False;False
+100;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro Black;True;совместимость;True;True
+100;3;чехлы для pixel 9 pro;Чехол Spigen для Google Pixel 9 Pro XL Black;False;совместимость;True;True
+100;4;смартфон синий 256 гб;Синий смартфон realme C67 8/256 GB;True;предмет;True;True
+100;4;смартфон синий 256 гб;Синий чехол для смартфона realme C67 8/256 GB;False;предмет;False;False
+100;5;галакси s23 ультра;Samsung Galaxy S23 Ultra 12/512GB черный;True;транслитерация;False;False
+100;5;галакси s23 ультра;Samsung Galaxy S23 FE 8/256GB белый;False;транслитерация;False;False
+100;6;huawei nova 12 se;Смартфон Huawei nova 12 SE;True;модификация;True;True
+100;6;huawei nova 12 se;Смартфон Huawei nova 12i;False;модификация;False;False
+100;7;iphone 14 plus красный;Apple iPhone 14 Plus 128 ГБ Red;True;принадлежность;True;True
+100;7;iphone 14 plus красный;Силиконовая накладка красная для Apple iPhone 14 Plus;False;принадлежность;False;False
+100;8;айфон13 мини;Смартфон Apple iPhone 13 mini 128GB pink;True;слитная запись;False;False
+100;8;айфон13 мини;Смартфон Apple iPhone 13 128GB pink;False;слитная запись;False;False
+100;9;apple watch se 44 мм;Часы Apple Watch SE 44mm Aluminium Case;True;корпус;True;True
+100;9;apple watch se 44 мм;Зарядный кабель для Apple Watch SE 44 мм;False;корпус;False;False
+100;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro Max (6.7);True;габариты;True;True
+100;10;защитное стекло iphone 13 pro max;Защитное стекло на iPhone 13 Pro (6.1);False;габариты;False;False
+100;11;ремонт экрана iphone 12;Ремонт экрана Apple iPhone 12;True;услуга;True;True
+100;11;ремонт экрана iphone 12;Экран для Apple iPhone 12 OLED;False;услуга;False;False
+100;12;iphone 12 mini blue;Телефон Apple iPhone 12 mini blue;True;копия;True;True
+100;12;iphone 12 mini blue;Копия Apple iPhone 12 mini blue на Android;False;копия;False;False
+100;13;кабель type c 2 м;Кабель USB Type-C 200 см;True;длина;True;True
+100;13;кабель type c 2 м;Кабель USB Type-C 20 см;False;длина;False;False
+100;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 64GB;True;объем;True;True
+100;14;usb флешка 64 гб;USB флешка Kingston DataTraveler 16GB;False;объем;False;False
+100;15;чёрные наушники jbl;JBL Tune 510BT беспроводные наушники black;True;принадлежность;True;True
+100;15;чёрные наушники jbl;Амбушюры для JBL Tune 510BT черные;False;принадлежность;False;False
+100;16;планшет xiaomi pad 6;Планшет Xiaomi Pad 6 8/128 WiFi;True;предмет;True;True
+100;16;планшет xiaomi pad 6;Чехол-книжка планшета Xiaomi Pad 6;False;предмет;False;False
+100;17;ssd 2 тб m.2;SSD накопитель M.2 2000GB Kingston NV2;True;компонент;True;True
+100;17;ssd 2 тб m.2;Ноутбук Acer 16GB SSD M.2 2 ТБ;False;компонент;False;False
+100;18;оперативная память ddr5 32 гб;Оперативная память Kingston DDR5 32GB 5600;True;поколение;True;True
+100;18;оперативная память ddr5 32 гб;Оперативная память DDR4 32GB 3200;False;поколение;False;False
+100;19;rtx 4070 ti super;Zotac GeForce RTX4070 Ti Super 16GB;True;индекс;True;True
+100;19;rtx 4070 ti super;Zotac GeForce RTX 4070 Ti 12GB;False;индекс;False;False
+100;20;ноутбку lenovo ideapad;Ноутбук Lenovo IdeaPad Slim 3;True;опечатка;True;True
+100;20;ноутбку lenovo ideapad;Аккумулятор для ноутбука Lenovo IdeaPad;False;опечатка;False;False
+100;21;монитор 27 144 гц;"Монитор LG 27"" 144Hz IPS";True;диагональ;True;True
+100;21;монитор 27 144 гц;"Монитор LG 24"" 144Hz IPS";False;диагональ;False;False
+100;22;canon rf 50mm f1.8;Объектив Canon RF 50 мм F1.8 STM;True;принадлежность;True;True
+100;22;canon rf 50mm f1.8;Бленда для объектива Canon RF 50mm F1.8 STM;False;принадлежность;False;False
+100;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Body;True;комплектация;True;True
+100;23;nikon z6 ii body;Фотоаппарат Nikon Z6 II Kit 24-70mm;False;комплектация;False;False
+100;24;sony a6400 kit;Фотоаппарат Sony A6400 Kit 16-50mm;True;комплектация;True;True
+100;24;sony a6400 kit;Фотоаппарат Sony A6400 Body;False;комплектация;False;False
+100;25;штатив для камеры;Штатив для камеры алюминиевый;True;предмет;True;True
+100;25;штатив для камеры;Зажим для штатива камеры;False;предмет;True;True
+100;26;струны для бас-гитары;Струны для бас-гитары D'Addario;True;расходник;True;True
+100;26;струны для бас-гитары;Бас-гитара Yamaha TRBX;False;расходник;False;False
+100;27;акустическая гитара cort;Cort AD810 акустическая гитара;True;предмет;True;True
+100;27;акустическая гитара cort;Чехол для акустической гитары Cort;False;предмет;False;False
+100;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E373;True;код;True;True
+100;28;синтезатор yamaha psr e373;Синтезатор Yamaha PSR-E383;False;код;False;False
+100;29;микрофон usb;Микрофон USB Fifine K669B;True;тип;True;True
+100;29;микрофон usb;Стойка для USB микрофона Fifine;False;тип;False;False
+100;30;колонка jbl flip 6;Портативная колонка JBL Flip 6;True;тип;True;True
+100;30;колонка jbl flip 6;Чехол для колонки JBL Flip 6;False;тип;False;False
+100;31;чайник электрический 1.7 л;Электрический чайник 1700 мл 2200 Вт;True;объем;True;True
+100;31;чайник электрический 1.7 л;Электрический чайник 1,5 л 2200 Вт;False;объем;False;False
+100;32;холодилник атлант;Холодильник ATLANT ХМ-6024;True;опечатка;True;True
+100;32;холодилник атлант;Полка для холодильника ATLANT;False;опечатка;False;False
+100;33;стиральная машина 7 кг;Стиральная машина LG загрузка 7кг;True;вместимость;True;True
+100;33;стиральная машина 7 кг;Стиральная машина LG загрузка 9кг;False;вместимость;False;False
+100;34;пылесос dreame d10 plus;Робот-пылесос Dreame D10 Plus;True;комплект;True;True
+100;34;пылесос dreame d10 plus;Набор расходников для робота-пылесоса Dreame D10 Plus;False;комплект;False;False
+100;35;мешки для пылесоса;Мешки для пылесоса Bosch 4 шт;True;расходник;True;True
+100;35;мешки для пылесоса;Пылесос Bosch без мешка;False;расходник;True;True
+100;36;фильтр воды brita;Фильтр для воды Brita Marella;True;тип;True;True
+100;36;фильтр воды brita;Картридж для фильтра воды Brita Marella;False;тип;False;False
+100;37;духовой шкаф белый;Духовой шкаф Bosch белый;True;цвет;True;True
+100;37;духовой шкаф белый;Духовой шкаф Bosch черный;False;цвет;False;False
+100;38;фен philips 2 квт;Фен Philips 2000 Вт;True;мощность;True;True
+100;38;фен philips 2 квт;Фен Philips 1200 Вт;False;мощность;False;False
+100;39;посудомоечная машина 45 см;Встраиваемая посудомоечная машина 450 мм;True;длина;True;True
+100;39;посудомоечная машина 45 см;Посудомоечная машина 600 мм;False;длина;False;False
+100;40;телевизор lg 65;"Телевизор LG 65"" OLED";True;предмет;True;True
+100;40;телевизор lg 65;"Пульт для телевизора LG 65"" OLED";False;предмет;False;False
+100;41;лампа led e27 9 вт;Лампа LED E27 9W 4000K;True;цоколь;True;True
+100;41;лампа led e27 9 вт;Лампа LED E14 9W 4000K;False;цоколь;False;False
+100;42;краска белая 10 литров;Краска акриловая белая 10 л;True;объем;False;False
+100;42;краска белая 10 литров;Краска акриловая белая 1 л;False;объем;False;False
+100;43;ламинат дуб 33 класс;Ламинат 33 класс Дуб шато;True;класс;True;True
+100;43;ламинат дуб 33 класс;Ламинат 32 класс Дуб шато;False;класс;False;False
+100;44;цемент м400 50кг;Портландцемент М400 50 кг;True;марка;True;True
+100;44;цемент м400 50кг;Портландцемент М500 50 кг;False;марка;False;False
+100;45;кабель ввг 3х1,5;Кабель ВВГ 3×1.5 черный;True;сечение;True;True
+100;45;кабель ввг 3х1,5;Кабель ВВГ 3×2.5 черный;False;сечение;False;False
+100;46;перфоратор bosch gbh 2-26;Перфоратор Bosch GBH 2-26 DRE;True;деталь;True;True
+100;46;перфоратор bosch gbh 2-26;Якорь для перфоратора Bosch GBH 2-26 DRE;False;деталь;False;False
+100;47;смесители для кухни;Смеситель для кухни с гибким изливом;True;словоформа;True;True
+100;47;смесители для кухни;Аэратор для кухонного смесителя;False;словоформа;False;False
+100;48;плитка 30x60 белая;Плитка белая 30х60 см;True;размер;True;True
+100;48;плитка 30x60 белая;Плитка белая 30х30 см;False;размер;False;False
+100;49;шуруповёрт 18 в;Шуруповерт аккумуляторный 18V;True;предмет;True;True
+100;49;шуруповёрт 18 в;Аккумулятор для шуруповерта 18 В;False;предмет;False;False
+100;50;летние шины 215/60 r17;Летние шины 215/60R17 96V;True;профиль;True;True
+100;50;летние шины 215/60 r17;Летние шины 215/65 R17 99H;False;профиль;False;False
+100;51;комод дуб сонома;Комод четыре ящика Дуб Сонома;True;декор;True;True
+100;51;комод дуб сонома;Комод четыре ящика Дуб Венге;False;декор;False;False
+100;52;стол письменный 120 см;Письменный стол 1200 мм;True;назначение;True;True
+100;52;стол письменный 120 см;Обеденный стол 120 см;False;назначение;False;False
+100;53;матрас 160 на 200;Матрас ортопедический 160х200;True;размер;False;False
+100;53;матрас 160 на 200;Наматрасник 160х200;False;размер;False;False
+100;54;кресло качалка;Кресло-качалка ткань;True;тип;True;True
+100;54;кресло качалка;Чехол на кресло-качалку;False;тип;False;False
+100;55;подушка 50х70;Подушка 50×70 хлопок;True;тип;True;True
+100;55;подушка 50х70;Наволочка на подушку 50х70;False;тип;True;True
+100;56;цепочка серебро 45 см;Цепочка серебро 925 45см;True;длина;True;True
+100;56;цепочка серебро 45 см;Цепочка серебро 925 50см;False;длина;False;False
+100;57;обручальное кольцо 17,5;Обручальное кольцо размер 17.5 золото 585;True;размер;True;True
+100;57;обручальное кольцо 17,5;Обручальное кольцо размер 17 золото 585;False;размер;False;False
+100;58;серьги с жемчугом;Серьги с жемчугом серебро;True;вставка;True;True
+100;58;серьги с жемчугом;Серьги с фианитами серебро;False;вставка;False;False
+100;59;часы casio g-shock;Наручные часы Casio G-Shock GA-2100;True;предмет;True;True
+100;59;часы casio g-shock;Ремешок для часов Casio G-Shock GA-2100;False;предмет;False;False
+100;60;мягкая игрушка кот;Мягкая игрушка кот Басик;True;тип;True;True
+100;60;мягкая игрушка кот;Книга Кот Басик;False;тип;False;False
+100;61;кукла barbie русалка;Кукла Barbie Русалка;True;принадлежность;True;True
+100;61;кукла barbie русалка;Набор одежды для куклы Barbie Русалка;False;принадлежность;False;False
+100;62;lego city 60312;Конструктор LEGO City Полицейская машина 60312;True;аналог;True;True
+100;62;lego city 60312;Конструктор совместим с LEGO City аналог 60312;False;аналог;False;False
+100;63;детская коляска 3 в 1;Детская коляска 3 в 1;True;комплект;True;True
+100;63;детская коляска 3 в 1;Детская коляска 2 в 1;False;комплект;False;False
+100;64;автокресло 9-36 кг;Детское автокресло 9-36 кг с чехлом;True;комплект;True;True
+100;64;автокресло 9-36 кг;Чехол для детского автокресла 9-36 кг;False;комплект;False;False
+100;65;настольная игра имаджинариум;Настольная игра Имаджинариум;True;тип;True;True
+100;65;настольная игра имаджинариум;Протекторы для настольной игры Имаджинариум;False;тип;False;False
+100;66;каркассон дополнение;Дополнение к игре Каркассон Таверны и соборы;True;издание;True;True
+100;66;каркассон дополнение;Каркассон базовая игра;False;издание;False;False
+100;67;геймпад xbox series;Геймпад для Xbox Series X;True;тип;True;True
+100;67;геймпад xbox series;Силиконовый чехол для геймпада Xbox Series X;False;тип;False;False
+100;68;sony playstation 5 slim;Игровая консоль Sony PlayStation 5 Slim;True;тип;True;True
+100;68;sony playstation 5 slim;Подставка для Sony PlayStation 5 Slim;False;тип;False;False
+100;69;книга маленький принц;Книга Маленький принц Антуан де Сент-Экзюпери;True;произведение;True;True
+100;69;книга маленький принц;Пазл Маленький принц 1000 элементов;False;произведение;False;False
+100;70;ручка гелевая синяя;Гелевая ручка синяя 0.5 мм;True;цвет;True;True
+100;70;ручка гелевая синяя;Гелевая ручка черная 0.5 мм;False;цвет;False;False
+100;71;бумага а4 500 листов;Бумага А4 офисная 500 листов;True;количество;True;True
+100;71;бумага а4 500 листов;Бумага А4 офисная 250 листов;False;количество;False;False
+100;72;скобы для степлера 26/6;Скобы для степлера 26/6 1000 шт;True;размер;True;True
+100;72;скобы для степлера 26/6;Скобы для степлера 24/6 1000 шт;False;размер;False;False
+100;73;omron m2 basic тонометр;Тонометр Omron M2 Basic с манжетой;True;принадлежность;True;True
+100;73;omron m2 basic тонометр;Манжета для тонометра Omron M2 Basic;False;принадлежность;False;False
+100;74;манжета для тонометра 22-42;Манжета для тонометра 22-42 см;True;размер;False;False
+100;74;манжета для тонометра 22-42;Манжета для тонометра 22-32 см;False;размер;False;False
+100;75;глюкометр accu chek;Глюкометр Accu-Chek Active;True;расходник;True;True
+100;75;глюкометр accu chek;Тест-полоски для глюкометра Accu-Chek Active;False;расходник;False;False
+100;76;ингалятор компрессорный;Компрессорный ингалятор B.Well;True;тип;True;True
+100;76;ингалятор компрессорный;Маска для компрессорного ингалятора B.Well;False;тип;False;False
+100;77;термомтер электронный;Термометр электронный детский;True;опечатка;True;True
+100;77;термомтер электронный;Термометр жидкостный стеклянный;False;опечатка;False;False
+100;78;кофе в зернах 1 кг;Кофе в зернах 1000 г;True;вид;True;True
+100;78;кофе в зернах 1 кг;Кофе молотый 1000 г;False;вид;False;False
+100;79;корм для котят 400 г;Влажный корм для котят 0,4 кг;True;назначение;True;True
+100;79;корм для котят 400 г;Корм для взрослых кошек 400 г;False;назначение;False;False
+100;80;шампунь детский 250мл;Шампунь детский 250 мл;True;объем;True;True
+100;80;шампунь детский 250мл;Шампунь детский 500 мл;False;объем;False;False

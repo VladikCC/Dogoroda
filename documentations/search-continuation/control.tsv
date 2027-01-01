@@ -1,0 +1,501 @@
+query	title	expected
+фонарь	Фонарь налобный Fenix HM65R	1
+фонарь	Крепление для фонаря Fenix HM65R	0
+налобный фонарь	Фонарь налобный Fenix HM65R	1
+налобный фонарь	Крепление для фонаря Fenix HM65R	0
+fenix hm65r	Фонарь налобный Fenix HM65R	1
+fenix hm65r	Крепление для фонаря Fenix HM65R	0
+HM65R	Фонарь налобный Fenix HM65R	1
+HM65R	Крепление для фонаря Fenix HM65R	0
+феникс hm65r	Фонарь налобный Fenix HM65R	1
+феникс hm65r	Крепление для фонаря Fenix HM65R	0
+кофемолка	Кофемолка Baratza Encore ESP	1
+кофемолка	Жернова для Baratza Encore ESP	0
+baratza encore esp	Кофемолка Baratza Encore ESP	1
+baratza encore esp	Жернова для Baratza Encore ESP	0
+encore esp	Кофемолка Baratza Encore ESP	1
+encore esp	Жернова для Baratza Encore ESP	0
+кофемолка Baratza	Кофемолка Baratza Encore ESP	1
+кофемолка Baratza	Жернова для Baratza Encore ESP	0
+кофемлока ESP	Кофемолка Baratza Encore ESP	1
+кофемлока ESP	Жернова для Baratza Encore ESP	0
+синий шлем	Шлем Giro Agilis MIPS синий	1
+синий шлем	Шлем Giro Agilis MIPS красный	0
+agilis синий	Шлем Giro Agilis MIPS синий	1
+agilis синий	Шлем Giro Agilis MIPS красный	0
+Giro blue	Шлем Giro Agilis MIPS синий	1
+Giro blue	Шлем Giro Agilis MIPS красный	0
+синий MIPS	Шлем Giro Agilis MIPS синий	1
+синий MIPS	Шлем Giro Agilis MIPS красный	0
+шлем giro синий	Шлем Giro Agilis MIPS синий	1
+шлем giro синий	Шлем Giro Agilis MIPS красный	0
+Disto D2	Дальномер Leica Disto D2	1
+Disto D2	Дальномер Leica Disto D1	0
+Leica D2	Дальномер Leica Disto D2	1
+Leica D2	Дальномер Leica Disto D1	0
+D2 disto leica	Дальномер Leica Disto D2	1
+D2 disto leica	Дальномер Leica Disto D1	0
+дальномер d2	Дальномер Leica Disto D2	1
+дальномер d2	Дальномер Leica Disto D1	0
+лейка дисто D2	Дальномер Leica Disto D2	1
+лейка дисто D2	Дальномер Leica Disto D1	0
+машинка для стрижки	Машинка для стрижки Wahl Magic Clip	1
+машинка для стрижки	Нож для машинки Wahl Magic Clip	0
+Wahl Magic Clip	Машинка для стрижки Wahl Magic Clip	1
+Wahl Magic Clip	Нож для машинки Wahl Magic Clip	0
+magic clip	Машинка для стрижки Wahl Magic Clip	1
+magic clip	Нож для машинки Wahl Magic Clip	0
+машинка Wahl	Машинка для стрижки Wahl Magic Clip	1
+машинка Wahl	Нож для машинки Wahl Magic Clip	0
+стрижка Wahl	Машинка для стрижки Wahl Magic Clip	1
+стрижка Wahl	Нож для машинки Wahl Magic Clip	0
+viltrox fuji	Объектив Viltrox 56mm F1.4 Fuji X	1
+viltrox fuji	Объектив Viltrox 56mm F1.4 Sony E	0
+объектив Fuji X	Объектив Viltrox 56mm F1.4 Fuji X	1
+объектив Fuji X	Объектив Viltrox 56mm F1.4 Sony E	0
+Fuji X 56mm	Объектив Viltrox 56mm F1.4 Fuji X	1
+Fuji X 56mm	Объектив Viltrox 56mm F1.4 Sony E	0
+viltrox 56 мм fuji	Объектив Viltrox 56mm F1.4 Fuji X	1
+viltrox 56 мм fuji	Объектив Viltrox 56mm F1.4 Sony E	0
+Fuji 56	Объектив Viltrox 56mm F1.4 Fuji X	1
+Fuji 56	Объектив Viltrox 56mm F1.4 Sony E	0
+термос 750 мл	Термос Stanley Adventure 750 мл	1
+термос 750 мл	Термос Stanley Adventure 500 мл	0
+stanley 0.75 л	Термос Stanley Adventure 750 мл	1
+stanley 0.75 л	Термос Stanley Adventure 500 мл	0
+термос 0,75л	Термос Stanley Adventure 750 мл	1
+термос 0,75л	Термос Stanley Adventure 500 мл	0
+adventure 750ml	Термос Stanley Adventure 750 мл	1
+adventure 750ml	Термос Stanley Adventure 500 мл	0
+750 мл Stanley	Термос Stanley Adventure 750 мл	1
+750 мл Stanley	Термос Stanley Adventure 500 мл	0
+TN-2420	Картридж Brother TN-2420	1
+TN-2420	Барабан Brother DR-2400	0
+картридж	Картридж Brother TN-2420	1
+картридж	Барабан Brother DR-2400	0
+картридж Brother	Картридж Brother TN-2420	1
+картридж Brother	Барабан Brother DR-2400	0
+brother tn2420	Картридж Brother TN-2420	1
+brother tn2420	Барабан Brother DR-2400	0
+картриджи brother	Картридж Brother TN-2420	1
+картриджи brother	Барабан Brother DR-2400	0
+сканер	Сканер Plustek OpticFilm 8200i	1
+сканер	Ремонт сканера Plustek OpticFilm 8200i	0
+8200i	Сканер Plustek OpticFilm 8200i	1
+8200i	Ремонт сканера Plustek OpticFilm 8200i	0
+plustek 8200i	Сканер Plustek OpticFilm 8200i	1
+plustek 8200i	Ремонт сканера Plustek OpticFilm 8200i	0
+opticfilm	Сканер Plustek OpticFilm 8200i	1
+opticfilm	Ремонт сканера Plustek OpticFilm 8200i	0
+сканер plustek	Сканер Plustek OpticFilm 8200i	1
+сканер plustek	Ремонт сканера Plustek OpticFilm 8200i	0
+ZED-10FX	Микшер Allen Heath ZED-10FX	1
+ZED-10FX	Микшер Allen Heath ZED-10	0
+zed10fx	Микшер Allen Heath ZED-10FX	1
+zed10fx	Микшер Allen Heath ZED-10	0
+allen zed-10fx	Микшер Allen Heath ZED-10FX	1
+allen zed-10fx	Микшер Allen Heath ZED-10	0
+микшер 10FX	Микшер Allen Heath ZED-10FX	1
+микшер 10FX	Микшер Allen Heath ZED-10	0
+Heath ZED-10FX	Микшер Allen Heath ZED-10FX	1
+Heath ZED-10FX	Микшер Allen Heath ZED-10	0
+пылесос	Пылесос Tineco Floor One S6	1
+пылесос	Валик для Tineco Floor One S6	0
+tineco floor one s6	Пылесос Tineco Floor One S6	1
+tineco floor one s6	Валик для Tineco Floor One S6	0
+floor one s6	Пылесос Tineco Floor One S6	1
+floor one s6	Валик для Tineco Floor One S6	0
+Tineco S6	Пылесос Tineco Floor One S6	1
+Tineco S6	Валик для Tineco Floor One S6	0
+пылесос tineco	Пылесос Tineco Floor One S6	1
+пылесос tineco	Валик для Tineco Floor One S6	0
+рюкзак 32 л	Рюкзак Deuter Futura 32 л	1
+рюкзак 32 л	Рюкзак Deuter Futura 24 л	0
+deuter 32	Рюкзак Deuter Futura 32 л	1
+deuter 32	Рюкзак Deuter Futura 24 л	0
+futura 32l	Рюкзак Deuter Futura 32 л	1
+futura 32l	Рюкзак Deuter Futura 24 л	0
+32 л deuter	Рюкзак Deuter Futura 32 л	1
+32 л deuter	Рюкзак Deuter Futura 24 л	0
+Deuter Futura 32	Рюкзак Deuter Futura 32 л	1
+Deuter Futura 32	Рюкзак Deuter Futura 24 л	0
+RP2301FCX	Фрезер Makita RP2301FCX	1
+RP2301FCX	Фрезер Makita RP2300FC	0
+макита RP2301FCX	Фрезер Makita RP2301FCX	1
+макита RP2301FCX	Фрезер Makita RP2300FC	0
+фрезер RP2301FCX	Фрезер Makita RP2301FCX	1
+фрезер RP2301FCX	Фрезер Makita RP2300FC	0
+Makita RP2301FCX	Фрезер Makita RP2301FCX	1
+Makita RP2301FCX	Фрезер Makita RP2300FC	0
+RP2301FCX makita	Фрезер Makita RP2301FCX	1
+RP2301FCX makita	Фрезер Makita RP2300FC	0
+секатор	Секатор Fiskars P90	1
+секатор	Пружина для секатора Fiskars P90	0
+Fiskars P90	Секатор Fiskars P90	1
+Fiskars P90	Пружина для секатора Fiskars P90	0
+p90	Секатор Fiskars P90	1
+p90	Пружина для секатора Fiskars P90	0
+секаторы fiskars	Секатор Fiskars P90	1
+секаторы fiskars	Пружина для секатора Fiskars P90	0
+фискарс P90	Секатор Fiskars P90	1
+фискарс P90	Пружина для секатора Fiskars P90	0
+гриль	Гриль Weber Q1200	1
+гриль	Чехол Weber для гриля Q1200	0
+weber Q1200	Гриль Weber Q1200	1
+weber Q1200	Чехол Weber для гриля Q1200	0
+Q1200	Гриль Weber Q1200	1
+Q1200	Чехол Weber для гриля Q1200	0
+гриль вебер	Гриль Weber Q1200	1
+гриль вебер	Чехол Weber для гриля Q1200	0
+гриль Weber	Гриль Weber Q1200	1
+гриль Weber	Чехол Weber для гриля Q1200	0
+reveal 7	Эхолот Lowrance Hook Reveal 7	1
+reveal 7	Эхолот Lowrance Hook Reveal 9	0
+lowrance 7	Эхолот Lowrance Hook Reveal 7	1
+lowrance 7	Эхолот Lowrance Hook Reveal 9	0
+эхолот 7	Эхолот Lowrance Hook Reveal 7	1
+эхолот 7	Эхолот Lowrance Hook Reveal 9	0
+Hook reveal 7	Эхолот Lowrance Hook Reveal 7	1
+Hook reveal 7	Эхолот Lowrance Hook Reveal 9	0
+7 reveal hook	Эхолот Lowrance Hook Reveal 7	1
+7 reveal hook	Эхолот Lowrance Hook Reveal 9	0
+гитара	Гитара Cort Earth 70	1
+гитара	Струны для гитары Cort Earth 70	0
+cort earth 70	Гитара Cort Earth 70	1
+cort earth 70	Струны для гитары Cort Earth 70	0
+earth 70	Гитара Cort Earth 70	1
+earth 70	Струны для гитары Cort Earth 70	0
+гитара корт	Гитара Cort Earth 70	1
+гитара корт	Струны для гитары Cort Earth 70	0
+гитары cort	Гитара Cort Earth 70	1
+гитары cort	Струны для гитары Cort Earth 70	0
+синтезатор	Синтезатор Korg Kross 2	1
+синтезатор	Сумка для Korg Kross 2	0
+korg kross 2	Синтезатор Korg Kross 2	1
+korg kross 2	Сумка для Korg Kross 2	0
+kross 2	Синтезатор Korg Kross 2	1
+kross 2	Сумка для Korg Kross 2	0
+синтезаторы Korg	Синтезатор Korg Kross 2	1
+синтезаторы Korg	Сумка для Korg Kross 2	0
+Korg синтезатор	Синтезатор Korg Kross 2	1
+Korg синтезатор	Сумка для Korg Kross 2	0
+podmic usb	Микрофон Rode PodMic USB	1
+podmic usb	Микрофон Rode PodMic XLR	0
+USB Rode	Микрофон Rode PodMic USB	1
+USB Rode	Микрофон Rode PodMic XLR	0
+микрофон usb	Микрофон Rode PodMic USB	1
+микрофон usb	Микрофон Rode PodMic XLR	0
+rode podmic usb	Микрофон Rode PodMic USB	1
+rode podmic usb	Микрофон Rode PodMic XLR	0
+usb микрофоны	Микрофон Rode PodMic USB	1
+usb микрофоны	Микрофон Rode PodMic XLR	0
+принтер этикеток	Принтер этикеток Zebra ZD421	1
+принтер этикеток	Термоголовка для Zebra ZD421	0
+zebra zd421	Принтер этикеток Zebra ZD421	1
+zebra zd421	Термоголовка для Zebra ZD421	0
+ZD421	Принтер этикеток Zebra ZD421	1
+ZD421	Термоголовка для Zebra ZD421	0
+принтер Zebra	Принтер этикеток Zebra ZD421	1
+принтер Zebra	Термоголовка для Zebra ZD421	0
+принетр zebra	Принтер этикеток Zebra ZD421	1
+принетр zebra	Термоголовка для Zebra ZD421	0
+ботинки 43	Ботинки Salomon Quest 4 размер 43	1
+ботинки 43	Ботинки Salomon Quest 4 размер 42	0
+Salomon 43	Ботинки Salomon Quest 4 размер 43	1
+Salomon 43	Ботинки Salomon Quest 4 размер 42	0
+Quest 43	Ботинки Salomon Quest 4 размер 43	1
+Quest 43	Ботинки Salomon Quest 4 размер 42	0
+размер 43 salomon	Ботинки Salomon Quest 4 размер 43	1
+размер 43 salomon	Ботинки Salomon Quest 4 размер 42	0
+quest 4 43	Ботинки Salomon Quest 4 размер 43	1
+quest 4 43	Ботинки Salomon Quest 4 размер 42	0
+scout 3	Палатка Tramp Scout 3	1
+scout 3	Палатка Tramp Scout 2	0
+tramp 3	Палатка Tramp Scout 3	1
+tramp 3	Палатка Tramp Scout 2	0
+палатка 3	Палатка Tramp Scout 3	1
+палатка 3	Палатка Tramp Scout 2	0
+tramp scout 3	Палатка Tramp Scout 3	1
+tramp scout 3	Палатка Tramp Scout 2	0
+скаут 3	Палатка Tramp Scout 3	1
+скаут 3	Палатка Tramp Scout 2	0
+коврик 6 мм	Коврик для йоги Manduka Pro 6 мм	1
+коврик 6 мм	Коврик для йоги Manduka Pro 4 мм	0
+Manduka 6mm	Коврик для йоги Manduka Pro 6 мм	1
+Manduka 6mm	Коврик для йоги Manduka Pro 4 мм	0
+6 мм йога	Коврик для йоги Manduka Pro 6 мм	1
+6 мм йога	Коврик для йоги Manduka Pro 4 мм	0
+6мм pro	Коврик для йоги Manduka Pro 6 мм	1
+6мм pro	Коврик для йоги Manduka Pro 4 мм	0
+коврик для йоги 6мм	Коврик для йоги Manduka Pro 6 мм	1
+коврик для йоги 6мм	Коврик для йоги Manduka Pro 4 мм	0
+часы	Часы Suunto Race S titanium	1
+часы	Защитное стекло для Suunto Race S titanium	0
+suunto race s	Часы Suunto Race S titanium	1
+suunto race s	Защитное стекло для Suunto Race S titanium	0
+race s titanium	Часы Suunto Race S titanium	1
+race s titanium	Защитное стекло для Suunto Race S titanium	0
+суунто race s	Часы Suunto Race S titanium	1
+суунто race s	Защитное стекло для Suunto Race S titanium	0
+часы Suunto	Часы Suunto Race S titanium	1
+часы Suunto	Защитное стекло для Suunto Race S titanium	0
+мяч 7	Мяч Molten BG4500 размер 7	1
+мяч 7	Мяч Molten BG4500 размер 6	0
+molten 7	Мяч Molten BG4500 размер 7	1
+molten 7	Мяч Molten BG4500 размер 6	0
+BG4500 7	Мяч Molten BG4500 размер 7	1
+BG4500 7	Мяч Molten BG4500 размер 6	0
+мяч размер 7	Мяч Molten BG4500 размер 7	1
+мяч размер 7	Мяч Molten BG4500 размер 6	0
+molten размер 7	Мяч Molten BG4500 размер 7	1
+molten размер 7	Мяч Molten BG4500 размер 6	0
+коньки	Коньки Bauer Vapor X3	1
+коньки	Лезвия для Bauer Vapor X3	0
+bauer vapor x3	Коньки Bauer Vapor X3	1
+bauer vapor x3	Лезвия для Bauer Vapor X3	0
+vapor x3	Коньки Bauer Vapor X3	1
+vapor x3	Лезвия для Bauer Vapor X3	0
+коньки bauer	Коньки Bauer Vapor X3	1
+коньки bauer	Лезвия для Bauer Vapor X3	0
+bauer x3	Коньки Bauer Vapor X3	1
+bauer x3	Лезвия для Bauer Vapor X3	0
+бинокль 10х50	Бинокль Nikon Aculon 10x50	1
+бинокль 10х50	Бинокль Nikon Aculon 8x42	0
+Aculon 10x50	Бинокль Nikon Aculon 10x50	1
+Aculon 10x50	Бинокль Nikon Aculon 8x42	0
+Nikon 10x50	Бинокль Nikon Aculon 10x50	1
+Nikon 10x50	Бинокль Nikon Aculon 8x42	0
+10x50	Бинокль Nikon Aculon 10x50	1
+10x50	Бинокль Nikon Aculon 8x42	0
+10×50 бинокль	Бинокль Nikon Aculon 10x50	1
+10×50 бинокль	Бинокль Nikon Aculon 8x42	0
+штатив	Штатив Manfrotto Befree Advanced	1
+штатив	Площадка для штатива Manfrotto Befree Advanced	0
+manfrotto befree advanced	Штатив Manfrotto Befree Advanced	1
+manfrotto befree advanced	Площадка для штатива Manfrotto Befree Advanced	0
+befree advanced	Штатив Manfrotto Befree Advanced	1
+befree advanced	Площадка для штатива Manfrotto Befree Advanced	0
+штативы manfrotto	Штатив Manfrotto Befree Advanced	1
+штативы manfrotto	Площадка для штатива Manfrotto Befree Advanced	0
+штатив Befree	Штатив Manfrotto Befree Advanced	1
+штатив Befree	Площадка для штатива Manfrotto Befree Advanced	0
+камера	Камера Insta360 Ace Pro 2	1
+камера	Аккумулятор для Insta360 Ace Pro 2	0
+insta360 ace pro 2	Камера Insta360 Ace Pro 2	1
+insta360 ace pro 2	Аккумулятор для Insta360 Ace Pro 2	0
+ace pro 2	Камера Insta360 Ace Pro 2	1
+ace pro 2	Аккумулятор для Insta360 Ace Pro 2	0
+камера insta360	Камера Insta360 Ace Pro 2	1
+камера insta360	Аккумулятор для Insta360 Ace Pro 2	0
+инста360 ace pro 2	Камера Insta360 Ace Pro 2	1
+инста360 ace pro 2	Аккумулятор для Insta360 Ace Pro 2	0
+дрон	Дрон Autel Evo Nano Plus	1
+дрон	Пропеллеры для Autel Evo Nano Plus	0
+autel evo nano plus	Дрон Autel Evo Nano Plus	1
+autel evo nano plus	Пропеллеры для Autel Evo Nano Plus	0
+evo nano plus	Дрон Autel Evo Nano Plus	1
+evo nano plus	Пропеллеры для Autel Evo Nano Plus	0
+дрон autel	Дрон Autel Evo Nano Plus	1
+дрон autel	Пропеллеры для Autel Evo Nano Plus	0
+nano plus autel	Дрон Autel Evo Nano Plus	1
+nano plus autel	Пропеллеры для Autel Evo Nano Plus	0
+merries 64	Подгузники Merries M 64 шт	1
+merries 64	Подгузники Merries M 52 шт	0
+подгузники 64 шт	Подгузники Merries M 64 шт	1
+подгузники 64 шт	Подгузники Merries M 52 шт	0
+M 64	Подгузники Merries M 64 шт	1
+M 64	Подгузники Merries M 52 шт	0
+64шт merries	Подгузники Merries M 64 шт	1
+64шт merries	Подгузники Merries M 52 шт	0
+подгузники merries M 64	Подгузники Merries M 64 шт	1
+подгузники merries M 64	Подгузники Merries M 52 шт	0
+коляска	Коляска Joie Litetrax 4	1
+коляска	Дождевик для Joie Litetrax 4	0
+joie litetrax 4	Коляска Joie Litetrax 4	1
+joie litetrax 4	Дождевик для Joie Litetrax 4	0
+litetrax 4	Коляска Joie Litetrax 4	1
+litetrax 4	Дождевик для Joie Litetrax 4	0
+коляски joie	Коляска Joie Litetrax 4	1
+коляски joie	Дождевик для Joie Litetrax 4	0
+коляска litetrax	Коляска Joie Litetrax 4	1
+коляска litetrax	Дождевик для Joie Litetrax 4	0
+Cobi 2530	Конструктор Cobi 2530	1
+Cobi 2530	Конструктор Cobi 2531	0
+конструктор 2530	Конструктор Cobi 2530	1
+конструктор 2530	Конструктор Cobi 2531	0
+2530	Конструктор Cobi 2530	1
+2530	Конструктор Cobi 2531	0
+2530 коби	Конструктор Cobi 2530	1
+2530 коби	Конструктор Cobi 2531	0
+конструкторы Cobi 2530	Конструктор Cobi 2530	1
+конструкторы Cobi 2530	Конструктор Cobi 2531	0
+Азул	Настольная игра Азул	1
+Азул	Органайзер для игры Азул	0
+настольная игра	Настольная игра Азул	1
+настольная игра	Органайзер для игры Азул	0
+игра азул	Настольная игра Азул	1
+игра азул	Органайзер для игры Азул	0
+настолка Азул	Настольная игра Азул	1
+настолка Азул	Органайзер для игры Азул	0
+настольные игры	Настольная игра Азул	1
+настольные игры	Органайзер для игры Азул	0
+Дюна	Дюна Фрэнк Герберт книга	1
+Дюна	Закладка для книги Дюна Фрэнк Герберт	0
+Герберт Дюна	Дюна Фрэнк Герберт книга	1
+Герберт Дюна	Закладка для книги Дюна Фрэнк Герберт	0
+книга Дюна	Дюна Фрэнк Герберт книга	1
+книга Дюна	Закладка для книги Дюна Фрэнк Герберт	0
+Фрэнк Герберт	Дюна Фрэнк Герберт книга	1
+Фрэнк Герберт	Закладка для книги Дюна Фрэнк Герберт	0
+Дюна Герберт книга	Дюна Фрэнк Герберт книга	1
+Дюна Герберт книга	Закладка для книги Дюна Фрэнк Герберт	0
+карандаш 0.5	Карандаш механический Pentel GraphGear 0.5 мм	1
+карандаш 0.5	Карандаш механический Pentel GraphGear 0.7 мм	0
+pentel 0,5 мм	Карандаш механический Pentel GraphGear 0.5 мм	1
+pentel 0,5 мм	Карандаш механический Pentel GraphGear 0.7 мм	0
+graphgear 0.5	Карандаш механический Pentel GraphGear 0.5 мм	1
+graphgear 0.5	Карандаш механический Pentel GraphGear 0.7 мм	0
+0.5 мм pentel	Карандаш механический Pentel GraphGear 0.5 мм	1
+0.5 мм pentel	Карандаш механический Pentel GraphGear 0.7 мм	0
+механический 0,5	Карандаш механический Pentel GraphGear 0.5 мм	1
+механический 0,5	Карандаш механический Pentel GraphGear 0.7 мм	0
+папка 80	Папка архивная A4 80 мм	1
+папка 80	Папка архивная A4 50 мм	0
+архивная 80мм	Папка архивная A4 80 мм	1
+архивная 80мм	Папка архивная A4 50 мм	0
+A4 80 мм	Папка архивная A4 80 мм	1
+A4 80 мм	Папка архивная A4 50 мм	0
+папка А4 80мм	Папка архивная A4 80 мм	1
+папка А4 80мм	Папка архивная A4 50 мм	0
+80 mm папка	Папка архивная A4 80 мм	1
+80 mm папка	Папка архивная A4 50 мм	0
+бумага A3	Бумага акварельная A3 300 г/м2	1
+бумага A3	Бумага акварельная A4 300 г/м2	0
+акварельная А3	Бумага акварельная A3 300 г/м2	1
+акварельная А3	Бумага акварельная A4 300 г/м2	0
+А3 300	Бумага акварельная A3 300 г/м2	1
+А3 300	Бумага акварельная A4 300 г/м2	0
+A3 бумага 300 г	Бумага акварельная A3 300 г/м2	1
+A3 бумага 300 г	Бумага акварельная A4 300 г/м2	0
+a3	Бумага акварельная A3 300 г/м2	1
+a3	Бумага акварельная A4 300 г/м2	0
+матрас 160х200	Матрас Орматек Flex 160x200	1
+матрас 160х200	Матрас Орматек Flex 180x200	0
+Орматек 160x200	Матрас Орматек Flex 160x200	1
+Орматек 160x200	Матрас Орматек Flex 180x200	0
+Flex 160×200	Матрас Орматек Flex 160x200	1
+Flex 160×200	Матрас Орматек Flex 180x200	0
+160x200	Матрас Орматек Flex 160x200	1
+160x200	Матрас Орматек Flex 180x200	0
+матрас 160 на 200	Матрас Орматек Flex 160x200	1
+матрас 160 на 200	Матрас Орматек Flex 180x200	0
+комод дуб беленый	Комод Лофт дуб беленый	1
+комод дуб беленый	Комод Лофт дуб венге	0
+лофт беленый	Комод Лофт дуб беленый	1
+лофт беленый	Комод Лофт дуб венге	0
+дуб белёный	Комод Лофт дуб беленый	1
+дуб белёный	Комод Лофт дуб венге	0
+беленый комод	Комод Лофт дуб беленый	1
+беленый комод	Комод Лофт дуб венге	0
+комоды лофт дуб беленый	Комод Лофт дуб беленый	1
+комоды лофт дуб беленый	Комод Лофт дуб венге	0
+стул серый	Стул барный Signal H95 серый	1
+стул серый	Стул барный Signal H95 черный	0
+H95 grey	Стул барный Signal H95 серый	1
+H95 grey	Стул барный Signal H95 черный	0
+барный серый	Стул барный Signal H95 серый	1
+барный серый	Стул барный Signal H95 черный	0
+серый signal	Стул барный Signal H95 серый	1
+серый signal	Стул барный Signal H95 черный	0
+серый стул H95	Стул барный Signal H95 серый	1
+серый стул H95	Стул барный Signal H95 черный	0
+FNe 4625	Морозильник Liebherr FNe 4625	1
+FNe 4625	Морозильник Liebherr FNe 4626	0
+liebherr 4625	Морозильник Liebherr FNe 4625	1
+liebherr 4625	Морозильник Liebherr FNe 4626	0
+4625	Морозильник Liebherr FNe 4625	1
+4625	Морозильник Liebherr FNe 4626	0
+морозильник 4625	Морозильник Liebherr FNe 4625	1
+морозильник 4625	Морозильник Liebherr FNe 4626	0
+либхер 4625	Морозильник Liebherr FNe 4625	1
+либхер 4625	Морозильник Liebherr FNe 4626	0
+варочная поверхность	Варочная поверхность Gorenje IT643BCSC	1
+варочная поверхность	Стекло для Gorenje IT643BCSC	0
+IT643BCSC	Варочная поверхность Gorenje IT643BCSC	1
+IT643BCSC	Стекло для Gorenje IT643BCSC	0
+Gorenje IT643BCSC	Варочная поверхность Gorenje IT643BCSC	1
+Gorenje IT643BCSC	Стекло для Gorenje IT643BCSC	0
+варочная панель Gorenje	Варочная поверхность Gorenje IT643BCSC	1
+варочная панель Gorenje	Стекло для Gorenje IT643BCSC	0
+поверхность Gorenje	Варочная поверхность Gorenje IT643BCSC	1
+поверхность Gorenje	Стекло для Gorenje IT643BCSC	0
+ингалятор	Ингалятор B.Well PRO-110	1
+ингалятор	Маска для ингалятора B.Well PRO-110	0
+b.well pro-110	Ингалятор B.Well PRO-110	1
+b.well pro-110	Маска для ингалятора B.Well PRO-110	0
+PRO-110	Ингалятор B.Well PRO-110	1
+PRO-110	Маска для ингалятора B.Well PRO-110	0
+ингаляторы b.well	Ингалятор B.Well PRO-110	1
+ингаляторы b.well	Маска для ингалятора B.Well PRO-110	0
+ингалятор PRO-110	Ингалятор B.Well PRO-110	1
+ингалятор PRO-110	Маска для ингалятора B.Well PRO-110	0
+глюкометр	Глюкометр Contour Plus One	1
+глюкометр	Тест-полоски для Contour Plus One	0
+contour plus one	Глюкометр Contour Plus One	1
+contour plus one	Тест-полоски для Contour Plus One	0
+глюкометр contour	Глюкометр Contour Plus One	1
+глюкометр contour	Тест-полоски для Contour Plus One	0
+глюкометры	Глюкометр Contour Plus One	1
+глюкометры	Тест-полоски для Contour Plus One	0
+контур плюс уан	Глюкометр Contour Plus One	1
+контур плюс уан	Тест-полоски для Contour Plus One	0
+слуховой аппарат	Слуховой аппарат Phonak P50	1
+слуховой аппарат	Батарейки для Phonak P50	0
+Phonak P50	Слуховой аппарат Phonak P50	1
+Phonak P50	Батарейки для Phonak P50	0
+аппарат P50	Слуховой аппарат Phonak P50	1
+аппарат P50	Батарейки для Phonak P50	0
+слуховые аппараты	Слуховой аппарат Phonak P50	1
+слуховые аппараты	Батарейки для Phonak P50	0
+P50 phonak	Слуховой аппарат Phonak P50	1
+P50 phonak	Батарейки для Phonak P50	0
+кабель 2 м	Кабель Ugreen USB-C 2 м	1
+кабель 2 м	Кабель Ugreen USB-C 1 м	0
+ugreen 2м	Кабель Ugreen USB-C 2 м	1
+ugreen 2м	Кабель Ugreen USB-C 1 м	0
+usb-c 2m	Кабель Ugreen USB-C 2 м	1
+usb-c 2m	Кабель Ugreen USB-C 1 м	0
+кабели 2 метра	Кабель Ugreen USB-C 2 м	1
+кабели 2 метра	Кабель Ugreen USB-C 1 м	0
+2 м ugreen	Кабель Ugreen USB-C 2 м	1
+2 м ugreen	Кабель Ugreen USB-C 1 м	0
+SSD 2 ТБ	SSD Solidigm P44 Pro 2TB	1
+SSD 2 ТБ	SSD Solidigm P44 Pro 1TB	0
+solidigm 2tb	SSD Solidigm P44 Pro 2TB	1
+solidigm 2tb	SSD Solidigm P44 Pro 1TB	0
+P44 pro 2 тб	SSD Solidigm P44 Pro 2TB	1
+P44 pro 2 тб	SSD Solidigm P44 Pro 1TB	0
+2TB SSD	SSD Solidigm P44 Pro 2TB	1
+2TB SSD	SSD Solidigm P44 Pro 1TB	0
+p44 2tb	SSD Solidigm P44 Pro 2TB	1
+p44 2tb	SSD Solidigm P44 Pro 1TB	0
+планшет	Планшет Honor Pad X9 128GB	1
+планшет	Чехол для Honor Pad X9 128GB	0
+honor pad x9	Планшет Honor Pad X9 128GB	1
+honor pad x9	Чехол для Honor Pad X9 128GB	0
+Pad X9 128	Планшет Honor Pad X9 128GB	1
+Pad X9 128	Чехол для Honor Pad X9 128GB	0
+хонор pad x9	Планшет Honor Pad X9 128GB	1
+хонор pad x9	Чехол для Honor Pad X9 128GB	0
+планшет Honor 128 гб	Планшет Honor Pad X9 128GB	1
+планшет Honor 128 гб	Чехол для Honor Pad X9 128GB	0
+наушники	Наушники Nothing Ear 2024	1
+наушники	Кейс для Nothing Ear 2024	0
+nothing ear 2024	Наушники Nothing Ear 2024	1
+nothing ear 2024	Кейс для Nothing Ear 2024	0
+Ear 2024	Наушники Nothing Ear 2024	1
+Ear 2024	Кейс для Nothing Ear 2024	0
+наушники nothing	Наушники Nothing Ear 2024	1
+наушники nothing	Кейс для Nothing Ear 2024	0
+нaушники nothing	Наушники Nothing Ear 2024	1
+нaушники nothing	Кейс для Nothing Ear 2024	0

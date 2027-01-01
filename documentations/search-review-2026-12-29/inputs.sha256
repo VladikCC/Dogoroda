@@ -1,0 +1,12 @@
+4f9e5bed0f07b5a65baf0eb0a5619794436192a189134f1fcac7c69fefc7b7ec  documentations/search-audit-2026-12-29/control.csv
+b7de60747bfd512146c3bad6972633cf504b617f578f8edadebd962f996b60a5  documentations/search-audit-2026-12-29/filters.csv
+262234a07e0e597fa9b06154181a55c1e7ebfbb4a3c936b05470cd5d8501b800  documentations/search-audit-2026-12-29/offers.csv
+0cfdb6b93aaa4c43fb19d6f51774dceccc7292a00396d44481e6682de59d62ee  documentations/search-audit-2026-12-29/queries.csv
+92093b0d6b8929e6121bd9fa5a379078a745d3ae442e2e768e3f9c9ecdb0761f  documentations/search-audit-2026-12-29/sources.csv
+6785b12805bbdd1ec57b4272c0736327ac960e42a410e8f146834571b37f6174  documentations/search-audit-2026-12-29/snapshot.jsonl.gz
+1ae653bb8e61e71726c4cee7bb5ed35d4922143c2af5f137106c2f7fe8e1ae83  documentations/search-audit-2026-12-29/semantic/candidates.csv
+553ba68d51e536ccca29f7a417aaea0be1ad8de4fa11cee3c5041260b529238b  documentations/search-audit-2026-12-29/semantic/decisions.csv
+8ac11b11ab6c1547d5d2c9a2826345ab8fb7b1e737e2bbfa1fb07c65b7506b8b  documentations/search-audit-2026-12-29/semantic/groups.csv
+eaf9da11c06b3bf78e8279c52129be860caaefbe7037e5eee22e8648e874138a  documentations/search-audit-2026-12-29/semantic/queries.csv
+c8922731d5332c546bfab00850ef53f72a9a7b80c017397b4d1e88cadb688a1c  documentations/search-audit-2026-12-29/semantic/recovered.csv
+fe1c69e24333b0b79daf65a44d95087015d629877e63578ea1915585ec346a8b  documentations/search-audit-2026-12-29/semantic/unclear.csv

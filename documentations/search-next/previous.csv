@@ -1,0 +1,501 @@
+﻿id;query;title;expected;before;after
+1;фонарь;Фонарь налобный Fenix HM65R;True;True;True
+2;фонарь;Крепление для фонаря Fenix HM65R;False;False;False
+3;налобный фонарь;Фонарь налобный Fenix HM65R;True;True;True
+4;налобный фонарь;Крепление для фонаря Fenix HM65R;False;False;False
+5;fenix hm65r;Фонарь налобный Fenix HM65R;True;True;True
+6;fenix hm65r;Крепление для фонаря Fenix HM65R;False;False;False
+7;HM65R;Фонарь налобный Fenix HM65R;True;True;True
+8;HM65R;Крепление для фонаря Fenix HM65R;False;False;False
+9;феникс hm65r;Фонарь налобный Fenix HM65R;True;False;True
+10;феникс hm65r;Крепление для фонаря Fenix HM65R;False;False;False
+11;кофемолка;Кофемолка Baratza Encore ESP;True;True;True
+12;кофемолка;Жернова для Baratza Encore ESP;False;False;False
+13;baratza encore esp;Кофемолка Baratza Encore ESP;True;True;True
+14;baratza encore esp;Жернова для Baratza Encore ESP;False;False;False
+15;encore esp;Кофемолка Baratza Encore ESP;True;True;True
+16;encore esp;Жернова для Baratza Encore ESP;False;False;False
+17;кофемолка Baratza;Кофемолка Baratza Encore ESP;True;True;True
+18;кофемолка Baratza;Жернова для Baratza Encore ESP;False;False;False
+19;кофемлока ESP;Кофемолка Baratza Encore ESP;True;True;True
+20;кофемлока ESP;Жернова для Baratza Encore ESP;False;False;False
+21;синий шлем;Шлем Giro Agilis MIPS синий;True;True;True
+22;синий шлем;Шлем Giro Agilis MIPS красный;False;False;False
+23;agilis синий;Шлем Giro Agilis MIPS синий;True;True;True
+24;agilis синий;Шлем Giro Agilis MIPS красный;False;False;False
+25;Giro blue;Шлем Giro Agilis MIPS синий;True;True;True
+26;Giro blue;Шлем Giro Agilis MIPS красный;False;False;False
+27;синий MIPS;Шлем Giro Agilis MIPS синий;True;True;True
+28;синий MIPS;Шлем Giro Agilis MIPS красный;False;False;False
+29;шлем giro синий;Шлем Giro Agilis MIPS синий;True;True;True
+30;шлем giro синий;Шлем Giro Agilis MIPS красный;False;False;False
+31;Disto D2;Дальномер Leica Disto D2;True;True;True
+32;Disto D2;Дальномер Leica Disto D1;False;False;False
+33;Leica D2;Дальномер Leica Disto D2;True;True;True
+34;Leica D2;Дальномер Leica Disto D1;False;False;False
+35;D2 disto leica;Дальномер Leica Disto D2;True;True;True
+36;D2 disto leica;Дальномер Leica Disto D1;False;False;False
+37;дальномер d2;Дальномер Leica Disto D2;True;True;True
+38;дальномер d2;Дальномер Leica Disto D1;False;False;False
+39;лейка дисто D2;Дальномер Leica Disto D2;True;False;True
+40;лейка дисто D2;Дальномер Leica Disto D1;False;False;False
+41;машинка для стрижки;Машинка для стрижки Wahl Magic Clip;True;True;True
+42;машинка для стрижки;Нож для машинки Wahl Magic Clip;False;False;False
+43;Wahl Magic Clip;Машинка для стрижки Wahl Magic Clip;True;False;True
+44;Wahl Magic Clip;Нож для машинки Wahl Magic Clip;False;False;False
+45;magic clip;Машинка для стрижки Wahl Magic Clip;True;False;True
+46;magic clip;Нож для машинки Wahl Magic Clip;False;False;False
+47;машинка Wahl;Машинка для стрижки Wahl Magic Clip;True;True;True
+48;машинка Wahl;Нож для машинки Wahl Magic Clip;False;False;False
+49;стрижка Wahl;Машинка для стрижки Wahl Magic Clip;True;False;True
+50;стрижка Wahl;Нож для машинки Wahl Magic Clip;False;False;False
+51;viltrox fuji;Объектив Viltrox 56mm F1.4 Fuji X;True;True;True
+52;viltrox fuji;Объектив Viltrox 56mm F1.4 Sony E;False;False;False
+53;объектив Fuji X;Объектив Viltrox 56mm F1.4 Fuji X;True;True;True
+54;объектив Fuji X;Объектив Viltrox 56mm F1.4 Sony E;False;False;False
+55;Fuji X 56mm;Объектив Viltrox 56mm F1.4 Fuji X;True;True;True
+56;Fuji X 56mm;Объектив Viltrox 56mm F1.4 Sony E;False;False;False
+57;viltrox 56 мм fuji;Объектив Viltrox 56mm F1.4 Fuji X;True;True;True
+58;viltrox 56 мм fuji;Объектив Viltrox 56mm F1.4 Sony E;False;False;False
+59;Fuji 56;Объектив Viltrox 56mm F1.4 Fuji X;True;False;True
+60;Fuji 56;Объектив Viltrox 56mm F1.4 Sony E;False;False;False
+61;термос 750 мл;Термос Stanley Adventure 750 мл;True;True;True
+62;термос 750 мл;Термос Stanley Adventure 500 мл;False;False;False
+63;stanley 0.75 л;Термос Stanley Adventure 750 мл;True;True;True
+64;stanley 0.75 л;Термос Stanley Adventure 500 мл;False;False;False
+65;термос 0,75л;Термос Stanley Adventure 750 мл;True;True;True
+66;термос 0,75л;Термос Stanley Adventure 500 мл;False;False;False
+67;adventure 750ml;Термос Stanley Adventure 750 мл;True;True;True
+68;adventure 750ml;Термос Stanley Adventure 500 мл;False;False;False
+69;750 мл Stanley;Термос Stanley Adventure 750 мл;True;True;True
+70;750 мл Stanley;Термос Stanley Adventure 500 мл;False;False;False
+71;TN-2420;Картридж Brother TN-2420;True;True;True
+72;TN-2420;Барабан Brother DR-2400;False;False;False
+73;картридж;Картридж Brother TN-2420;True;True;True
+74;картридж;Барабан Brother DR-2400;False;False;False
+75;картридж Brother;Картридж Brother TN-2420;True;True;True
+76;картридж Brother;Барабан Brother DR-2400;False;False;False
+77;brother tn2420;Картридж Brother TN-2420;True;True;True
+78;brother tn2420;Барабан Brother DR-2400;False;False;False
+79;картриджи brother;Картридж Brother TN-2420;True;True;True
+80;картриджи brother;Барабан Brother DR-2400;False;False;False
+81;сканер;Сканер Plustek OpticFilm 8200i;True;True;True
+82;сканер;Ремонт сканера Plustek OpticFilm 8200i;False;False;False
+83;8200i;Сканер Plustek OpticFilm 8200i;True;True;True
+84;8200i;Ремонт сканера Plustek OpticFilm 8200i;False;False;False
+85;plustek 8200i;Сканер Plustek OpticFilm 8200i;True;True;True
+86;plustek 8200i;Ремонт сканера Plustek OpticFilm 8200i;False;False;False
+87;opticfilm;Сканер Plustek OpticFilm 8200i;True;True;True
+88;opticfilm;Ремонт сканера Plustek OpticFilm 8200i;False;False;False
+89;сканер plustek;Сканер Plustek OpticFilm 8200i;True;True;True
+90;сканер plustek;Ремонт сканера Plustek OpticFilm 8200i;False;False;False
+91;ZED-10FX;Микшер Allen Heath ZED-10FX;True;True;True
+92;ZED-10FX;Микшер Allen Heath ZED-10;False;False;False
+93;zed10fx;Микшер Allen Heath ZED-10FX;True;True;True
+94;zed10fx;Микшер Allen Heath ZED-10;False;False;False
+95;allen zed-10fx;Микшер Allen Heath ZED-10FX;True;True;True
+96;allen zed-10fx;Микшер Allen Heath ZED-10;False;False;False
+97;микшер 10FX;Микшер Allen Heath ZED-10FX;True;False;True
+98;микшер 10FX;Микшер Allen Heath ZED-10;False;False;False
+99;Heath ZED-10FX;Микшер Allen Heath ZED-10FX;True;True;True
+100;Heath ZED-10FX;Микшер Allen Heath ZED-10;False;False;False
+101;пылесос;Пылесос Tineco Floor One S6;True;True;True
+102;пылесос;Валик для Tineco Floor One S6;False;False;False
+103;tineco floor one s6;Пылесос Tineco Floor One S6;True;True;True
+104;tineco floor one s6;Валик для Tineco Floor One S6;False;False;False
+105;floor one s6;Пылесос Tineco Floor One S6;True;True;True
+106;floor one s6;Валик для Tineco Floor One S6;False;False;False
+107;Tineco S6;Пылесос Tineco Floor One S6;True;True;True
+108;Tineco S6;Валик для Tineco Floor One S6;False;False;False
+109;пылесос tineco;Пылесос Tineco Floor One S6;True;True;True
+110;пылесос tineco;Валик для Tineco Floor One S6;False;False;False
+111;рюкзак 32 л;Рюкзак Deuter Futura 32 л;True;True;True
+112;рюкзак 32 л;Рюкзак Deuter Futura 24 л;False;False;False
+113;deuter 32;Рюкзак Deuter Futura 32 л;True;False;True
+114;deuter 32;Рюкзак Deuter Futura 24 л;False;False;False
+115;futura 32l;Рюкзак Deuter Futura 32 л;True;True;True
+116;futura 32l;Рюкзак Deuter Futura 24 л;False;False;False
+117;32 л deuter;Рюкзак Deuter Futura 32 л;True;True;True
+118;32 л deuter;Рюкзак Deuter Futura 24 л;False;False;False
+119;Deuter Futura 32;Рюкзак Deuter Futura 32 л;True;False;True
+120;Deuter Futura 32;Рюкзак Deuter Futura 24 л;False;False;False
+121;RP2301FCX;Фрезер Makita RP2301FCX;True;True;True
+122;RP2301FCX;Фрезер Makita RP2300FC;False;False;False
+123;макита RP2301FCX;Фрезер Makita RP2301FCX;True;True;True
+124;макита RP2301FCX;Фрезер Makita RP2300FC;False;False;False
+125;фрезер RP2301FCX;Фрезер Makita RP2301FCX;True;True;True
+126;фрезер RP2301FCX;Фрезер Makita RP2300FC;False;False;False
+127;Makita RP2301FCX;Фрезер Makita RP2301FCX;True;True;True
+128;Makita RP2301FCX;Фрезер Makita RP2300FC;False;False;False
+129;RP2301FCX makita;Фрезер Makita RP2301FCX;True;True;True
+130;RP2301FCX makita;Фрезер Makita RP2300FC;False;False;False
+131;секатор;Секатор Fiskars P90;True;True;True
+132;секатор;Пружина для секатора Fiskars P90;False;False;False
+133;Fiskars P90;Секатор Fiskars P90;True;True;True
+134;Fiskars P90;Пружина для секатора Fiskars P90;False;False;False
+135;p90;Секатор Fiskars P90;True;True;True
+136;p90;Пружина для секатора Fiskars P90;False;False;False
+137;секаторы fiskars;Секатор Fiskars P90;True;True;True
+138;секаторы fiskars;Пружина для секатора Fiskars P90;False;False;False
+139;фискарс P90;Секатор Fiskars P90;True;False;True
+140;фискарс P90;Пружина для секатора Fiskars P90;False;False;False
+141;гриль;Гриль Weber Q1200;True;True;True
+142;гриль;Чехол Weber для гриля Q1200;False;False;False
+143;weber Q1200;Гриль Weber Q1200;True;True;True
+144;weber Q1200;Чехол Weber для гриля Q1200;False;False;False
+145;Q1200;Гриль Weber Q1200;True;True;True
+146;Q1200;Чехол Weber для гриля Q1200;False;False;False
+147;гриль вебер;Гриль Weber Q1200;True;False;True
+148;гриль вебер;Чехол Weber для гриля Q1200;False;False;False
+149;гриль Weber;Гриль Weber Q1200;True;True;True
+150;гриль Weber;Чехол Weber для гриля Q1200;False;False;False
+151;reveal 7;Эхолот Lowrance Hook Reveal 7;True;True;True
+152;reveal 7;Эхолот Lowrance Hook Reveal 9;False;False;False
+153;lowrance 7;Эхолот Lowrance Hook Reveal 7;True;True;True
+154;lowrance 7;Эхолот Lowrance Hook Reveal 9;False;False;False
+155;эхолот 7;Эхолот Lowrance Hook Reveal 7;True;True;True
+156;эхолот 7;Эхолот Lowrance Hook Reveal 9;False;False;False
+157;Hook reveal 7;Эхолот Lowrance Hook Reveal 7;True;True;True
+158;Hook reveal 7;Эхолот Lowrance Hook Reveal 9;False;False;False
+159;7 reveal hook;Эхолот Lowrance Hook Reveal 7;True;True;True
+160;7 reveal hook;Эхолот Lowrance Hook Reveal 9;False;False;False
+161;гитара;Гитара Cort Earth 70;True;True;True
+162;гитара;Струны для гитары Cort Earth 70;False;False;False
+163;cort earth 70;Гитара Cort Earth 70;True;True;True
+164;cort earth 70;Струны для гитары Cort Earth 70;False;False;False
+165;earth 70;Гитара Cort Earth 70;True;True;True
+166;earth 70;Струны для гитары Cort Earth 70;False;False;False
+167;гитара корт;Гитара Cort Earth 70;True;False;True
+168;гитара корт;Струны для гитары Cort Earth 70;False;False;False
+169;гитары cort;Гитара Cort Earth 70;True;True;True
+170;гитары cort;Струны для гитары Cort Earth 70;False;False;False
+171;синтезатор;Синтезатор Korg Kross 2;True;True;True
+172;синтезатор;Сумка для Korg Kross 2;False;False;False
+173;korg kross 2;Синтезатор Korg Kross 2;True;True;True
+174;korg kross 2;Сумка для Korg Kross 2;False;False;False
+175;kross 2;Синтезатор Korg Kross 2;True;True;True
+176;kross 2;Сумка для Korg Kross 2;False;False;False
+177;синтезаторы Korg;Синтезатор Korg Kross 2;True;True;True
+178;синтезаторы Korg;Сумка для Korg Kross 2;False;False;False
+179;Korg синтезатор;Синтезатор Korg Kross 2;True;True;True
+180;Korg синтезатор;Сумка для Korg Kross 2;False;False;False
+181;podmic usb;Микрофон Rode PodMic USB;True;True;True
+182;podmic usb;Микрофон Rode PodMic XLR;False;False;False
+183;USB Rode;Микрофон Rode PodMic USB;True;True;True
+184;USB Rode;Микрофон Rode PodMic XLR;False;False;False
+185;микрофон usb;Микрофон Rode PodMic USB;True;True;True
+186;микрофон usb;Микрофон Rode PodMic XLR;False;False;False
+187;rode podmic usb;Микрофон Rode PodMic USB;True;True;True
+188;rode podmic usb;Микрофон Rode PodMic XLR;False;False;False
+189;usb микрофоны;Микрофон Rode PodMic USB;True;True;True
+190;usb микрофоны;Микрофон Rode PodMic XLR;False;False;False
+191;принтер этикеток;Принтер этикеток Zebra ZD421;True;True;True
+192;принтер этикеток;Термоголовка для Zebra ZD421;False;False;False
+193;zebra zd421;Принтер этикеток Zebra ZD421;True;True;True
+194;zebra zd421;Термоголовка для Zebra ZD421;False;False;False
+195;ZD421;Принтер этикеток Zebra ZD421;True;True;True
+196;ZD421;Термоголовка для Zebra ZD421;False;False;False
+197;принтер Zebra;Принтер этикеток Zebra ZD421;True;True;True
+198;принтер Zebra;Термоголовка для Zebra ZD421;False;False;False
+199;принетр zebra;Принтер этикеток Zebra ZD421;True;True;True
+200;принетр zebra;Термоголовка для Zebra ZD421;False;False;False
+201;ботинки 43;Ботинки Salomon Quest 4 размер 43;True;True;True
+202;ботинки 43;Ботинки Salomon Quest 4 размер 42;False;False;False
+203;Salomon 43;Ботинки Salomon Quest 4 размер 43;True;True;True
+204;Salomon 43;Ботинки Salomon Quest 4 размер 42;False;False;False
+205;Quest 43;Ботинки Salomon Quest 4 размер 43;True;True;True
+206;Quest 43;Ботинки Salomon Quest 4 размер 42;False;False;False
+207;размер 43 salomon;Ботинки Salomon Quest 4 размер 43;True;True;True
+208;размер 43 salomon;Ботинки Salomon Quest 4 размер 42;False;False;False
+209;quest 4 43;Ботинки Salomon Quest 4 размер 43;True;True;True
+210;quest 4 43;Ботинки Salomon Quest 4 размер 42;False;False;False
+211;scout 3;Палатка Tramp Scout 3;True;True;True
+212;scout 3;Палатка Tramp Scout 2;False;False;False
+213;tramp 3;Палатка Tramp Scout 3;True;True;True
+214;tramp 3;Палатка Tramp Scout 2;False;False;False
+215;палатка 3;Палатка Tramp Scout 3;True;True;True
+216;палатка 3;Палатка Tramp Scout 2;False;False;False
+217;tramp scout 3;Палатка Tramp Scout 3;True;True;True
+218;tramp scout 3;Палатка Tramp Scout 2;False;False;False
+219;скаут 3;Палатка Tramp Scout 3;True;False;True
+220;скаут 3;Палатка Tramp Scout 2;False;False;False
+221;коврик 6 мм;Коврик для йоги Manduka Pro 6 мм;True;True;True
+222;коврик 6 мм;Коврик для йоги Manduka Pro 4 мм;False;False;False
+223;Manduka 6mm;Коврик для йоги Manduka Pro 6 мм;True;False;True
+224;Manduka 6mm;Коврик для йоги Manduka Pro 4 мм;False;False;False
+225;6 мм йога;Коврик для йоги Manduka Pro 6 мм;True;False;True
+226;6 мм йога;Коврик для йоги Manduka Pro 4 мм;False;False;False
+227;6мм pro;Коврик для йоги Manduka Pro 6 мм;True;False;True
+228;6мм pro;Коврик для йоги Manduka Pro 4 мм;False;False;False
+229;коврик для йоги 6мм;Коврик для йоги Manduka Pro 6 мм;True;True;True
+230;коврик для йоги 6мм;Коврик для йоги Manduka Pro 4 мм;False;False;False
+231;часы;Часы Suunto Race S titanium;True;True;True
+232;часы;Защитное стекло для Suunto Race S titanium;False;False;False
+233;suunto race s;Часы Suunto Race S titanium;True;True;True
+234;suunto race s;Защитное стекло для Suunto Race S titanium;False;False;False
+235;race s titanium;Часы Suunto Race S titanium;True;True;True
+236;race s titanium;Защитное стекло для Suunto Race S titanium;False;False;False
+237;суунто race s;Часы Suunto Race S titanium;True;False;True
+238;суунто race s;Защитное стекло для Suunto Race S titanium;False;False;False
+239;часы Suunto;Часы Suunto Race S titanium;True;True;True
+240;часы Suunto;Защитное стекло для Suunto Race S titanium;False;False;False
+241;мяч 7;Мяч Molten BG4500 размер 7;True;True;True
+242;мяч 7;Мяч Molten BG4500 размер 6;False;False;False
+243;molten 7;Мяч Molten BG4500 размер 7;True;True;True
+244;molten 7;Мяч Molten BG4500 размер 6;False;False;False
+245;BG4500 7;Мяч Molten BG4500 размер 7;True;True;True
+246;BG4500 7;Мяч Molten BG4500 размер 6;False;False;False
+247;мяч размер 7;Мяч Molten BG4500 размер 7;True;True;True
+248;мяч размер 7;Мяч Molten BG4500 размер 6;False;False;False
+249;molten размер 7;Мяч Molten BG4500 размер 7;True;True;True
+250;molten размер 7;Мяч Molten BG4500 размер 6;False;False;False
+251;коньки;Коньки Bauer Vapor X3;True;True;True
+252;коньки;Лезвия для Bauer Vapor X3;False;False;False
+253;bauer vapor x3;Коньки Bauer Vapor X3;True;True;True
+254;bauer vapor x3;Лезвия для Bauer Vapor X3;False;False;False
+255;vapor x3;Коньки Bauer Vapor X3;True;True;True
+256;vapor x3;Лезвия для Bauer Vapor X3;False;False;False
+257;коньки bauer;Коньки Bauer Vapor X3;True;True;True
+258;коньки bauer;Лезвия для Bauer Vapor X3;False;False;False
+259;bauer x3;Коньки Bauer Vapor X3;True;True;True
+260;bauer x3;Лезвия для Bauer Vapor X3;False;False;False
+261;бинокль 10х50;Бинокль Nikon Aculon 10x50;True;True;True
+262;бинокль 10х50;Бинокль Nikon Aculon 8x42;False;False;False
+263;Aculon 10x50;Бинокль Nikon Aculon 10x50;True;True;True
+264;Aculon 10x50;Бинокль Nikon Aculon 8x42;False;False;False
+265;Nikon 10x50;Бинокль Nikon Aculon 10x50;True;True;True
+266;Nikon 10x50;Бинокль Nikon Aculon 8x42;False;False;False
+267;10x50;Бинокль Nikon Aculon 10x50;True;True;True
+268;10x50;Бинокль Nikon Aculon 8x42;False;False;False
+269;10×50 бинокль;Бинокль Nikon Aculon 10x50;True;True;True
+270;10×50 бинокль;Бинокль Nikon Aculon 8x42;False;False;False
+271;штатив;Штатив Manfrotto Befree Advanced;True;True;True
+272;штатив;Площадка для штатива Manfrotto Befree Advanced;False;False;False
+273;manfrotto befree advanced;Штатив Manfrotto Befree Advanced;True;True;True
+274;manfrotto befree advanced;Площадка для штатива Manfrotto Befree Advanced;False;False;False
+275;befree advanced;Штатив Manfrotto Befree Advanced;True;True;True
+276;befree advanced;Площадка для штатива Manfrotto Befree Advanced;False;False;False
+277;штативы manfrotto;Штатив Manfrotto Befree Advanced;True;True;True
+278;штативы manfrotto;Площадка для штатива Manfrotto Befree Advanced;False;False;False
+279;штатив Befree;Штатив Manfrotto Befree Advanced;True;True;True
+280;штатив Befree;Площадка для штатива Manfrotto Befree Advanced;False;False;False
+281;камера;Камера Insta360 Ace Pro 2;True;True;True
+282;камера;Аккумулятор для Insta360 Ace Pro 2;False;False;False
+283;insta360 ace pro 2;Камера Insta360 Ace Pro 2;True;True;True
+284;insta360 ace pro 2;Аккумулятор для Insta360 Ace Pro 2;False;False;False
+285;ace pro 2;Камера Insta360 Ace Pro 2;True;True;True
+286;ace pro 2;Аккумулятор для Insta360 Ace Pro 2;False;False;False
+287;камера insta360;Камера Insta360 Ace Pro 2;True;True;True
+288;камера insta360;Аккумулятор для Insta360 Ace Pro 2;False;False;False
+289;инста360 ace pro 2;Камера Insta360 Ace Pro 2;True;False;True
+290;инста360 ace pro 2;Аккумулятор для Insta360 Ace Pro 2;False;False;False
+291;дрон;Дрон Autel Evo Nano Plus;True;True;True
+292;дрон;Пропеллеры для Autel Evo Nano Plus;False;False;False
+293;autel evo nano plus;Дрон Autel Evo Nano Plus;True;True;True
+294;autel evo nano plus;Пропеллеры для Autel Evo Nano Plus;False;False;False
+295;evo nano plus;Дрон Autel Evo Nano Plus;True;True;True
+296;evo nano plus;Пропеллеры для Autel Evo Nano Plus;False;False;False
+297;дрон autel;Дрон Autel Evo Nano Plus;True;True;True
+298;дрон autel;Пропеллеры для Autel Evo Nano Plus;False;False;False
+299;nano plus autel;Дрон Autel Evo Nano Plus;True;True;True
+300;nano plus autel;Пропеллеры для Autel Evo Nano Plus;False;False;False
+301;merries 64;Подгузники Merries M 64 шт;True;False;True
+302;merries 64;Подгузники Merries M 52 шт;False;False;False
+303;подгузники 64 шт;Подгузники Merries M 64 шт;True;True;True
+304;подгузники 64 шт;Подгузники Merries M 52 шт;False;False;False
+305;M 64;Подгузники Merries M 64 шт;True;False;True
+306;M 64;Подгузники Merries M 52 шт;False;False;False
+307;64шт merries;Подгузники Merries M 64 шт;True;True;True
+308;64шт merries;Подгузники Merries M 52 шт;False;False;False
+309;подгузники merries M 64;Подгузники Merries M 64 шт;True;False;True
+310;подгузники merries M 64;Подгузники Merries M 52 шт;False;False;False
+311;коляска;Коляска Joie Litetrax 4;True;True;True
+312;коляска;Дождевик для Joie Litetrax 4;False;False;False
+313;joie litetrax 4;Коляска Joie Litetrax 4;True;True;True
+314;joie litetrax 4;Дождевик для Joie Litetrax 4;False;False;False
+315;litetrax 4;Коляска Joie Litetrax 4;True;True;True
+316;litetrax 4;Дождевик для Joie Litetrax 4;False;False;False
+317;коляски joie;Коляска Joie Litetrax 4;True;True;True
+318;коляски joie;Дождевик для Joie Litetrax 4;False;False;False
+319;коляска litetrax;Коляска Joie Litetrax 4;True;True;True
+320;коляска litetrax;Дождевик для Joie Litetrax 4;False;False;False
+321;Cobi 2530;Конструктор Cobi 2530;True;True;True
+322;Cobi 2530;Конструктор Cobi 2531;False;False;False
+323;конструктор 2530;Конструктор Cobi 2530;True;True;True
+324;конструктор 2530;Конструктор Cobi 2531;False;False;False
+325;2530;Конструктор Cobi 2530;True;True;True
+326;2530;Конструктор Cobi 2531;False;False;False
+327;2530 коби;Конструктор Cobi 2530;True;False;True
+328;2530 коби;Конструктор Cobi 2531;False;False;False
+329;конструкторы Cobi 2530;Конструктор Cobi 2530;True;True;True
+330;конструкторы Cobi 2530;Конструктор Cobi 2531;False;False;False
+331;Азул;Настольная игра Азул;True;True;True
+332;Азул;Органайзер для игры Азул;False;False;False
+333;настольная игра;Настольная игра Азул;True;True;True
+334;настольная игра;Органайзер для игры Азул;False;False;False
+335;игра азул;Настольная игра Азул;True;True;True
+336;игра азул;Органайзер для игры Азул;False;False;False
+337;настолка Азул;Настольная игра Азул;True;False;True
+338;настолка Азул;Органайзер для игры Азул;False;False;False
+339;настольные игры;Настольная игра Азул;True;False;True
+340;настольные игры;Органайзер для игры Азул;False;False;False
+341;Дюна;Дюна Фрэнк Герберт книга;True;True;True
+342;Дюна;Закладка для книги Дюна Фрэнк Герберт;False;False;False
+343;Герберт Дюна;Дюна Фрэнк Герберт книга;True;True;True
+344;Герберт Дюна;Закладка для книги Дюна Фрэнк Герберт;False;False;False
+345;книга Дюна;Дюна Фрэнк Герберт книга;True;True;True
+346;книга Дюна;Закладка для книги Дюна Фрэнк Герберт;False;False;False
+347;Фрэнк Герберт;Дюна Фрэнк Герберт книга;True;True;True
+348;Фрэнк Герберт;Закладка для книги Дюна Фрэнк Герберт;False;False;False
+349;Дюна Герберт книга;Дюна Фрэнк Герберт книга;True;True;True
+350;Дюна Герберт книга;Закладка для книги Дюна Фрэнк Герберт;False;False;False
+351;карандаш 0.5;Карандаш механический Pentel GraphGear 0.5 мм;True;True;True
+352;карандаш 0.5;Карандаш механический Pentel GraphGear 0.7 мм;False;False;False
+353;pentel 0,5 мм;Карандаш механический Pentel GraphGear 0.5 мм;True;True;True
+354;pentel 0,5 мм;Карандаш механический Pentel GraphGear 0.7 мм;False;False;False
+355;graphgear 0.5;Карандаш механический Pentel GraphGear 0.5 мм;True;True;True
+356;graphgear 0.5;Карандаш механический Pentel GraphGear 0.7 мм;False;False;False
+357;0.5 мм pentel;Карандаш механический Pentel GraphGear 0.5 мм;True;True;True
+358;0.5 мм pentel;Карандаш механический Pentel GraphGear 0.7 мм;False;False;False
+359;механический 0,5;Карандаш механический Pentel GraphGear 0.5 мм;True;True;True
+360;механический 0,5;Карандаш механический Pentel GraphGear 0.7 мм;False;False;False
+361;папка 80;Папка архивная A4 80 мм;True;False;True
+362;папка 80;Папка архивная A4 50 мм;False;False;False
+363;архивная 80мм;Папка архивная A4 80 мм;True;True;True
+364;архивная 80мм;Папка архивная A4 50 мм;False;False;False
+365;A4 80 мм;Папка архивная A4 80 мм;True;True;True
+366;A4 80 мм;Папка архивная A4 50 мм;False;False;False
+367;папка А4 80мм;Папка архивная A4 80 мм;True;False;True
+368;папка А4 80мм;Папка архивная A4 50 мм;False;False;False
+369;80 mm папка;Папка архивная A4 80 мм;True;True;True
+370;80 mm папка;Папка архивная A4 50 мм;False;False;False
+371;бумага A3;Бумага акварельная A3 300 г/м2;True;True;True
+372;бумага A3;Бумага акварельная A4 300 г/м2;False;False;False
+373;акварельная А3;Бумага акварельная A3 300 г/м2;True;False;True
+374;акварельная А3;Бумага акварельная A4 300 г/м2;False;False;False
+375;А3 300;Бумага акварельная A3 300 г/м2;True;False;True
+376;А3 300;Бумага акварельная A4 300 г/м2;False;False;False
+377;A3 бумага 300 г;Бумага акварельная A3 300 г/м2;True;True;True
+378;A3 бумага 300 г;Бумага акварельная A4 300 г/м2;False;False;False
+379;a3;Бумага акварельная A3 300 г/м2;True;True;True
+380;a3;Бумага акварельная A4 300 г/м2;False;False;False
+381;матрас 160х200;Матрас Орматек Flex 160x200;True;True;True
+382;матрас 160х200;Матрас Орматек Flex 180x200;False;False;False
+383;Орматек 160x200;Матрас Орматек Flex 160x200;True;True;True
+384;Орматек 160x200;Матрас Орматек Flex 180x200;False;False;False
+385;Flex 160×200;Матрас Орматек Flex 160x200;True;True;True
+386;Flex 160×200;Матрас Орматек Flex 180x200;False;False;False
+387;160x200;Матрас Орматек Flex 160x200;True;True;True
+388;160x200;Матрас Орматек Flex 180x200;False;False;False
+389;матрас 160 на 200;Матрас Орматек Flex 160x200;True;True;True
+390;матрас 160 на 200;Матрас Орматек Flex 180x200;False;False;False
+391;комод дуб беленый;Комод Лофт дуб беленый;True;True;True
+392;комод дуб беленый;Комод Лофт дуб венге;False;False;False
+393;лофт беленый;Комод Лофт дуб беленый;True;True;True
+394;лофт беленый;Комод Лофт дуб венге;False;False;False
+395;дуб белёный;Комод Лофт дуб беленый;True;True;True
+396;дуб белёный;Комод Лофт дуб венге;False;False;False
+397;беленый комод;Комод Лофт дуб беленый;True;True;True
+398;беленый комод;Комод Лофт дуб венге;False;False;False
+399;комоды лофт дуб беленый;Комод Лофт дуб беленый;True;True;True
+400;комоды лофт дуб беленый;Комод Лофт дуб венге;False;False;False
+401;стул серый;Стул барный Signal H95 серый;True;True;True
+402;стул серый;Стул барный Signal H95 черный;False;False;False
+403;H95 grey;Стул барный Signal H95 серый;True;True;True
+404;H95 grey;Стул барный Signal H95 черный;False;False;False
+405;барный серый;Стул барный Signal H95 серый;True;True;True
+406;барный серый;Стул барный Signal H95 черный;False;False;False
+407;серый signal;Стул барный Signal H95 серый;True;True;True
+408;серый signal;Стул барный Signal H95 черный;False;False;False
+409;серый стул H95;Стул барный Signal H95 серый;True;True;True
+410;серый стул H95;Стул барный Signal H95 черный;False;False;False
+411;FNe 4625;Морозильник Liebherr FNe 4625;True;True;True
+412;FNe 4625;Морозильник Liebherr FNe 4626;False;False;False
+413;liebherr 4625;Морозильник Liebherr FNe 4625;True;True;True
+414;liebherr 4625;Морозильник Liebherr FNe 4626;False;False;False
+415;4625;Морозильник Liebherr FNe 4625;True;True;True
+416;4625;Морозильник Liebherr FNe 4626;False;False;False
+417;морозильник 4625;Морозильник Liebherr FNe 4625;True;True;True
+418;морозильник 4625;Морозильник Liebherr FNe 4626;False;False;False
+419;либхер 4625;Морозильник Liebherr FNe 4625;True;False;True
+420;либхер 4625;Морозильник Liebherr FNe 4626;False;False;False
+421;варочная поверхность;Варочная поверхность Gorenje IT643BCSC;True;True;True
+422;варочная поверхность;Стекло для Gorenje IT643BCSC;False;False;False
+423;IT643BCSC;Варочная поверхность Gorenje IT643BCSC;True;True;True
+424;IT643BCSC;Стекло для Gorenje IT643BCSC;False;False;False
+425;Gorenje IT643BCSC;Варочная поверхность Gorenje IT643BCSC;True;True;True
+426;Gorenje IT643BCSC;Стекло для Gorenje IT643BCSC;False;False;False
+427;варочная панель Gorenje;Варочная поверхность Gorenje IT643BCSC;True;True;True
+428;варочная панель Gorenje;Стекло для Gorenje IT643BCSC;False;False;False
+429;поверхность Gorenje;Варочная поверхность Gorenje IT643BCSC;True;True;True
+430;поверхность Gorenje;Стекло для Gorenje IT643BCSC;False;False;False
+431;ингалятор;Ингалятор B.Well PRO-110;True;True;True
+432;ингалятор;Маска для ингалятора B.Well PRO-110;False;False;False
+433;b.well pro-110;Ингалятор B.Well PRO-110;True;True;True
+434;b.well pro-110;Маска для ингалятора B.Well PRO-110;False;False;False
+435;PRO-110;Ингалятор B.Well PRO-110;True;True;True
+436;PRO-110;Маска для ингалятора B.Well PRO-110;False;False;False
+437;ингаляторы b.well;Ингалятор B.Well PRO-110;True;True;True
+438;ингаляторы b.well;Маска для ингалятора B.Well PRO-110;False;False;False
+439;ингалятор PRO-110;Ингалятор B.Well PRO-110;True;True;True
+440;ингалятор PRO-110;Маска для ингалятора B.Well PRO-110;False;False;False
+441;глюкометр;Глюкометр Contour Plus One;True;True;True
+442;глюкометр;Тест-полоски для Contour Plus One;False;False;False
+443;contour plus one;Глюкометр Contour Plus One;True;True;True
+444;contour plus one;Тест-полоски для Contour Plus One;False;False;False
+445;глюкометр contour;Глюкометр Contour Plus One;True;True;True
+446;глюкометр contour;Тест-полоски для Contour Plus One;False;False;False
+447;глюкометры;Глюкометр Contour Plus One;True;True;True
+448;глюкометры;Тест-полоски для Contour Plus One;False;False;False
+449;контур плюс уан;Глюкометр Contour Plus One;True;False;True
+450;контур плюс уан;Тест-полоски для Contour Plus One;False;False;False
+451;слуховой аппарат;Слуховой аппарат Phonak P50;True;True;True
+452;слуховой аппарат;Батарейки для Phonak P50;False;False;False
+453;Phonak P50;Слуховой аппарат Phonak P50;True;True;True
+454;Phonak P50;Батарейки для Phonak P50;False;False;False
+455;аппарат P50;Слуховой аппарат Phonak P50;True;True;True
+456;аппарат P50;Батарейки для Phonak P50;False;False;False
+457;слуховые аппараты;Слуховой аппарат Phonak P50;True;False;True
+458;слуховые аппараты;Батарейки для Phonak P50;False;False;False
+459;P50 phonak;Слуховой аппарат Phonak P50;True;True;True
+460;P50 phonak;Батарейки для Phonak P50;False;False;False
+461;кабель 2 м;Кабель Ugreen USB-C 2 м;True;True;True
+462;кабель 2 м;Кабель Ugreen USB-C 1 м;False;False;False
+463;ugreen 2м;Кабель Ugreen USB-C 2 м;True;True;True
+464;ugreen 2м;Кабель Ugreen USB-C 1 м;False;False;False
+465;usb-c 2m;Кабель Ugreen USB-C 2 м;True;True;True
+466;usb-c 2m;Кабель Ugreen USB-C 1 м;False;False;False
+467;кабели 2 метра;Кабель Ugreen USB-C 2 м;True;False;True
+468;кабели 2 метра;Кабель Ugreen USB-C 1 м;False;False;False
+469;2 м ugreen;Кабель Ugreen USB-C 2 м;True;True;True
+470;2 м ugreen;Кабель Ugreen USB-C 1 м;False;False;False
+471;SSD 2 ТБ;SSD Solidigm P44 Pro 2TB;True;True;True
+472;SSD 2 ТБ;SSD Solidigm P44 Pro 1TB;False;False;False
+473;solidigm 2tb;SSD Solidigm P44 Pro 2TB;True;True;True
+474;solidigm 2tb;SSD Solidigm P44 Pro 1TB;False;False;False
+475;P44 pro 2 тб;SSD Solidigm P44 Pro 2TB;True;True;True
+476;P44 pro 2 тб;SSD Solidigm P44 Pro 1TB;False;False;False
+477;2TB SSD;SSD Solidigm P44 Pro 2TB;True;True;True
+478;2TB SSD;SSD Solidigm P44 Pro 1TB;False;False;False
+479;p44 2tb;SSD Solidigm P44 Pro 2TB;True;True;True
+480;p44 2tb;SSD Solidigm P44 Pro 1TB;False;False;False
+481;планшет;Планшет Honor Pad X9 128GB;True;True;True
+482;планшет;Чехол для Honor Pad X9 128GB;False;False;False
+483;honor pad x9;Планшет Honor Pad X9 128GB;True;True;True
+484;honor pad x9;Чехол для Honor Pad X9 128GB;False;False;False
+485;Pad X9 128;Планшет Honor Pad X9 128GB;True;True;True
+486;Pad X9 128;Чехол для Honor Pad X9 128GB;False;False;False
+487;хонор pad x9;Планшет Honor Pad X9 128GB;True;False;True
+488;хонор pad x9;Чехол для Honor Pad X9 128GB;False;False;False
+489;планшет Honor 128 гб;Планшет Honor Pad X9 128GB;True;True;True
+490;планшет Honor 128 гб;Чехол для Honor Pad X9 128GB;False;False;False
+491;наушники;Наушники Nothing Ear 2024;True;True;True
+492;наушники;Кейс для Nothing Ear 2024;False;False;False
+493;nothing ear 2024;Наушники Nothing Ear 2024;True;True;True
+494;nothing ear 2024;Кейс для Nothing Ear 2024;False;False;False
+495;Ear 2024;Наушники Nothing Ear 2024;True;True;True
+496;Ear 2024;Кейс для Nothing Ear 2024;False;False;False
+497;наушники nothing;Наушники Nothing Ear 2024;True;True;True
+498;наушники nothing;Кейс для Nothing Ear 2024;False;False;False
+499;нaушники nothing;Наушники Nothing Ear 2024;True;True;True
+500;нaушники nothing;Кейс для Nothing Ear 2024;False;False;False

@@ -1,0 +1,46 @@
+﻿row;shop;query;origin;id;title;category;extra;before;actual;expected;rationale
+1;4mobile;Беспроводные наушники Xiaomi;reorder;4;Xiaomi Беспроводные наушники аналог Earduds 2 TWSEJ061LS, черный;;;True;False;False;Аналог наушников
+2;4play;PlayStation 5 Sony;reorder;1;Sony PlayStation 5 Pulse 3D Wireless Headset Grey Cammo;;;True;False;False;Гарнитура и контроллеры вместо консоли
+3;4play;PlayStation 5 Sony;reorder;2;Sony PlayStation 5 DualSense White;;;True;False;False;Гарнитура и контроллеры вместо консоли
+4;4play;PlayStation 5 Sony;reorder;3;Sony PlayStation 5 DualSense Ice;;;True;False;False;Гарнитура и контроллеры вместо консоли
+5;aksamit;матрас 160 на 200;written;1;Матрас Элит Натура 160х200 трикотаж;;;False;True;True;Совпадают оба габарита матраса
+6;artshop;Yamaha С40 Гитара;reorder;4;Гитара классическая Yamaha С40 в аренду;;();True;False;False;Предложение аренды гитары
+7;artshop;Гиатра классическая Yamaha;transposition;1;Гитара классическая Yamaha С40 в аренду;;();True;False;False;Предложение аренды гитары
+8;belkniga;Поттер и Гарри;reorder;57;Реальный английский. Самый захватывающий путеводитель по языку Гарри Поттера, Мстителей и Шерлока Холмса;;;True;False;False;Персонаж лишь пример в учебнике
+9;chitatel;Скзаки Пушкин Александр;transposition;21;"Сказка о золотом петушке Пушкин Александр
+                                            (2023)";;;False;True;True;Автор и произведение подтверждены, перестановка букв
+10;deal;дисплейного модуля стекла;fragment;5;Ремонт Huawei P20 Pro замена сенсорного стекла, дисплейного модуля;;();True;False;;Неясно, запрошена ли услуга или деталь
+11;ebrest;CF280A;code;1;Картридж Pro 400 M401/M425 CF280A, ASC Premium, ASC-CF280A;;;False;True;True;Артикул совместимого картриджа без требования оригинальности
+12;gamestore;VR2 PS5 PlayStation;reorder;1;PlayStation VR2 Sense Controller (PS5 VR);;;True;False;False;Контроллер вместо VR-комплекта
+13;igromaster;Подземелья подземелья;fragment;4;Дополнение Манчкин 6. Безбашенные Подземелья;;;True;False;;Повтор общего слова не идентифицирует дополнение
+14;mobistock;iPhone 14 Pro;fragment;1;Apple iPhone 14 Pro Max 128GB Deep Purple, Model A2893, Не Китайский Реф!;;;True;False;False;Pro Max не равен Pro
+15;mobistock;iPhone 14 Pro;fragment;2;Apple iPhone 14 Pro Max 128GB Space Black, Model A2894, Не Китайский Реф!;;;True;False;False;Pro Max не равен Pro
+16;mystore;17 Pro;fragment;3;iPhone 17 Pro Max;iPhone;();True;False;False;Pro Max не равен Pro
+17;mystore;18 Pro iPhone;reorder;1;iPhone 18 Pro Max;iPhone;();True;False;False;Pro Max не равен Pro
+18;mystore;18 Pro;fragment;1;iPhone 18 Pro Max;iPhone;();True;False;False;Pro Max не равен Pro
+19;mystore;17 Pro iPhone;reorder;2;iPhone 17 Pro Max;iPhone;();True;False;False;Pro Max не равен Pro
+20;nbparts;Y1011;code;1;"Lenovo K1 / Y1011. Тач скрин 10.1"", Black";;;True;False;False;По индексу планшета предложен сенсор
+21;nbparts;P3100;code;1;"Samsung Galaxy Tab 2 P3100, BLACK, Тач скрин 7"" P3100_BLK";;;True;False;False;По индексу планшета предложен сенсор
+22;nbparts;4G LCD iPhone;reorder;1;iPhone 4G LCD High Copy   LCD;;;True;False;False;Копия дисплея без запроса копии
+23;nbparts;4G LCD iPhone;reorder;2;iPhone 4G LCD+Touch High Copy White  LCD;;;True;False;False;Копия дисплея без запроса копии
+24;nbparts;4G LCD iPhone;reorder;5;iPhone 4G LCD+Touch High Copy Black;;;True;False;False;Копия дисплея без запроса копии
+25;nbparts;Galaxy Note N5110;fragment;1;"Samsung Galaxy Note N5110 WIFI White, Тач скрин 8"" (дигитайзер) N5110_WH";;;True;False;False;Предложена деталь устройства
+26;nbparts;Galaxy P5100 Samsung;reorder;1;"Samsung Galaxy P5100, WHITE, Тач скрин 10"" (дигитайзер) P5100_W";;;True;False;False;Предложена деталь устройства
+27;nbparts;Galaxy P5100 Samsung;reorder;2;"Samsung Galaxy P5100, BLACK, Тач скрин 10"" (дигитайзер) P5100_BL";;;True;False;False;Предложена деталь устройства
+28;nbparts;A3000;code;1;"Lenovo A3000. Тач скрин 7"", Black";;;True;False;False;Предложена деталь устройства
+29;nbparts;Sasmung Galaxy N9106;transposition;1;"Samsung Galaxy N9106, Тач скрин 10"" (дигитайзер), White YCG-C10-1-182B-01-F-01";;;True;False;False;Предложена деталь устройства
+30;officeton;EnerGel BLN75 Ручка-роллер;reorder;1;"Ручка-роллер ""EnerGel BLN75"", 0.5 мм, синий, черный, стерж. черный";;();False;True;True;Модель и серия ручки, указанный диаметр совпадает
+31;officeton;EnerGel BLN75 Ручка-роллер;reorder;2;"Ручка-роллер ""EnerGel BLN75"", 0.5 мм, синий, стерж. синий";;();False;True;True;Модель и серия ручки, указанный диаметр совпадает
+32;officeton;EnerGel BLN15 0.5;fragment;1;"Ручка-роллер ""EnerGel BLN15"", 0.5 мм, синий, стерж. синий";;();False;True;True;Модель и серия ручки, указанный диаметр совпадает
+33;officeton;EnerGel BLN15 0.5;fragment;2;"Ручка-роллер ""EnerGel BLN15"", 0.5 мм, синий, красный, стерж. красный";;();False;True;True;Модель и серия ручки, указанный диаметр совпадает
+34;officeton;EnerGel BLN15 0.5;fragment;3;"Ручка-роллер ""EnerGel BLN15"", 0.5 мм, синий, черный, стерж. черный";;();False;True;True;Модель и серия ручки, указанный диаметр совпадает
+35;oma;перфоратор макита;written;1;Перфоратор Makita M8701B 800Вт 2.3Дж 3реж 0-1200 об/мин SDS+ кейс;;;False;True;True;Транслитерация марки электроинструмента
+36;sound;кабель Real Cable;fragment;8;Межблочный аналоговый аудиокабель Real Cable iPlug-J35M2M;;;False;True;True;Межблочный аудиокабель запрошенной марки
+37;sound;кабель Real Cable;fragment;17;Межблочный аналоговый аудиокабель Real Cable iPlug-J35M (1.5m);;;False;True;True;Межблочный аудиокабель запрошенной марки
+38;tehnomir;Уполтнитель водонагревателя Ariston;transposition;4;Уплотнитель водонагревателя Аристон ARI 200;;;False;True;True;Перестановка в названии уплотнителя
+39;thedoors;SL-010;code;1;Ручки для раздвижных дверей Punto - Soft LINE SL-010 SN;;;False;True;True;Артикул фурнитуры
+40;thedoors;SL-010;code;2;Ручки для раздвижных дверей Punto - Soft LINE SL-010 SG;;;False;True;True;Артикул фурнитуры
+41;thedoors;SL-010;code;3;Ручки для раздвижных дверей Punto - Soft LINE SL-010 CP;;;False;True;True;Артикул фурнитуры
+42;thedoors;SL-010;code;4;Ручки для раздвижных дверей Punto - Soft LINE SL-010 AB;;;False;True;True;Артикул фурнитуры
+43;toras;S9905G;code;2;Смеситель с гигиеническим душем Shevanik S9905G-1;Смесители;('shevanik',);True;False;False;Добавлен индекс -1
+44;towntoys;игрушка Конструктор Детская;reorder;35;"Детская игрушка Автомобиль-самосвал ""Универсал"" с конструктором арт. 1664 Полесье";;;False;True;True;Конструктор в составе игрушки, вторичный результат

@@ -1,0 +1,18 @@
+﻿run;shop;query;initial;saved;on_order
+retry;7meeples;королевы;1;1;0
+retry;7meeples;котята;0;3;0
+retry;asusshop;ROG Strix;23;46;23
+retry;asusshop;Vivobook;19;48;29
+retry;asusshop;iphone;12;21;9
+retry;audiohifi;Focal;;24;0
+retry;audiohifi;JBL;;15;0
+retry;ergonomic;Bubago;;19;0
+retry;ergonomic;автокресло;;9;0
+retry;life;iphone;12;32;0
+retry;life;samsung;12;41;0
+retry;toptech;Samsung;24;186;0
+retry;toptech;Xiaomi;24;30;0
+retry;toptech;iphone;23;252;0
+rolling;1k;nothing phone 3a;8;8;0
+rolling;areada;забор;3;4;0
+rolling;life;samsung;12;77;0

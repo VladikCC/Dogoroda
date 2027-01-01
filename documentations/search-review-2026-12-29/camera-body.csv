@@ -1,0 +1,4 @@
+﻿q_id;id;url;status;path;title;facts;error
+55;17;https://interfoto.by/fotoapparaty/canon-foto/eos-r-system/eos-r7/;[200];/fotoapparaty/canon-foto/eos-r-system/eos-r7/;Беззеркальный фотоаппарат Canon EOS R7 Body (без объектива);"{""price"": [""3450""], ""availability"": [""InStock""]}";
+55;63;https://fotomagazin.by/canon-eos-r7-body;[200];/canon-eos-r7-body;Фотоаппарат беззеркальный Canon EOS R7 Body;"{""name"": [""Фотоаппарат беззеркальный Canon EOS R7 Body""], ""sku"": [""7259""], ""price"": [""3400.97""], ""availability"": [""InStock""], ""priceCurrency"": [""BYN""]}";
+55;90;https://fotomix.by/canon-eos-r7-body/;[301, 200];/cameras/canon-cameras/canon-eos-r7-body/;Беззеркальный фотоаппарат Canon EOS R7 Body;"{""availability"": [""InStock""], ""price"": [""3404""]}";

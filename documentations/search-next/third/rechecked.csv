@@ -1,0 +1,4 @@
+﻿id;query;title;expected;before;after;reason
+132;Ноутбук Chuwi CoreBookX;Ноутбук Chuwi CoreBookY;0;True;False;Заглавная буква модификации после строчной
+138;CoreBookX Chuwi;Chuwi CoreBookY Ноутбук;0;True;False;Заглавная буква модификации после строчной
+140;CoreBookX Ноутбук;Ноутбук Chuwi CoreBookY в комплекте;0;True;False;Заглавная буква модификации после строчной

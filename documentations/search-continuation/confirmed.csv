@@ -1,0 +1,87 @@
+﻿q_id;source;query;ids;size;cheapest_id;price;title
+2;sku-43;samsung;[119, 697, 848, 1055, 1165, 1323];6;119;1444.17;SSD Samsung 990 Pro 2TB MZ-V9P2T0BW
+2;original-7;samsung;[140, 189, 213];3;140;20.45;Переходник/адаптер Samsung USB Type-С - Mini Jack 3.5 mm (EE-UC10J), 0.09 м, черный
+2;original-8;samsung;[162, 176, 261, 298];4;261;22.89;Переходник/адаптер Samsung USB Type-С - Mini Jack 3.5 mm (EE-UC10J), 0.09 м, белый
+2;original-9;samsung;[210, 211, 241, 311];4;210;96.15;Беспроводное зарядное устройство Samsung EP-N3300, 9Вт, USB Type-C, черный
+2;original-10;samsung;[330, 586, 650, 1498];4;650;458.59;Наушники Samsung Galaxy Buds 4 (белый)
+2;original-11;samsung;[340, 541, 673];3;541;2112.8;Стиральная машина Samsung WW80AG6L28WELP
+2;original-12;samsung;[346, 595, 1057, 1510];4;346;369.0;Пылесос SAMSUNG VCC8835V37/XEV
+2;original-13;samsung;[347, 539, 674];3;539;2019.68;Стиральная машина Samsung WW80AG6L28BBLP
+2;original-14;samsung;[366, 862, 1341, 1432, 1549];5;1432;349.68;Монитор Samsung Essential S3 LS27D300GAIXCI
+2;sku-20;samsung;[369, 1441, 1546];3;1546;916.0;Монитор Samsung ViewFinity S6 (LS27D604UAIXCI)
+2;sku-21;samsung;[370, 1437, 1543];3;1437;1138.1;Монитор Samsung ViewFinity S6 S60UD LS32D604UAIXCI
+2;sku-22;samsung;[371, 1124, 1415, 1542];4;1415;832.69;Монитор Samsung ViewFinity S7 S70D LS27D700EAIXCI
+2;sku-18;samsung;[372, 713, 864, 1416, 1545];5;713;1172.01;Монитор Samsung ViewFinity S8 S80UD LS27D804UAIXCI
+2;original-16;samsung;[530, 698, 1388];3;1388;1762.4;Стиральная машина Samsung WW80AG6S28AELP
+2;original-17;samsung;[531, 592, 1364, 1508];4;531;629.96;Наушники Samsung Galaxy Buds 4 Pro черный
+2;original-18;samsung;[533, 588, 652, 874, 1339, 1500];6;533;159.0;Наушники Samsung Galaxy Buds Core черный
+2;original-19;samsung;[537, 587, 651, 1499];4;651;428.26;Наушники Samsung Galaxy Buds 4 (черный)
+2;original-20;samsung;[543, 596, 1399, 1511, 1582];5;543;351.43;Пылесос Samsung VCC8836V36/XEV
+2;original-21;samsung;[550, 1359, 1507];3;1359;328.9;Наушники Samsung Galaxy Buds 3 FE (серый)
+2;original-22;samsung;[555, 628, 852, 1583];4;555;381.71;Пылесос Samsung VCC885HH3P/XEV
+2;original-23;samsung;[582, 637, 1229, 1489];4;637;743.15;Саундбар Samsung HW-B650F
+2;original-24;samsung;[583, 638, 1228, 1490];4;638;995.37;Саундбар Samsung HW-B750F
+2;original-25;samsung;[584, 641, 1493];3;584;2046.0;Саундбар Samsung HW-Q800H
+2;original-26;samsung;[585, 645, 1497];3;645;1413.16;Саундбар Samsung HW-QS700F
+2;original-27;samsung;[589, 656, 1502];3;656;1140.72;Информационная панель Samsung IE40R
+2;original-28;samsung;[590, 657, 1503];3;1503;12148.62;Информационная панель Samsung LH24OHBEBGBXCI
+2;original-30;samsung;[594, 1384, 1509, 1586];4;1384;203.2;Пылесос Samsung VCC4520S36/XEV
+2;sku-38;samsung;[598, 662, 1052, 1513];4;662;428.74;Пылесос Samsung VCC8874H35/XEV
+2;original-32;samsung;[599, 663, 1517];3;599;7031.95;Информационная панель Samsung VM55T-E
+2;original-33;samsung;[624, 1403, 1581];3;1403;222.0;Пылесос Samsung VCC5241S3K/XEV
+2;original-34;samsung;[643, 1227, 1495];3;643;2714.71;Саундбар Samsung HW-Q930H
+2;sku-11;samsung;[686, 1086, 1528];3;1528;2537.18;Оперативная память Samsung 32GB DDR4 PC4-25600 M393A4K40EB3-CWE
+2;sku-50;samsung;[688, 701, 903, 1127, 1133, 1148, 1327, 1387];8;903;1683.75;SSD Samsung 870 Evo 2TB MZ-77E2T0BW
+2;sku-1;samsung;[689, 912, 1178, 1530];4;689;1109.0;SSD Samsung PM893 240GB MZ7L3240HCHQ-00A07
+2;sku-2;samsung;[691, 838, 1186];3;1186;5195.0;Samsung PM9A3 3.84TB MZQL23T8HCLS-00A07
+2;original-37;samsung;[692, 1114, 1411];3;1411;786.1;Игровой монитор Samsung Odyssey G4 LS27BG400EIXCI
+2;sku-51;samsung;[694, 833, 851, 1019, 1162, 1329];6;694;1236.0;SSD Samsung 990 Evo Plus 2TB MZ-V9S2T0BW
+2;sku-46;samsung;[695, 902, 922, 1060, 1082, 1130, 1150, 1344, 1386];9;902;649.35;SSD Samsung 870 Evo 500GB MZ-77E500BW
+2;sku-44;samsung;[696, 928, 1062, 1164, 1321, 1394];6;1062;869.44;Жесткий диск SSD 1Tb Samsung 990 PRO (MZ-V9P1T0BW)
+2;sku-52;samsung;[700, 1167, 1331];3;1331;1068.1;SSD Samsung 990 Pro с радиатором 1TB MZ-V9P1T0CW
+2;sku-49;samsung;[702, 900, 1058, 1125, 1132, 1146, 1338, 1393];8;1146;982.0;Samsung 870 Evo 1TB MZ-77E1T0BW
+2;sku-45;samsung;[703, 901, 921, 1126, 1131, 1147, 1334, 1398];8;1131;454.66;SSD Samsung 870 Evo 250GB MZ-77E250BW
+2;original-43;samsung;[709, 924, 1117, 1337, 1414, 1594];6;1414;690.65;Игровой монитор Samsung Odyssey G5 LS27CG550EIXCI
+2;sku-3;samsung;[714, 1182, 1400];3;1400;950.7;SSD Samsung PM9A1 1TB MZVL21T0HCLR-00B00
+2;sku-12;samsung;[831, 865, 1025, 1136, 1402, 1536];6;1536;3607.14;Оперативная память Samsung 64GB DDR4 PC4-25600 M393A8G40AB2-CWE
+2;sku-5;samsung;[837, 854, 1021];3;1021;1920.0;SSD диск Samsung PM893 480GB (MZ7L3480HCHQ-00B7C)
+2;sku-24;samsung;[840, 858, 1024];3;1024;2888.0;Информационная панель Samsung QM32C (LH32QMCEBGCXCI)
+2;sku-53;samsung;[849, 927, 1161, 1324];4;1324;815.3;SSD Samsung 990 Evo Plus 1TB MZ-V9S1T0BW
+2;sku-54;samsung;[853, 1088, 1154, 1332];4;1088;3287.02;SSD Samsung 9100 Pro 4TB MZ-VAP4T0BW
+2;sku-55;samsung;[856, 1153, 1326];3;1326;1746.4;SSD Samsung 9100 Pro 2TB MZ-VAP2T0BW
+2;sku-48;samsung;[859, 1152, 1325];3;1152;872.0;Samsung 9100 Pro 1TB MZ-VAP1T0BW
+2;sku-57;samsung;[867, 1155, 1330];3;1155;993.0;Samsung 9100 Pro с радиатором 1TB MZ-VAP1T0CW
+2;sku-7;samsung;[897, 1171, 1483];3;897;23481.94;SSD Samsung PM1653 7.68TB MZILG7T6HBLA-00A07
+2;sku-58;samsung;[904, 1080, 1149, 1479, 1535];5;1149;4872.0;Samsung 870 Evo 4TB MZ-77E4T0BW
+2;sku-59;samsung;[905, 925, 1134, 1159, 1390];5;905;686.18;SSD Samsung 980 250GB MZ-V8V250BW
+2;sku-60;samsung;[906, 1083, 1160, 1328];4;906;926.61;SSD Samsung 980 500GB MZ-V8V500BW
+2;sku-61;samsung;[907, 1158, 1322, 1391];4;907;902.62;SSD Samsung 980 1TB MZ-V8V1T0BW
+2;sku-8;samsung;[914, 1181, 1484];3;914;2921.0;SSD Samsung PM893 960GB MZ7L3960HCJR-00A07
+2;sku-25;samsung;[920, 1122, 1558];3;1558;375.0;Монитор Samsung LS24F330EAIXCI
+2;original-52;samsung;[999, 1064, 1205];3;1064;651.5;SSD Samsung 990 1TB MZ-V9V1T0BW
+2;sku-9;samsung;[1090, 1177, 1474];3;1090;4685.28;SSD Samsung PM893 1.92TB MZ7L31T9HBLT-00A07
+2;original-56;samsung;[1112, 1439, 1597];3;1439;968.25;Игровой монитор Samsung Odyssey G3 LS32DG300EIXCI
+2;original-57;samsung;[1113, 1216, 1335, 1401, 1413];5;1216;630.0;Игровой монитор Samsung Odyssey G4 LS25BG400EIXCI
+5;original-154;iphone;[576, 623, 629];3;623;2776.69;Apple Смартфон iPhone 16e Global 8/128 ГБ, eSIM, черный
+55;numbers-107;canon;[12, 42, 98];3;42;2911.99;Фотоаппарат беззеркальный Canon EOS RP Kit RF 24-105 f/4-7.1 IS STM
+95;original-209;Samsung;[44, 87, 241];3;87;374.89;Пылесос Samsung VCC8836V36/XEV
+95;original-210;Samsung;[48, 85, 239];3;48;206.0;Пылесос Samsung VCC4520S36/XEV
+95;original-211;Samsung;[65, 117, 223, 227];4;117;743.15;Саундбар Samsung HW-B650F
+95;original-212;Samsung;[66, 118, 222, 228];4;118;995.37;Саундбар Samsung HW-B750F
+95;original-213;Samsung;[69, 121, 229];3;229;2046.0;Саундбар Samsung HW-Q800H
+95;original-214;Samsung;[71, 123, 221];3;123;2714.71;Саундбар Samsung HW-Q930H
+95;original-215;Samsung;[73, 125, 230];3;125;1413.16;Саундбар Samsung HW-QS700F
+95;original-216;Samsung;[74, 130, 231];3;130;458.59;Наушники Samsung Galaxy Buds 4 (белый)
+95;original-217;Samsung;[75, 131, 232];3;131;428.26;Наушники Samsung Galaxy Buds 4 (черный)
+95;original-218;Samsung;[76, 132, 233];3;233;174.81;Наушники Samsung Galaxy Buds Core (черный)
+95;original-219;Samsung;[78, 136, 234];3;136;1140.72;Информационная панель Samsung IE40R
+95;original-220;Samsung;[79, 137, 235];3;79;12148.62;Информационная панель Samsung LH24OHBEBGBXCI
+95;original-221;Samsung;[89, 142, 243];3;142;428.74;Пылесос Samsung VCC8874H35/XEV
+95;original-222;Samsung;[93, 143, 244];3;244;7031.95;Информационная панель Samsung VM55T-E
+250;original-276;lego 42197;[1, 3, 4, 5, 6];5;1;60.0;Конструктор LEGO Technic 42197 Экскаватор-погрузчик
+254;original-284;sony wh-1000xm5;[1, 6, 9, 15, 19, 23, 24, 36, 37, 40, 42, 44, 45, 47, 48, 50];16;50;768.0;Sony WH-1000XM5 (черный)
+254;original-285;sony wh-1000xm5;[2, 7, 11, 12, 18, 27, 29, 30, 33, 34, 41, 43, 46, 49, 51];15;7;860.0;Наушники Sony WH-1000XM5 (серый)
+254;original-286;sony wh-1000xm5;[3, 8, 13, 14, 16, 26, 28, 35, 38, 39, 52];11;52;840.0;Sony WH-1000XM5 (темно-синий)
+254;original-287;sony wh-1000xm5;[4, 17, 25, 31, 32, 53];6;53;860.0;Sony WH-1000XM5 (розовый)
+858;original-332;Наушники Samsung Galaxy Buds 3 Pro (серебристый);[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19];19;19;480.0;Наушники Samsung Galaxy Buds 3 Pro (серебристый)
+55;EOS R7 Body;canon;[17, 63, 90];3;63;3402.97;Фотоаппарат беззеркальный Canon EOS R7 Body

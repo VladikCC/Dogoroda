@@ -1,0 +1,29 @@
+﻿q_id;signed_id;query;shop;title;category;extra;expected;prior;actual;result;reason
+232;2;Смартфон Apple iPhone 16 128GB (бирюзовый);theapple;Смартфон Apple iPhone 16 Plus 128GB (бирюзовый);;[];True;True;False;FN;Другая модификация телефона
+239;2;Смартфон Apple iPhone 15 128GB (голубой);ultra;Смартфон Apple iPhone 15 Plus 128GB (голубой);;[];True;True;False;FN;Другая модификация телефона
+368;2;Дрель-шуруповерт Wortex DR;megaliner;Дрель-шуруповерт WORTEX LX DR 1023-1 в коробке;;[];True;True;False;FN;Иной префикс серии инструмента
+368;7;Дрель-шуруповерт Wortex DR;megaliner;Дрель-шуруповерт Wortex LX DR 1025 D 1335620;;[];True;True;False;FN;Иной префикс серии инструмента
+636;3;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro 256GB (серебристый);;[];True;True;False;FN;Другая модификация телефона
+636;6;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro 256GB (космический оранжевый);;[];True;True;False;FN;Другая модификация телефона
+636;7;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro 256GB (глубокий синий);;[];True;True;False;FN;Другая модификация телефона
+636;8;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max 256GB (серебристый);;[];True;True;False;FN;Другая модификация телефона
+636;9;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max 256GB (космический оранжевый);;[];True;True;False;FN;Другая модификация телефона
+636;10;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max 256GB (глубокий синий);;[];True;True;False;FN;Другая модификация телефона
+636;12;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max Dual eSim 256GB (глубокий синий);;[];True;True;False;FN;Другая модификация телефона
+636;15;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max Dual eSim 256GB (серебристый);;[];True;True;False;FN;Другая модификация телефона
+636;16;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Max Dual eSim 256GB (космический оранжевый);;[];True;True;False;FN;Другая модификация телефона
+636;17;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Dual eSim 256GB (серебристый);;[];True;True;False;FN;Другая модификация телефона
+636;18;Телефон Apple iPhone 17 256GB;rulez;Телефон Apple iPhone 17 Pro Dual eSim 256GB (космический оранжевый);;[];True;True;False;FN;Другая модификация телефона
+657;6;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (белый);;[];True;True;False;FN;Другая модификация телефона
+657;7;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (бирюзовый);;[];True;True;False;FN;Другая модификация телефона
+657;8;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (розовый);;[];True;True;False;FN;Другая модификация телефона
+657;9;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (ультрамарин);;[];True;True;False;FN;Другая модификация телефона
+657;10;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Plus 256GB (черный);;[];True;True;False;FN;Другая модификация телефона
+657;11;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (белый титан);;[];True;True;False;FN;Другая модификация телефона
+657;12;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (природный титан);;[];True;True;False;FN;Другая модификация телефона
+657;13;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (пустынный титан);;[];True;True;False;FN;Другая модификация телефона
+657;14;Смартфон Apple iPhone 16 256GB;theapple;Смартфон Apple iPhone 16 Pro Max 256GB (черный титан);;[];True;True;False;FN;Другая модификация телефона
+880;2;Смартфон Apple iPhone 16 128GB (розовый);theapple;Смартфон Apple iPhone 16 Plus 128GB (розовый);;[];True;True;False;FN;Другая модификация телефона
+916;2;Смартфон Apple iPhone 16 128GB (белый);ultra;Смартфон Apple iPhone 16 Pro 128GB (белый титан);;[];True;True;False;FN;Другая модификация телефона
+916;3;Смартфон Apple iPhone 16 128GB (белый);ultra;Смартфон Apple iPhone 16 Plus 128GB (белый);;[];True;True;False;FN;Другая модификация телефона
+916;4;Смартфон Apple iPhone 16 128GB (белый);ultra;Смартфон Apple iPhone 16 Pro Dual SIM 128GB (белый титан);;[];True;True;False;FN;Другая модификация телефона
