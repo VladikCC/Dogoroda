@@ -100,6 +100,7 @@ from .electronics.pars_igadget import parse_igadget
 from .electronics.pars_impulsetrade import parse_impulsetrade
 from .electronics.pars_istore import parse_istore
 from .electronics.pars_itmarket import parse_itmarket
+from .electronics.pars_justmobile import parse_justmobile
 from .electronics.pars_kseon import parse_kseon
 from .electronics.pars_ladybug import parse_ladybug
 from .electronics.pars_life import parse_life
@@ -345,6 +346,7 @@ SHOPS_BY_CATEGORY = {
         "impulsetrade": parse_impulsetrade,
         "istore": parse_istore,
         "itmarket": parse_itmarket,
+        "justmobile": parse_justmobile,
         "kseon": parse_kseon,
         "ladybug": parse_ladybug,
         "life": parse_life,
