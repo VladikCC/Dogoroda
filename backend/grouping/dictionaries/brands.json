@@ -1,0 +1,15 @@
+{
+    "nothing": "nothing", "apple": "apple", "iphone": "apple", "айфон": "apple",
+    "samsung": "samsung", "самсунг": "samsung", "xiaomi": "xiaomi", "redmi": "xiaomi",
+    "honor": "honor", "huawei": "huawei", "google": "google", "motorola": "motorola",
+    "oneplus": "oneplus", "poco": "poco", "realme": "realme", "oppo": "oppo", "vivo": "vivo",
+    "sony": "sony", "bosch": "bosch", "lg": "lg", "lego": "lego", "лего": "lego",
+    "haier": "haier", "redmond": "redmond", "kitfort": "kitfort", "gorenje": "gorenje",
+    "philips": "philips", "canon": "canon", "nikon": "nikon", "lenovo": "lenovo",
+    "asus": "asus", "hp": "hp", "acer": "acer", "msi": "msi", "askona": "askona",
+    "atlant": "atlant", "атлант": "atlant", "gefest": "gefest", "kingston": "kingston",
+    "intel": "intel", "amd": "amd", "casio": "casio", "yamaha": "yamaha",
+    "бцк": "бцк", "красносельскстройматериалы": "красносельскстройматериалы",
+    "ceresit": "ceresit", "тайфун": "тайфун", "ilmax": "ilmax", "knauf": "knauf",
+    "пинскдрев": "пинскдрев", "орматек": "орматек", "vegas": "vegas", "ikea": "ikea"
+}
