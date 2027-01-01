@@ -267,6 +267,8 @@ const progress = $('#loading');
 const progressText = $('#progress-text');
 const cart = $('.cart');
 const statusText = $('#search-message');
+const limitsText = $('#search-limits');
+const loadPages = $('#load-pages');
 const query = $('#query');
 
 function updateSearchValidity() {
@@ -757,6 +759,9 @@ $('form').addEventListener('submit', async event => {
     }
     const shops = Array.from(document.querySelectorAll('[name=shops]:checked'), input => input.value);
     currentSearch?.abort();
+    loadPages.hidden = true;
+    loadPages.onclick = null;
+    setMessage(limitsText);
     for (const element of [cart, progressText, progress]) {
         for (const animation of element.getAnimations()) animation.cancel();
     }
@@ -793,9 +798,37 @@ $('form').addEventListener('submit', async event => {
     const includeUsed = $('#kufar-used')?.checked;
     const items = [];
     const active = new Set();
+    const seen = new Set();
     let next = 0;
     let done = 0;
-    const failed = [];
+    const failed = new Set();
+    const limited = [];
+    const pages = new Map();
+
+    async function fetchBatch(shop, page) {
+        const request = new URLSearchParams(params);
+        request.set('shops', shop);
+        if (page) request.set('page', page);
+        else if (shop === '4mobile' || shop === 'mamashop') request.set('preview', 'true');
+        if (shop === 'kufar' && includeUsed) request.set('kufar_used', 'true');
+        const data = await fetchJSON('/search/?' + request, signal);
+        if (signal.aborted) return [];
+        const following = data.next_pages?.[shop];
+        if (following) pages.set(shop, following);
+        if (data.failed_shops?.includes(shop)) failed.add(shop);
+        else {
+            failed.delete(shop);
+            if (!following) pages.delete(shop);
+        }
+        if (data.limited_shops?.includes(shop)) limited.push(shop);
+        return data.items.filter(item => {
+            if (!item.id && !item.url) return true;
+            const key = item.id ?? item.url;
+            if (seen.has(key)) return false;
+            seen.add(key);
+            return true;
+        });
+    }
 
     function updateProgress() {
         setMessage(progressText, 'searchProgress', {
@@ -803,20 +836,26 @@ $('form').addEventListener('submit', async event => {
         });
     }
 
-    // Each response completes one shop. Keep only a few requests in flight.
+    // Show slow stores immediately. Only prefetch another batch after a fast first page.
     async function worker() {
         while (!signal.aborted && next < shops.length) {
             const shop = shops[next++];
             active.add(shop);
             updateProgress();
             try {
-                const data = await fetchJSON('/search/?' + params + '&shops=' + encodeURIComponent(shop) + (shop === 'kufar' && includeUsed ? '&kufar_used=true' : ''), signal);
+                const started = performance.now();
+                const batch = await fetchBatch(shop);
                 if (signal.aborted) return;
-                if (data.failed_shops?.includes(shop)) failed.push(shop);
-                addResults(items, data.items);
+                addResults(items, batch);
+                if (pages.has(shop) && !failed.has(shop) && performance.now() - started < 5000) {
+                    updateProgress();
+                    const following = await fetchBatch(shop, pages.get(shop));
+                    if (signal.aborted) return;
+                    addResults(items, following);
+                }
             } catch (error) {
                 if (signal.aborted) return;
-                failed.push(shop);
+                failed.add(shop);
             }
             active.delete(shop);
             done++;
@@ -844,13 +883,52 @@ $('form').addEventListener('submit', async event => {
     if (signal.aborted) return;
     await finishProgress(signal);
     if (signal.aborted) return;
-    if (failed.length) setMessage(statusText, 'shopsFailed', { shops: failed });
+    function updateStatus() {
+        setMessage(statusText, failed.size ? 'shopsFailed' : items.length || pages.size ? null : 'noResults',
+            { shops: [...failed] });
+        if (limited.length) setMessage(limitsText, 'shopLimits', { shops: limited });
+        loadPages.hidden = !pages.size;
+        loadPages.disabled = false;
+        if (pages.size) setMessage(loadPages, 'loadPages', { shops: [...pages.keys()] });
+    }
+
+    updateStatus();
     if (items.length) {
         showSortControl(items);
         if (offers.getBoundingClientRect().top >= window.innerHeight - 80) reveal(sortControl);
-    } else if (!failed.length) {
-        setMessage(statusText, 'noResults');
     }
+    loadPages.onclick = async () => {
+        loadPages.disabled = true;
+        setMessage(loadPages, 'loadingPages', { shops: [...pages.keys()] });
+        const batches = await Promise.all([...pages].map(async ([shop, page]) => {
+            try {
+                return await fetchBatch(shop, page);
+            } catch {
+                failed.add(shop);
+                return [];
+            }
+        }));
+        if (signal.aborted) return;
+        const batch = batches.flat();
+        if (batch.length) {
+            // Regroup the full set so a cheaper later offer can become the best one.
+            sortControl.inert = true;
+            featuredShops.disconnect();
+            featuredResults.replaceChildren();
+            results.replaceChildren(featuredResults);
+            const combined = items.splice(0).concat(batch);
+            addResults(items, combined);
+            try {
+                await loadVariants(items, params.get('query'), signal);
+            } catch (error) {
+                if (!signal.aborted) console.warn('Could not regroup offers', error);
+            }
+            if (signal.aborted) return;
+            showSortControl(items);
+            if (sortOption.value !== 'default') sortResults();
+        }
+        updateStatus();
+    };
 });
 
 const language = $('.language');

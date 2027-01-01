@@ -408,7 +408,16 @@ small { color: var(--muted); font-size: .8rem; display: block; }
 #shop-category-panel.switching > :not([hidden]) { animation: arrive .25s ease; }
 #shops-panel.expanded + #catalog-status:not(:empty) { margin-top: var(--section-gap); }
 #retry:not([hidden]) { display: block; margin-top: .5rem; }
-.search-help, #loading, #search-message:not(:empty), #offers { margin: var(--section-gap) var(--gutter) 0; }
+#load-pages:not([hidden]) {
+    display: block;
+    margin: 1rem var(--gutter) 0;
+    max-width: calc(100% - 2 * var(--gutter));
+    color: var(--active);
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+.search-help, #loading, #search-message:not(:empty), #search-limits:not(:empty), #offers { margin: var(--section-gap) var(--gutter) 0; }
 /* The closed filters already leave one section gap below the buttons. */
 form:has(#shops-panel:not(.expanded) + #catalog-status:empty) + .search-help { margin-top: 0; }
 #search-help:hover { color: var(--active); }
