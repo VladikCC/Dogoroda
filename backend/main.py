@@ -6,6 +6,9 @@ from database.db_config import SessionLocal, Product, init_db
 
 from urllib.parse import urlparse, parse_qs
 
+from grouping.api import GroupRequest, group_response, offer_revision, product_offer
+from grouping.best_offer import matches_query
+from grouping.search import query_spelling
 from parsers import SHOP_PARSERS
 from parsers.catalog import shop_catalog
 from parsers.music_and_audio.pars_audiohifi import fetch_photo
@@ -71,8 +74,19 @@ def audiohifi_photo(product_id: int):
     })
 
 
+@app.post("/search/group")
+def group_search(request: GroupRequest):
+    versions = {ref.id: ref.revision for ref in request.offers}
+    if not versions:
+        return group_response(versions, [], request.query)
+    with SessionLocal() as db:
+        products = db.query(Product).filter(Product.id.in_(list(versions))).all()
+    return group_response(versions, products, request.query, strict_variants=request.strict_variants)
+
+
 @app.get("/{full_path:path}")
-def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inaccuracy: int = Query(10, ge=0, le=100)):
+def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True,
+               inaccuracy: int = Query(10, ge=0, le=100), kufar_used: bool = False, page: int = 1, preview: bool = False):
     # print(parameters)
     # print(request.url.query)
     # print(request.url)
@@ -83,15 +97,31 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inac
     if not query:
         return Response("done", [])
 
+    if fuzzy_search:
+        query = query_spelling(query)
     results = []
     failed = []
+    limited = []
+    next_pages = {}
+    if page < 1 or page > 10000 or (page > 1 and shops not in ("mamashop", "4mobile")):
+        raise HTTPException(422, "Invalid listing page")
 
     for shop in dict.fromkeys(shops.split('-')):
         parser = SHOP_PARSERS.get(shop)
         if parser is None:
             continue
         try:
-            results.append(parser(query, fuzzy_search, inaccuracy))
+            options = {"include_used": kufar_used} if shop == "kufar" else {}
+            if shop in ("4mobile", "mamashop"):
+                options.update(page=page, preview=preview and page == 1)
+            rows = parser(query, fuzzy_search, inaccuracy, **options)
+            results.append(rows)
+            if getattr(rows, "next_page", None):
+                next_pages[shop] = rows.next_page
+            if getattr(rows, "source_limit", None):
+                limited.append(shop)
+            elif getattr(rows, "failed", getattr(rows, "incomplete", False)):
+                failed.append(shop)
         except Exception:
             failed.append(shop)
             logging.exception("Search failed in %s", shop)
@@ -101,16 +131,28 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True, inac
     for shop in results:
         for res in shop:
             item = Item()
+            item.id = getattr(res, "id", None)
+            item.revision = offer_revision(res) if item.id is not None else None
+            item.price_kind = (getattr(res, "facts", None) or {}).get("price_kind", "exact")
+            item.condition = (getattr(res, "facts", None) or {}).get("condition")
+            item.sell_unit = (getattr(res, "facts", None) or {}).get("sell_unit")
+            item.matches_query = matches_query(query, product_offer(res))
             item.title = res.title
             item.price = res.price
             item.img = res.img_url
             if res.shop_name == "audiohifi" and res.img_url:
                 item.img_fallback = f"/search/photos/audiohifi/{res.id}"
             item.url = res.product_url
+            if res.shop_name == 'shop.by':
+                item.url = (getattr(res, 'facts', None) or {}).get('destination', item.url)
             item.shop = res.shop_name
             result.append(item)
 
     response = Response("done", result)
+    if next_pages:
+        response.next_pages = next_pages
+    if limited:
+        response.limited_shops = limited
     if failed:
         response.failed_shops = failed
     return response
