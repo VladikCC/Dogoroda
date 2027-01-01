@@ -5,7 +5,7 @@
 <h1><strong>buybye</strong></h1>
 <em>We wanted B2B, but ended up with BB.</em>
 </td>
-<td width="62%"><img src="docs/images/buybye.png" width="600" alt="Desktop and mobile search"></td>
+<td width="62%"><img src="docs/images/buybye-en.png" width="600" alt="Desktop and mobile search"></td>
 </tr>
 </table>
 
