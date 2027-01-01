@@ -189,6 +189,7 @@ from .kids.pars_ergonomic import parse_ergonomic
 from .kids.pars_isu import parse_isu
 from .kids.pars_mamashop import parse_mamashop
 from .kids.pars_mirdetstva import parse_mirdetstva
+from .kids.pars_semjaigraj import parse_semjaigraj
 from .kids.pars_towntoys import parse_towntoys
 from .kids.pars_vipbaby import parse_vipbaby
 from .kids.pars_vovka import parse_vovka
@@ -452,6 +453,7 @@ SHOPS_BY_CATEGORY = {
         "isu": parse_isu,
         "mamashop": parse_mamashop,
         "mirdetstva": parse_mirdetstva,
+        "semjaigraj": parse_semjaigraj,
         "towntoys": parse_towntoys,
         "vipbaby": parse_vipbaby,
         "vovka": parse_vovka,

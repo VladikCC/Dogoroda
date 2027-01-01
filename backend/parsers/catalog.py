@@ -22,6 +22,7 @@ DEFAULT_SHOPS = {
 }
 
 SHOP_LABELS = {
+    "semjaigraj": "www.semjaigraj.by",
     "marketsveta": "www.marketsveta.by",
     "isu": "www.isu.by",
     "kushetkahome": "kushetka-home.by",
