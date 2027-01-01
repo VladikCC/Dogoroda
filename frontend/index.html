@@ -137,23 +137,27 @@
             <button type="button" id="retry" hidden data-lang="catalogRetry">Повторить загрузку</button>
         </form>
 
-        <details>
-            <summary>
+        <div class="search-help">
+            <button type="button" id="search-help" aria-controls="search-help-panel" aria-expanded="false">
                 <span data-lang="help">Как пользоваться поиском?</span>
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m6 9 6 6 6-6" />
+                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
                 </svg>
-            </summary>
-            <p data-lang="helpIntro">Обычно поиск не требует точности. Например, можно искать так:</p>
-            <ul>
-                <li data-lang="helpFormatting">“nothing phone 3a” и “Nothing Phone (3a)” покажут одинаковые результаты;</li>
-                <li data-lang="helpTypos">Небольшие опечатки почти не влияют на поиск - например, “huwei watch fit pro” в большинстве магазинов получит те же результаты, что и “huawei watch fit pro”, но это зависит от магазина;</li>
-                <li data-lang="helpErrors">А вот заметные ошибки портят выдачу: “cnon powrsot g7 x mark III” найдет гораздо меньше, чем “canon powershot g7 x mark III”;</li>
-            </ul>
-            <p data-lang="helpModel">Но при этом из-за неточного поиска “iphone 17” может найти в том числе IPhone 17 Pro. Чтобы сузить поиск, укажи точное название модели.</p>
-            <p data-lang="helpSimilarity">В идеале - писать название товара стоит точь-в-точь как оригинальное, потому что даже разные магазины могут по-разному назвать один товар. Если лишних товаров слишком много, отключи неточный поиск в Параметрах — тогда в результатах останутся только названия, которые содержат твой запрос целиком. Схожесть названия товара с твоим запросом влияет на выдачу поиска - в него не попадают результаты, в названиях которых много символов, которых нет в запросе. Регистр на поиск не влияет.</p>
-            <p data-lang="helpShops">Площадки, из которых берётся информация о товарах, можно переключать в Магазинах. Чем больше площадок, тем поиск дольше - больше всего времени занимают Куфар, Ozon и Wildberries.</p>
-        </details>
+            </button>
+            <div id="search-help-panel" inert>
+                <div class="search-help-content">
+                    <p data-lang="helpIntro">Обычно поиск не требует точности. Например, можно искать так:</p>
+                    <ul>
+                        <li data-lang="helpFormatting">“nothing phone 3a” и “Nothing Phone (3a)” покажут одинаковые результаты;</li>
+                        <li data-lang="helpTypos">Небольшие опечатки почти не влияют на поиск - например, “huwei watch fit pro” в большинстве магазинов получит те же результаты, что и “huawei watch fit pro”, но это зависит от магазина;</li>
+                        <li data-lang="helpErrors">А вот заметные ошибки портят выдачу: “cnon powrsot g7 x mark III” найдет гораздо меньше, чем “canon powershot g7 x mark III”;</li>
+                    </ul>
+                    <p data-lang="helpModel">Но при этом из-за неточного поиска “iphone 17” может найти в том числе IPhone 17 Pro. Чтобы сузить поиск, укажи точное название модели.</p>
+                    <p data-lang="helpSimilarity">В идеале - писать название товара стоит точь-в-точь как оригинальное, потому что даже разные магазины могут по-разному назвать один товар. Если лишних товаров слишком много, отключи неточный поиск в Параметрах или увеличь схожесть - тогда в результатах останутся только названия, которые содержат твой запрос целиком. Схожесть названия товара с твоим запросом влияет на выдачу поиска - в него не попадают результаты, в названиях которых много символов, которых нет в запросе. Регистр на поиск не влияет.</p>
+                    <p data-lang="helpShops">Площадки, из которых берётся информация о товарах, можно переключать в Магазинах. Чем больше площадок, тем поиск дольше - больше всего времени занимают Куфар, Ozon и Wildberries.</p>
+                </div>
+            </div>
+        </div>
 
         <div id="loading" role="status" hidden>
             <div class="cart-lane" aria-hidden="true">

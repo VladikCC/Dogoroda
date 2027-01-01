@@ -397,32 +397,31 @@ small { color: var(--muted); font-size: .8rem; display: block; }
 #shop-category-panel.switching > :not([hidden]) { animation: arrive .25s ease; }
 #shops-panel.expanded + #catalog-status:not(:empty) { margin-top: var(--section-gap); }
 #retry:not([hidden]) { display: block; margin-top: .5rem; }
-details, #loading, #search-message:not(:empty), #offers { margin: var(--section-gap) var(--gutter) 0; }
+.search-help, #loading, #search-message:not(:empty), #offers { margin: var(--section-gap) var(--gutter) 0; }
 /* The closed filters already leave one section gap below the buttons. */
-form:has(#shops-panel:not(.expanded) + #catalog-status:empty) + details { margin-top: 0; }
-summary:hover { color: var(--active); }
-summary {
+form:has(#shops-panel:not(.expanded) + #catalog-status:empty) + .search-help { margin-top: 0; }
+#search-help:hover { color: var(--active); }
+#search-help:focus-visible { outline: 2px solid var(--active); outline-offset: 3px; }
+#search-help {
     transition: color .2s;
     display: flex;
     align-items: center;
     gap: .25rem;
-    list-style: none;
-    width: fit-content;
+    text-align: left;
 }
-summary::-webkit-details-marker { display: none; }
-summary svg { flex: none; transform: rotate(0deg); transition: transform .2s ease; }
-details[open] > summary svg { transform: rotate(180deg); }
-details::details-content {
+#search-help svg { flex: none; width: 24px; stroke-width: 1.5; transition: rotate .2s ease; }
+#search-help[aria-expanded=true] svg { rotate: 180deg; }
+#search-help-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    overflow: clip;
     opacity: 0;
-    translate: 0 -.75rem;
-    transition: opacity .32s ease, translate .32s ease, content-visibility .32s allow-discrete;
+    transition: grid-template-rows .32s ease, opacity .32s ease;
 }
-details[open]::details-content { opacity: 1; translate: 0; }
-@supports not selector(details::details-content) {
-    details[open] > :not(summary) { animation: arrive .32s ease; }
-}
-details p { margin-top: 1.25rem; }
-summary + p { margin-top: .4rem; }
+#search-help-panel.expanded { grid-template-rows: 1fr; opacity: 1; }
+.search-help-content { min-height: 0; }
+.search-help-content p { margin-top: 1.25rem; }
+.search-help-content p:first-child { margin-top: .4rem; }
 ul { padding-left: 1.5rem; }
 #loading {
     display: flex;

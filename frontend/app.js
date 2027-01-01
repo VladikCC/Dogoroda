@@ -87,7 +87,7 @@ function setExpanded(trigger, expanded) {
     panel.classList.toggle('expanded', expanded);
 }
 
-for (const trigger of [$('#shops'), $('#parameters'), $('.lang')]) {
+for (const trigger of [$('#shops'), $('#parameters'), $('#search-help'), $('.lang')]) {
     trigger.addEventListener('click', () => {
         setExpanded(trigger, trigger.getAttribute('aria-expanded') !== 'true');
     });
