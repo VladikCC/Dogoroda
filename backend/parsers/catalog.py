@@ -7,7 +7,6 @@ CATEGORY_LABELS = {
     "building_supplies": "Строительство и ремонт",
     "jewelry_and_watches": "Украшения и часы",
     "general_stores": "Универсальные магазины",
-    "marketplaces": "Маркетплейсы",
     "books_and_stationery": "Книги и канцтовары",
     "kids": "Детские товары",
     "furniture": "Мебель",
@@ -23,6 +22,7 @@ DEFAULT_SHOPS = {
 }
 
 SHOP_LABELS = {
+    "semjaigraj": "www.semjaigraj.by",
     "marketsveta": "www.marketsveta.by",
     "isu": "www.isu.by",
     "kushetkahome": "kushetka-home.by",
@@ -43,6 +43,7 @@ SHOP_LABELS = {
     "tehnozorka": "tehno-zorka.by",
     "timeshop": "time-shop.by",
     "chitatel": "chitatel.by (uchitel.by)",
+    "kufar": "Куфар",
     "onliner": "Onliner",
     "ozon": "Ozon",
     "shopby": "Shop.by",
@@ -52,7 +53,6 @@ SHOP_LABELS = {
     "totaltools": "total-tools.by",
     "21vek": "21vek",
     "5element": "5 элемент",
-    "ashop": "a-shop.by",
     "naskidke": "на-скидке.бел",
     "prozakaz": "prozakaz.by (для юрлиц)",
     "silaby": "Электросила",

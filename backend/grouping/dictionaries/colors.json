@@ -1,0 +1,15 @@
+{
+    "прозрачный": "transparent", "прозрачная": "transparent", "transparent": "transparent",
+    "белоснежная": "white", "белоснежный": "white",
+    "бургунди": "burgundy", "burgundy": "burgundy", "золотистый": "golden",
+    "коралловый": "coral", "coral": "coral", "оранжевый": "orange", "orange": "orange",
+    "ультрамарин": "ultramarine", "ultramarine": "ultramarine", "бирюзовый": "turquoise",
+    "сиреневый": "lilac", "звездный": "starlight", "небесно-голубой": "sky-blue",
+    "black": "black", "черный": "black", "черная": "black", "черное": "black",
+    "white": "white", "белый": "white", "белая": "white", "белое": "white",
+    "blue": "blue", "синий": "blue", "синяя": "blue", "голубой": "light-blue",
+    "темно-синий": "dark-blue", "серый": "gray", "grey": "gray", "gray": "gray",
+    "серебристый": "silver", "silver": "silver", "розовый": "pink", "pink": "pink",
+    "зеленый": "green", "green": "green", "red": "red", "красный": "red",
+    "фиолетовый": "purple", "purple": "purple", "золотой": "gold", "gold": "gold"
+}

@@ -1,4 +1,3 @@
-from concurrent.futures import ThreadPoolExecutor
 import json
 
 from bs4 import BeautifulSoup, SoupStrainer
@@ -6,18 +5,15 @@ import requests
 
 from ..core import HEADERS, shop_url
 from ..matching import matches_search
-from ..offers import Offer, save_offers
+from ..offers import Offer, PartialOffers, load_details, save_offers
 
 
 BASE = "https://medtehnika.by"
 
 
 def product_offer(url):
-    try:
-        response = requests.get(url, headers=HEADERS, timeout=(3, 5))
-        response.raise_for_status()
-    except requests.RequestException:
-        return None
+    response = requests.get(url, headers=HEADERS, timeout=(3, 5))
+    response.raise_for_status()
 
     scripts = SoupStrainer("script", type="application/ld+json")
     for script in BeautifulSoup(response.content, "lxml", parse_only=scripts).find_all("script"):
@@ -47,6 +43,6 @@ def parse_medtehnika(search_name, fuzzy_search=True, inaccuracy=10):
     )
     if not urls:
         return []
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(product_offer, list(urls)[:6]))
-    return save_offers("medtehnika", BASE, query, filter(None, results), fuzzy_search, inaccuracy)
+    offers = load_details(urls, product_offer, limit=6)
+    saved = save_offers("medtehnika", BASE, query, offers, fuzzy_search, inaccuracy)
+    return PartialOffers(saved) if getattr(offers, "incomplete", False) else saved

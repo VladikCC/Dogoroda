@@ -1,5 +1,6 @@
 
 import os
+from pathlib import Path
 from datetime import datetime
 
 from sqlalchemy import (
@@ -9,6 +10,8 @@ from sqlalchemy import (
     Float,
     String,
     DateTime,
+    JSON,
+    inspect,
 )
 from sqlalchemy.dialects.postgresql import insert as postgres_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
@@ -82,6 +85,8 @@ class Product(Base):
         default="21vek",
     )
 
+    facts = Column(JSON(none_as_null=True), nullable=True)
+
     updated_at = Column(
         DateTime,
         default=datetime.now,
@@ -91,6 +96,13 @@ class Product(Base):
 
 def init_db():
     Base.metadata.create_all(bind=engine)
+    with engine.begin() as conn:
+        if 'facts' not in {c['name'] for c in inspect(conn).get_columns('products')}:
+            if conn.dialect.name == 'sqlite':
+                conn.exec_driver_sql("ALTER TABLE products ADD COLUMN facts JSON")
+            else:
+                migration = Path(__file__).parent / "migrations/001_product_facts.sql"
+                conn.exec_driver_sql(migration.read_text(encoding="utf-8"))
 
 
 def save_products(products):
@@ -100,19 +112,16 @@ def save_products(products):
         row["price"] = float("".join(str(row["price"]).split()).replace(",", "."))
         row.setdefault("img_url", None)
         row.setdefault("currency", "BYN")
+        row.setdefault("facts", None)
         by_url[row["product_url"]] = row
 
     if not by_url:
         return []
 
-<<<<<<< HEAD
-    # Take row locks in the same order even when two searches overlap.
-=======
     # Take row locks in the same order when concurrent searches overlap.
->>>>>>> dev-a
     rows = [by_url[url] for url in sorted(by_url)]
     stored = {}
-    updated_columns = ("shop_product_id", "title", "price", "currency", "img_url", "shop_name")
+    updated_columns = ("shop_product_id", "title", "price", "currency", "img_url", "shop_name", "facts")
 
     with SessionLocal() as db, db.begin():
         insert = sqlite_insert if db.bind.dialect.name == "sqlite" else postgres_insert

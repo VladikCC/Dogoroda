@@ -11,6 +11,7 @@ SEARCH = HtmlSearch(
     prices='.msh-card__price',
     title_attr='title',
     card_class="msh-card",
+    catalog_redirect=True,
 )
 
 parse_tempus = partial(parse_html_shop, 'tempus', SEARCH)

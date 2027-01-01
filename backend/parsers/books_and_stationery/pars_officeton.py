@@ -27,7 +27,7 @@ def officeton_offers(base, query):
         image = card.select_one("img.prod-pic__image-main")
         yield Offer(
             link.get_text(" ", strip=True), full_price(card, ".prod-price-drop__line"), link.get("href"),
-            image.get("src", "") if image else "",
+            (image.get("data-original") or image.get("src", "")) if image else "",
         )
 
     for group in soup.select(".group-section:has(.js-lazy-table-list)"):
@@ -45,7 +45,7 @@ def officeton_offers(base, query):
             image = link.select_one("img")
             yield Offer(
                 title.get_text(" ", strip=True), full_price(row, ".prod-card-table-price-cell .line"),
-                urljoin(response.url, link["href"]), image.get("src", "") if image else "", row["data-item"],
+                urljoin(response.url, link["href"]), (image.get("data-original") or image.get("src", "")) if image else "", row["data-item"],
             )
 
 

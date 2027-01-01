@@ -2,6 +2,7 @@ import re
 from urllib.parse import urljoin
 
 import requests
+from parsers.facts import names, product_facts
 from parsers.matching import matches_search
 
 from database.db_config import save_products
@@ -23,5 +24,11 @@ def parse_5element(search_name: str, fuzzy_search: bool = True, inaccuracy: int 
         if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(item['price']).strip().replace(' ', '')):
             continue
 
-        products.append(dict(shop_product_id=str(item['id']), title=item['name'], price=str(item['price']), product_url=urljoin('https://5element.by', item['link_url']), img_url=item.get('image_url'), shop_name='5element', currency='BYN'))
+        attrs = item.get('attributes') or {}
+        codes = attrs.get('vendorcode') if isinstance(attrs, dict) else None
+        # The feed does not guarantee that vendorcode identifies a manufacturer variant.
+        code = codes[0] if isinstance(codes, list) and len(codes) == 1 else None
+        facts = product_facts(brand=item.get('brand'), categories=names(item.get('categories')),
+                              manufacturer_code=code)
+        products.append(dict(facts=facts, shop_product_id=str(item['id']), title=item['name'], price=str(item['price']), product_url=urljoin('https://5element.by', item['link_url']), img_url=item.get('image_url'), shop_name='5element', currency='BYN'))
     return save_products(products)

@@ -1,5 +1,5 @@
-from concurrent.futures import ThreadPoolExecutor
-from functools import partial
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from time import monotonic
 from urllib.parse import parse_qsl, urlsplit
 
 import requests
@@ -7,13 +7,14 @@ import requests
 from ..core import HEADERS, shop_url
 from ..matching import matches_search
 from ..nextjs import NextSearch
-from ..offers import Offer, save_offers
+from ..offers import Offer, PartialOffers, save_offers
 
 
 LIFE_BASE = "https://market.life.by"
 
 
 LIFE_SEARCH = NextSearch(LIFE_BASE)
+DETAIL_POOL = ThreadPoolExecutor(max_workers=4, thread_name_prefix="life-detail")
 
 
 def life_page_items(url, *, params=None):
@@ -47,8 +48,8 @@ def life_full_price(base, row):
                     and not price.get("discountForObligations")
                 ):
                     return Offer(row["name"], price["priceWithDiscount"], url, row.get("image") or "")
-    except requests.RequestException:
-        return None
+    except (requests.RequestException, ValueError, KeyError, TypeError):
+        return False
     return None
 
 
@@ -67,10 +68,31 @@ def parse_life(search_name, fuzzy_search=True, inaccuracy=10):
             for row in section["items"]:
                 if row.get("url") and matches_search(query, row["name"], fuzzy_search, inaccuracy):
                     rows.setdefault(row["url"], row)
-    # The search index exposes tariff prices. Check the first result page's
-    # matching devices for their separate one-time payment.
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        offers = list(pool.map(partial(life_full_price, base), list(rows.values())[:12]))
-    return save_offers(shop_id="life", base=base, query=query,
-                       offers=(offer for offer in offers if offer is not None),
-                       fuzzy_search=fuzzy_search, inaccuracy=inaccuracy)
+    # Neither the tariff payment nor the index's fullPrice is the OTP price.
+    # Bound concurrent requests across searches, not just within one query.
+    devices = list(rows.values())
+    deadline = monotonic() + 30
+    offers = {}
+    incomplete = False
+    pending = {}
+    index = 0
+    while index < len(devices) or pending:
+        if monotonic() >= deadline:
+            for task in pending:
+                task.cancel()
+            incomplete = True
+            break
+        while len(pending) < 4 and index < len(devices):
+            pending[DETAIL_POOL.submit(life_full_price, base, devices[index])] = index
+            index += 1
+        done, _ = wait(pending, timeout=max(0, deadline - monotonic()), return_when=FIRST_COMPLETED)
+        for task in done:
+            position = pending.pop(task)
+            offer = task.result()
+            if offer is False:
+                incomplete = True
+            elif offer is not None:
+                offers[position] = offer
+    ordered = [offers[i] for i in sorted(offers)]
+    saved = save_offers("life", base, query, ordered, fuzzy_search, inaccuracy)
+    return PartialOffers(saved) if incomplete else saved

@@ -71,7 +71,8 @@ def wildberries_offers(base, query):
             continue
         price = offer_price(row)
         if price is not None:
-            yield Offer(title, price, f"{base}/catalog/{article}/detail.aspx", image, article)
+            yield Offer(title, price, f"{base}/catalog/{article}/detail.aspx", image, article,
+                        {"price_kind": "with_logistics", "variant_scope": "size"})
 
 
 def parse_wildberries(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):

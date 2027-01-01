@@ -1,23 +1,19 @@
-from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal
 from urllib.parse import urlsplit
 
 import requests
 from bs4 import BeautifulSoup
 
-from ..core import HEADERS, normalize_byn_price, shop_url
+from ..core import HEADERS, normalize_byn_price, price_facts, shop_url
 from ..matching import matches_search
-from ..offers import Offer, save_offers
+from ..offers import Offer, PartialOffers, load_details, save_offers
 
 BASE = "https://penbox.by"
 
 
 def product_offer(url):
-    try:
-        response = requests.get(url, headers=HEADERS, timeout=5)
-        response.raise_for_status()
-    except requests.RequestException:
-        return None
+    response = requests.get(url, headers=HEADERS, timeout=5)
+    response.raise_for_status()
 
     soup = BeautifulSoup(response.content, "lxml")
     title = soup.select_one("h1")
@@ -25,14 +21,18 @@ def product_offer(url):
         return None
     prices = []
     for price in soup.select(".card .tovar2 strong"):
-        amount = normalize_byn_price(price.get_text(" ", strip=True).removeprefix("Цена:").strip())
+        raw = price.get_text(" ", strip=True).removeprefix("Цена:").strip()
+        amount = normalize_byn_price(raw)
         if amount is not None:
-            prices.append(Decimal(amount))
+            prices.append((Decimal(amount), price_facts(raw)))
     if not prices:
         return None
     image = soup.select_one(".card img")
     image_url = shop_url(BASE, image.get("src", "")) if image else None
-    return Offer(title.get_text(" ", strip=True), min(prices), url, image_url or "")
+    amount, facts = min(prices, key=lambda row: row[0])
+    if len(prices) > 1:
+        facts["price_kind"] = "from"
+    return Offer(title.get_text(" ", strip=True), amount, url, image_url or "", facts=facts or None)
 
 
 def parse_penbox(search_name, fuzzy_search=True, inaccuracy=10):
@@ -51,6 +51,6 @@ def parse_penbox(search_name, fuzzy_search=True, inaccuracy=10):
             query, link.get_text(" ", strip=True), fuzzy_search, inaccuracy,
         ):
             urls[url] = None
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        offers = [offer for offer in pool.map(product_offer, list(urls)[:10]) if offer]
-    return save_offers("penbox", BASE, query, offers, fuzzy_search, inaccuracy)
+    offers = load_details(urls, product_offer, limit=10)
+    saved = save_offers("penbox", BASE, query, offers, fuzzy_search, inaccuracy)
+    return PartialOffers(saved) if getattr(offers, "incomplete", False) else saved

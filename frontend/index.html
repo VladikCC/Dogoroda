@@ -1,91 +1,253 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>buybye</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-lang="pageTitle">buybye — сравнение цен в Беларуси</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=light_mode,language,search,tune,storefront" />
+    <script defer src="app.js"></script>
 </head>
 <body>
-    <div class="row stretched centered">
-        <h1 class="colored">buybye</h1>
-        <div class="row">
-            <span class="material-symbols-outlined theme margin-h-16">light_mode</span>
-            <span class="material-symbols-outlined lang">language</span>
-        </div>
-    </div>
-
-    <h2 class="centered colored">Найди самые выгодные цены на товары</h2>
-    <p class="centered">buybye находит самую низкую цену на желаемый тобой товар, проверяя множество интернет-магазинов по Беларуси, и позволяет экономить гораздо проще и быстрее!</p>
-
-    <h4>Напиши, что ищешь: </h4>
-    <search class="row stretched">
-        <div>
-            <div class="row">
-                <input type="search">
-                <button class="primary" type="submit" disabled>
-                    <span class="material-symbols-outlined search">search</span>
-                    <p>Поиск</p>
+    <header>
+        <div class="brand">buybye</div>
+        <button class="theme" aria-label="Тёмная тема" data-lang-aria-label="darkTheme" aria-pressed="false">
+            <svg class="moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.5 14.5a8.5 8.5 0 1 1-11-11 8 8 0 0 0 11 11" />
+            </svg>
+            <svg class="sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="4" />
+                    <line x1="12" x2="12" y1="3" y2="5" />
+                    <line x1="12" x2="12" y1="19" y2="21" />
+                    <line x1="3" x2="5" y1="12" y2="12" />
+                    <line x1="19" x2="21" y1="12" y2="12" />
+                    <line x1="5.64" x2="7.05" y1="5.64" y2="7.05" />
+                    <line x1="16.95" x2="18.36" y1="16.95" y2="18.36" />
+                    <line x1="5.64" x2="7.05" y1="18.36" y2="16.95" />
+                    <line x1="16.95" x2="18.36" y1="7.05" y2="5.64" />
+                </g>
+            </svg>
+        </button>
+        <div class="language">
+            <button class="lang" aria-label="Язык: русский" data-lang-aria-label="language" aria-controls="languages" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                        <clipPath id="globe"><circle cx="12" cy="12" r="9" /></clipPath>
+                        <g clip-path="url(#globe)">
+                            <g class="continents">
+                                <path id="continents" d="M5 1C6 4 3 6 5 7.5S12 8 9.25 12.25C7.75 14.5 8.5 15 9.75 16S10.5 19.5 9.75 23 M15 1C13.5 4 14 6 15.5 6.75S17 8.75 16 10C14.5 12 16 13.5 18 13.5S21 15 19 17.5S17 21 18 23" />
+                                <use href="#continents" x="22" />
+                            </g>
+                        </g>
+                        <circle cx="12" cy="12" r="9" />
+                    </g>
+                </svg>
             </button>
+            <div id="languages" inert>
+                <button lang="ru" aria-pressed="true">Русский</button>
+                <button lang="en" aria-pressed="false">English</button>
+                <button lang="be" aria-pressed="false">Беларуская</button>
             </div>
-            <p class="secondary">Поиск не требует точности - например, "Nothing Phone (3)"<br>даст те же результаты, что и "nothing phone 3",<br>
-            но ошибок не прощает: "xaomi 13 lait" не найдет Xiaomi 13 Lite.<br><br>Результаты можно фильтровать кнопками справа.</p>
+        </div>
+    </header>
+    <main>
+        <section class="intro">
+            <h1 data-lang="title">Найди самые выгодные цены на товары</h1>
+            <p data-lang="intro">buybye находит самую низкую цену на любой товар, проверяя множество интернет-магазинов по Беларуси, и позволяет экономить гораздо проще и быстрее!</p>
+            <svg class="intro-arc-layer" viewBox="0 0 1920 180" preserveAspectRatio="none" aria-hidden="true">
+                <g class="intro-arc-breath">
+                    <path class="intro-arc-wave intro-arc-wave-up" d="M-50 167 Q960 -108 1970 167"/>
+                    <path class="intro-arc-wave intro-arc-wave-down" d="M-50 167 Q960 -108 1970 167"/>
+                    <path class="intro-arc" d="M-50 167 Q960 -108 1970 167"/>
+                </g>
+            </svg>
+        </section>
+
+        <form role="search" novalidate>
+            <label for="query" data-lang="queryLabel">Напиши, что хочешь найти:</label>
+            <div class="search-row">
+                <div class="field">
+                    <input type="search" id="query" placeholder="nothing phone 3a pro" required>
+                    <button class="clear-query" type="button" aria-label="Очистить поле поиска" data-lang-aria-label="clearQuery">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true">
+                            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="9" />
+                                <line x1="9" x2="15" y1="9" y2="15" />
+                                <line x1="15" x2="9" y1="9" y2="15" />
+                            </g>
+                        </svg>
+                    </button>
+                </div>
+                <button class="raised primary" type="submit" disabled aria-label="Поиск" data-lang-aria-label="search">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+                            <circle cx="11" cy="11" r="7" />
+                            <line x1="16.2" x2="20.5" y1="16.2" y2="20.5" />
+                        </g>
+                    </svg>
+                    <span data-lang="search">Поиск</span>
+                </button>
+            </div>
+            <div class="filters">
+                <button class="raised" id="shops" type="button" aria-controls="shops-panel" aria-expanded="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                            <path d="M4.75 4.5h14.5l1.75 5a2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 1-4.5 0ZM5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7" />
+                            <path d="M10 20.5V17a2 2 0 0 1 4 0v3.5" />
+                        </g>
+                    </svg>
+                    <span data-lang="shops">Магазины</span>
+                </button>
+                <button class="raised" id="parameters" type="button" aria-controls="parameters-panel" aria-expanded="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                            <circle cx="15" cy="6" r="2.25" />
+                            <circle cx="8" cy="12" r="2.25" />
+                            <circle cx="13.5" cy="18" r="2.25" />
+                            <line x1="3.5" x2="12.75" y1="6" y2="6" />
+                            <line x1="17.25" x2="20.5" y1="6" y2="6" />
+                            <line x1="3.5" x2="5.75" y1="12" y2="12" />
+                            <line x1="10.25" x2="20.5" y1="12" y2="12" />
+                            <line x1="3.5" x2="11.25" y1="18" y2="18" />
+                            <line x1="15.75" x2="20.5" y1="18" y2="18" />
+                        </g>
+                    </svg>
+                    <span data-lang="parameters">Параметры</span>
+                </button>
+                <div id="parameters-panel" inert>
+                    <div class="parameters">
+                        <label><input type="checkbox" name="fuzzy-search" checked><span data-lang="fuzzy">Неточный поиск</span></label>
+                        <label><span class="percent"><input type="number" id="similarity" min="0" max="100" value="90" required>%</span><span data-lang="similarity">Схожесть названия с запросом</span></label>
+                    </div>
+                </div>
+            </div>
+            <div id="shops-panel" inert>
+                <div class="layers">
+                    <div class="categories">
+                        <div id="marketplaces"></div>
+                        <div id="shop-categories"></div>
+                        <small class="category-hint" data-lang="categoryHint">нажми на активную категорию, чтобы выбрать или убрать все магазины в ней</small>
+                    </div>
+                    <div class="shop-drawer">
+                        <div id="shop-category-panel" inert></div>
+                    </div>
+                </div>
+            </div>
+            <div id="catalog-status" role="status" data-lang="catalogLoading">Загрузка магазинов…</div>
+            <button type="button" id="retry" hidden data-lang="catalogRetry">Повторить загрузку</button>
+        </form>
+
+        <div class="search-help">
+            <button type="button" id="search-help" aria-controls="search-help-panel" aria-expanded="false">
+                <span data-lang="help">Как пользоваться поиском?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
+                </svg>
+            </button>
+            <div id="search-help-panel" inert>
+                <div class="search-help-content">
+                    <p data-lang="helpIntro">Обычно поиск не требует точности. Например, можно искать так:</p>
+                    <ul>
+                        <li data-lang="helpFormatting">“nothing phone 3a” и “Nothing Phone (3a)” покажут одинаковые результаты;</li>
+                        <li data-lang="helpTypos">Небольшие опечатки почти не влияют на поиск - например, “huwei watch fit pro” в большинстве магазинов получит те же результаты, что и “huawei watch fit pro”, но это зависит от магазина;</li>
+                        <li data-lang="helpErrors">А вот заметные ошибки портят выдачу: “cnon powrsot g7 x mark III” найдет гораздо меньше, чем “canon powershot g7 x mark III”;</li>
+                    </ul>
+                    <p data-lang="helpModel">Но при этом из-за неточного поиска “iphone 17” может найти в том числе IPhone 17 Pro. Чтобы сузить поиск, укажи точное название модели.</p>
+                    <p data-lang="helpSimilarity">В идеале - писать название товара стоит точь-в-точь как оригинальное, потому что даже разные магазины могут по-разному назвать один товар. Если лишних товаров слишком много, отключи неточный поиск в Параметрах или увеличь схожесть - тогда в результатах останутся только названия, которые содержат твой запрос целиком. Схожесть названия товара с твоим запросом влияет на выдачу поиска - в него не попадают результаты, в названиях которых много символов, которых нет в запросе. Регистр на поиск не влияет.</p>
+                    <p data-lang="helpShops">Площадки, из которых берётся информация о товарах, можно переключать в Магазинах. Чем больше площадок, тем поиск дольше - больше всего времени занимают Куфар, Ozon и Wildberries.</p>
+                </div>
+            </div>
         </div>
 
-        <div class="row search-filters">
-            <div class="menus">
-                <div class="shop-menus">
-                    <div class="menu-panel" id="shops-panel" inert>
-                        <div class="menu-content">
-                            <div class="shops shop-menu-content">
-                                <div class="marketplace-options">
-                                    <label>Kufar <input type="checkbox" value="kufar"></label>
-                                    <label>Wildberries <input type="checkbox" name="shops" value="wildberries"></label>
-                                    <label>Ozon <input type="checkbox" name="shops" value="ozon"></label>
-                                </div>
-                                <div id="shop-categories"></div>
-                                <p id="shop-catalog-status" role="status">Загрузка магазинов…</p>
-                                <button id="retry-shop-catalog" type="button" hidden>Повторить загрузку</button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="menu-panel" id="shop-category-panel" inert>
-                        <div class="menu-content">
-                            <div class="shops shop-category-content"></div>
+        <div id="loading" role="status" hidden>
+            <div class="cart-lane" aria-hidden="true">
+                <div class="cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                            <path class="basket" d="M2.5 3.5h2l2.4 11a1.5 1.5 0 0 0 1.5 1.2h9.4a1.5 1.5 0 0 0 1.5-1.2L20.5 7H5.25" />
+                            <circle cx="9" cy="20" r="1.25" />
+                            <circle cx="17" cy="20" r="1.25" />
+                        </g>
+                    </svg>
+                </div>
+            </div>
+            <span id="progress-text"></span>
+        </div>
+        <div id="search-message" role="status"></div>
+        <div id="search-limits" role="status"></div>
+        <button id="load-pages" type="button" hidden></button>
+        <section id="offers" hidden>
+            <div class="results-heading">
+                <h2 data-lang="bestOffer">Лучшее предложение</h2>
+                <div class="result-sort" inert>
+                    <span id="sort-label" data-lang="sortLabel">Сортировка</span>
+                    <div class="field">
+                        <button id="sort-results" type="button" aria-controls="sort-options" aria-expanded="false" aria-labelledby="sort-label sort-value">
+                            <span id="sort-value" data-lang="sortDefault">Обычная</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </button>
+                        <div id="sort-options" role="group" aria-labelledby="sort-label" inert>
+                            <button type="button" value="default" aria-pressed="true" data-lang="sortDefault">Обычная</button>
+                            <button type="button" value="price-asc" aria-pressed="false" data-lang="sortPriceAsc">Сначала дешевле</button>
+                            <button type="button" value="price-desc" aria-pressed="false" data-lang="sortPriceDesc">Сначала дороже</button>
+                            <button type="button" value="title" aria-pressed="false" data-lang="sortTitle">По названию</button>
+                            <button type="button" value="shop" aria-pressed="false" data-lang="sortShop">По магазину</button>
                         </div>
                     </div>
                 </div>
-
-                <div class="menu-panel" id="parameters-panel" inert>
-                    <div class="menu-content">
-                        <div class="parameters">
-                            <label>Неточный поиск <input type="checkbox" name="fuzzy-search" checked></label>
-                            <div class="row centered">
-                                <label for="search-fuzziness">Неточность в %</label>
-                                <input id="search-fuzziness" name="search-fuzziness" type="number" min="0" max="100" step="1" value="10" required>
-                            </div>
-                        </div>
-                    </div>
+            </div>
+            <div id="results">
+                <div class="featured-results"></div>
+            </div>
+        </section>
+        <template id="category-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" stroke="none">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m9 6 6 6-6 6" />
+            </svg>
+        </template>
+        <template id="missing-photo">
+            <span class="missing-photo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true">
+                    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                        <rect width="18" height="18" x="3" y="3" rx="3" />
+                        <path d="m14 3-3 5.5 3.5 4-3 4.5 1.5 4" />
+                        <circle cx="7" cy="7.5" r="1.5" />
+                    </g>
+                </svg>
+                <span data-lang="missingPhoto">нет фото</span>
+            </span>
+        </template>
+        <template id="product">
+            <article class="card">
+                <div class="card-media">
+                    <img alt="" loading="lazy" referrerpolicy="no-referrer">
+                </div>
+                <a target="_blank" rel="noopener noreferrer"></a>
+                <div class="card-meta">
+                    <span class="shop"></span>
+                    <strong></strong>
+                </div>
+            </article>
+        </template>
+    </main>
+    <footer>
+        <p><span data-lang="footerSources">Вся информация о товарах взята из общедоступных источников. Сайт и его администрация не претендуют на авторство этой информации.</span><br>
+        <span data-lang="footerPhotos">Фото и остальные атрибуты товаров принадлежат сайту и магазину, разместившему их.</span><br>
+        <span data-lang="footerTrademarks">Все упомянутые на сайте товарные знаки, логотипы и торговые марки являются собственностью их законных правообладателей. Упоминание брендов носит исключительно информационный характер и не означает одобрения или спонсорства со стороны их владельцев.</span></p>
+        <div class="footer-bottom">
+            <span>buybye, 2026</span>
+            <div class="footer-feedback">
+                <button type="button" id="feedback" aria-haspopup="dialog" aria-expanded="false" aria-controls="feedback-panel" data-lang="feedbackTitle">Что-то не так с поиском?</button>
+                <div id="feedback-panel" role="dialog" aria-labelledby="feedback" aria-describedby="feedback-message" inert>
+                    <p id="feedback-message" data-lang="feedbackMessage">Есть проблема, вопрос или предложение? Напиши нам на почту!</p>
+                    <a href="mailto:feedback@example.com">feedback@example.com</a>
                 </div>
             </div>
-
-            <div class="search-buttons">
-                <button id="shops" class="row" aria-controls="shops-panel" aria-expanded="false">
-                    <span class="material-symbols-outlined colored">storefront</span>
-                    <p class="colored">Магазины</p>
-                </button>
-                <button id="parameters" class="row" aria-controls="parameters-panel" aria-expanded="false">
-                    <span class="material-symbols-outlined colored">tune</span>
-                    <p class="colored">Параметры</p>
-                </button>
-            </div>
         </div>
-    </search>
-    
-    <span id="loading"></span>
-    <div id="results"></div>
-    
-    <script src="app.js"></script>
+    </footer>
 </body>
 </html>

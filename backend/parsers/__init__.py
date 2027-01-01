@@ -56,6 +56,8 @@ from .building_supplies.pars_oma import parse_oma
 from .building_supplies.pars_poolstore import parse_poolstore
 from .building_supplies.pars_profdoors import parse_profdoors
 from .building_supplies.pars_redtool import parse_redtool
+from .building_supplies.pars_almony import parse_almony
+from .building_supplies.pars_santehboom import parse_santehboom
 from .building_supplies.pars_santehall import parse_santehall
 from .building_supplies.pars_santehnikaplus import parse_santehnikaplus
 from .building_supplies.pars_santime import parse_santime
@@ -63,7 +65,6 @@ from .building_supplies.pars_sdelaipokupki import parse_sdelaipokupki
 from .building_supplies.pars_sfera import parse_sfera
 from .building_supplies.pars_smartlamp import parse_smartlamp
 from .building_supplies.pars_stmg import parse_stmg
-from .building_supplies.pars_stroimaterial import parse_stroimaterial
 from .building_supplies.pars_stroybaza import parse_stroybaza
 from .building_supplies.pars_svetilnik import parse_svetilnik
 from .building_supplies.pars_svetstudio import parse_svetstudio
@@ -99,6 +100,7 @@ from .electronics.pars_igadget import parse_igadget
 from .electronics.pars_impulsetrade import parse_impulsetrade
 from .electronics.pars_istore import parse_istore
 from .electronics.pars_itmarket import parse_itmarket
+from .electronics.pars_justmobile import parse_justmobile
 from .electronics.pars_kseon import parse_kseon
 from .electronics.pars_ladybug import parse_ladybug
 from .electronics.pars_life import parse_life
@@ -141,6 +143,7 @@ from .furniture.pars_mebelblizko import parse_mebelblizko
 from .furniture.pars_mebio import parse_mebio
 from .furniture.pars_mersi import parse_mersi
 from .furniture.pars_mismebel import parse_mismebel
+from .furniture.pars_moderno import parse_moderno
 from .furniture.pars_molodechnomebel import parse_molodechnomebel
 from .furniture.pars_mystar import parse_mystar
 from .furniture.pars_pinskdrev import parse_pinskdrev
@@ -161,7 +164,6 @@ from .general_stores.pars_1k import parse_1k
 from .general_stores.pars_21vek import parse_21vek
 from .general_stores.pars_24shop import parse_24shop
 from .general_stores.pars_5element import parse_5element
-from .general_stores.pars_ashop import parse_ashop
 from .general_stores.pars_multimart import parse_multimart
 from .general_stores.pars_naskidke import parse_naskidke
 from .general_stores.pars_oz import parse_oz
@@ -187,6 +189,7 @@ from .kids.pars_ergonomic import parse_ergonomic
 from .kids.pars_isu import parse_isu
 from .kids.pars_mamashop import parse_mamashop
 from .kids.pars_mirdetstva import parse_mirdetstva
+from .kids.pars_semjaigraj import parse_semjaigraj
 from .kids.pars_towntoys import parse_towntoys
 from .kids.pars_vipbaby import parse_vipbaby
 from .kids.pars_vovka import parse_vovka
@@ -194,6 +197,7 @@ from .kids.pars_zhuzhu import parse_zhuzhu
 from .marketplaces.pars_deal import parse_deal
 from .marketplaces.pars_ichiba import parse_ichiba
 from .marketplaces.pars_kramba import parse_kramba
+from .marketplaces.pars_kufar import parse_kufar
 from .marketplaces.pars_onliner import parse_onliner
 from .marketplaces.pars_ozon import parse_ozon
 from .marketplaces.pars_shopby import parse_shopby
@@ -202,6 +206,8 @@ from .medical_equipment.pars_beurerbelarus import parse_beurerbelarus
 from .medical_equipment.pars_bymed import parse_bymed
 from .medical_equipment.pars_da import parse_da
 from .medical_equipment.pars_diamedicamed import parse_diamedicamed
+from .medical_equipment.pars_medicalmarket import parse_medicalmarket
+from .medical_equipment.pars_medoptica import parse_medoptica
 from .medical_equipment.pars_medprostor import parse_medprostor
 from .medical_equipment.pars_medtehnika import parse_medtehnika
 from .medical_equipment.pars_medtehno import parse_medtehno
@@ -298,6 +304,8 @@ SHOPS_BY_CATEGORY = {
         "poolstore": parse_poolstore,
         "profdoors": parse_profdoors,
         "redtool": parse_redtool,
+        "almony": parse_almony,
+        "santehboom": parse_santehboom,
         "santehall": parse_santehall,
         "santehnikaplus": parse_santehnikaplus,
         "santime": parse_santime,
@@ -305,7 +313,6 @@ SHOPS_BY_CATEGORY = {
         "sfera": parse_sfera,
         "smartlamp": parse_smartlamp,
         "stmg": parse_stmg,
-        "stroimaterial": parse_stroimaterial,
         "stroybaza": parse_stroybaza,
         "svetilnik": parse_svetilnik,
         "svetstudio": parse_svetstudio,
@@ -343,6 +350,7 @@ SHOPS_BY_CATEGORY = {
         "impulsetrade": parse_impulsetrade,
         "istore": parse_istore,
         "itmarket": parse_itmarket,
+        "justmobile": parse_justmobile,
         "kseon": parse_kseon,
         "ladybug": parse_ladybug,
         "life": parse_life,
@@ -387,6 +395,7 @@ SHOPS_BY_CATEGORY = {
         "mebio": parse_mebio,
         "mersi": parse_mersi,
         "mismebel": parse_mismebel,
+        "moderno": parse_moderno,
         "molodechnomebel": parse_molodechnomebel,
         "mystar": parse_mystar,
         "pinskdrev": parse_pinskdrev,
@@ -411,13 +420,20 @@ SHOPS_BY_CATEGORY = {
         "21vek": parse_21vek,
         "24shop": parse_24shop,
         "5element": parse_5element,
-        "ashop": parse_ashop,
+        "deal": parse_deal,
+        "ichiba": parse_ichiba,
+        "kramba": parse_kramba,
+        "kufar": parse_kufar,
         "multimart": parse_multimart,
         "naskidke": parse_naskidke,
+        "onliner": parse_onliner,
         "oz": parse_oz,
+        "ozon": parse_ozon,
         "prozakaz": parse_prozakaz,
         "rtk": parse_rtk,
+        "shopby": parse_shopby,
         "silaby": parse_silaby,
+        "wildberries": parse_wildberries,
     },
     "jewelry_and_watches": {
         "beluvelirtorg": parse_beluvelirtorg,
@@ -441,25 +457,19 @@ SHOPS_BY_CATEGORY = {
         "isu": parse_isu,
         "mamashop": parse_mamashop,
         "mirdetstva": parse_mirdetstva,
+        "semjaigraj": parse_semjaigraj,
         "towntoys": parse_towntoys,
         "vipbaby": parse_vipbaby,
         "vovka": parse_vovka,
         "zhuzhu": parse_zhuzhu,
-    },
-    "marketplaces": {
-        "deal": parse_deal,
-        "ichiba": parse_ichiba,
-        "kramba": parse_kramba,
-        "onliner": parse_onliner,
-        "ozon": parse_ozon,
-        "shopby": parse_shopby,
-        "wildberries": parse_wildberries,
     },
     "medical_equipment": {
         "beurerbelarus": parse_beurerbelarus,
         "bymed": parse_bymed,
         "da": parse_da,
         "diamedicamed": parse_diamedicamed,
+        "medicalmarket": parse_medicalmarket,
+        "medoptica": parse_medoptica,
         "medprostor": parse_medprostor,
         "medtehnika": parse_medtehnika,
         "medtehno": parse_medtehno,
