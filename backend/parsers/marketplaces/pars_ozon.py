@@ -7,7 +7,7 @@ from urllib.parse import urlencode, urlsplit
 
 import requests
 
-from parsers.core import HEADERS, normalize_byn_price, shop_url
+from parsers.core import HEADERS, normalize_byn_price, price_facts, shop_url
 from parsers.offers import Offer, parse_offer_feed
 
 
@@ -37,6 +37,7 @@ def tile_offer(tile, base):
 
     title = ""
     price = None
+    facts = None
     for atom in objects(tile.get("mainState")):
         text = object_data(atom.get("textDS"))
         test_info = object_data(text.get("testInfo"))
@@ -50,6 +51,7 @@ def tile_offer(tile, base):
                 and isinstance(raw_price, str) and re.search(r"(?:BYN|Br)\s*$", raw_price, re.I)
             ):
                 price = normalize_byn_price(raw_price)
+                facts = price_facts(raw_price) or None
 
     if not isinstance(title, str) or not title.strip() or price is None:
         return None
@@ -57,7 +59,7 @@ def tile_offer(tile, base):
     for item in objects(object_data(tile.get("tileImage")).get("items")):
         link = object_data(item.get("image")).get("link")
         if isinstance(link, str) and (image := shop_url(base, link)):
-            return Offer(title, price, base + parts.path, image, tile.get("sku") or tile.get("id"))
+            return Offer(title, price, base + parts.path, image, tile.get("sku") or tile.get("id"), facts)
     return None
 
 
