@@ -1,13 +1,6 @@
-import re
-
-from rapidfuzz import fuzz
+from grouping.search import title_matches
 
 
-def matches_search(query: str, title: str, fuzzy_search: bool = True, inaccuracy: int = 10) -> bool:
-    query = re.sub(r"[^\w/ ]", "", query.casefold()).strip()
-    title = re.sub(r"[^\w/ ]", "", title.casefold()).strip()
-    if not query:
-        return False
-    if query in title:
-        return True
-    return fuzzy_search and fuzz.token_set_ratio(query, title) >= 100 - inaccuracy
+def matches_search(query: str, title: str, fuzzy_search: bool = True, inaccuracy: int = 10, *,
+                   category='', extra=()) -> bool:
+    return title_matches(query, title, fuzzy_search, inaccuracy, category=category, extra=extra)
