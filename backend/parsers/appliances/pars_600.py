@@ -1,11 +1,10 @@
-from concurrent.futures import ThreadPoolExecutor
-
 from bs4 import BeautifulSoup
 import requests
 
 from database.db_config import save_products
 from ..core import HEADERS, HtmlSearch, html_search_products, shop_url
 from ..matching import matches_search
+from ..offers import PartialOffers, load_details
 
 
 COFFEE_PRODUCT = HtmlSearch(
@@ -31,28 +30,24 @@ def parse_600(search_name, fuzzy_search=True, inaccuracy=10):
                 links[url] = None
 
     def load_product(url):
-        try:
-            page = requests.get(url, headers=HEADERS, timeout=8)
-            page.raise_for_status()
-        except requests.RequestException:
-            return None
+        page = requests.get(url, headers=HEADERS, timeout=8)
+        page.raise_for_status()
         return page.url, BeautifulSoup(page.content, "lxml")
 
     products = []
     seen = set()
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        for detail in pool.map(load_product, list(links)[:12]):
-            if detail is None:
-                continue
-            url, page = detail
-            for card in page.select(COFFEE_PRODUCT.cards):
-                link = card.select_one(COFFEE_PRODUCT.title_link)
-                if link is None or shop_url(url, link.get("href", "")) != url or url in seen:
-                    card.decompose()
-            matches = html_search_products(
-                "600", COFFEE_PRODUCT, query, page, url, fuzzy_search, inaccuracy,
-            )
-            if matches:
-                seen.add(url)
-                products.extend(matches)
-    return save_products(products)
+    details = load_details(links, load_product, limit=12)
+    for detail in details:
+        url, page = detail
+        for card in page.select(COFFEE_PRODUCT.cards):
+            link = card.select_one(COFFEE_PRODUCT.title_link)
+            if link is None or shop_url(url, link.get("href", "")) != url or url in seen:
+                card.decompose()
+        matches = html_search_products(
+            "600", COFFEE_PRODUCT, query, page, url, fuzzy_search, inaccuracy,
+        )
+        if matches:
+            seen.add(url)
+            products.extend(matches)
+    saved = save_products(products)
+    return PartialOffers(saved) if getattr(details, "incomplete", False) else saved
