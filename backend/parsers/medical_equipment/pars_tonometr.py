@@ -11,6 +11,7 @@ SEARCH = HtmlSearch(
     prices='.price',
     params=(('route', 'product/search'),),
     image='.image img',
+    path_categories=(('/tonometry/komplektuyushie-k-tonometram/', 'Комплектующие для тонометра'),),
 )
 
 parse_tonometr = partial(parse_html_shop, 'tonometr', SEARCH)

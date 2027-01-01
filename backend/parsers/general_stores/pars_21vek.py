@@ -2,6 +2,7 @@ import requests
 
 from database.db_config import init_db
 from parsers.core import HEADERS, normalize_byn_price
+from parsers.facts import names, product_facts
 from parsers.offers import Offer, save_offers
 
 
@@ -35,9 +36,12 @@ def parse_21vek(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 1
         link = row.get("link") or row.get("url") or row.get("productUrl")
         if product_id is None or not name or not link:
             continue
-        price = normalize_byn_price(str(row.get("salePrice"))) or row.get("price")
+        sale = row.get("salePrice")
+        price = sale if normalize_byn_price(str(sale)) else row.get("price")
         image = row.get("image") or row.get("imageUrl") or ""
-        offers.append(Offer(name, price, link, image, product_id))
+        facts = product_facts(brand=row.get("producerName"), categories=names(row.get("categories")),
+                              pack_count=row.get("packSize"))
+        offers.append(Offer(name, price, link, image, product_id, facts))
     # Keep the canonical links used for products already saved by this parser.
     return save_offers("21vek", BASE, query, offers, fuzzy_search, inaccuracy)
 

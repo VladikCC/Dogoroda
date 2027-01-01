@@ -1,6 +1,7 @@
 from functools import partial
 
-from ..core import HtmlSearch, parse_html_shop
+from ..core import HtmlSearch
+from ..paged import parse_paged_shop
 
 
 SEARCH = HtmlSearch(
@@ -10,6 +11,7 @@ SEARCH = HtmlSearch(
     title_link='.product-item-title > a',
     prices='.product-item-price-current',
     image='a.product-item-image > img',
+    card_class="product-item",
 )
 
-parse_mamashop = partial(parse_html_shop, "mamashop", SEARCH)
+parse_mamashop = partial(parse_paged_shop, "mamashop", SEARCH)

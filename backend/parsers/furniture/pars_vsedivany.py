@@ -3,6 +3,7 @@ from functools import partial
 from threading import Lock
 from time import monotonic
 
+from ..facts import product_facts
 from ..offers import Offer, get_json, parse_offer_feed
 
 
@@ -29,7 +30,22 @@ def load_catalog(base):
                     continue
                 price, variant = min(prices, key=lambda offer: offer[0])
                 image = next(iter(variant.get("images") or []), "")
-                offers.append(Offer(row["name"], price, row["path"], image, row["id"]))
+                # The sofa section also lists armrests and individual modules.
+                category = (row.get("category") or {}).get("name")
+                sofa = row.get("sofaType") and category == "Диваны"
+                fabric = variant.get("fabricName")
+                multiple = len(prices) > 1 or fabric == "Ткань на выбор"
+                facts = product_facts(
+                    brand=(row.get("brand") or {}).get("name"),
+                    categories=["Диван"] if sofa else None,
+                    attributes={"configuration": row.get("sofaType"), "mechanism": row.get("mechanism"),
+                                "material": fabric, "color": variant.get("colorName"),
+                                **(row.get("dimensions") or {})},
+                    variant_scope="multiple" if multiple else None,
+                    price_kind="from" if len(prices) > 1 or variant.get("priceFrom") is not False
+                    else "on_order" if variant.get("inStock") is False else None,
+                )
+                offers.append(Offer(row["name"], price, row["path"], image, row["id"], facts))
             _catalog = tuple(offers)
             _catalog_expires = monotonic() + CATALOG_TTL
         return _catalog

@@ -9,6 +9,7 @@ SEARCH = HtmlSearch(
     cards='.catalog__item',
     title_link='.catalog__item-title a',
     prices='.catalog__item-price',
+    ignore_price='del, s, .catalog__item-price > span',
     params=(('route', 'product/search'),),
 )
 

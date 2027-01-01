@@ -10,7 +10,7 @@ SEARCH = HtmlSearch(
     title_link="a.products__link-title",
     prices=":scope",
     price_attr="data-price",
-    image=".products__item-image-first",
+    image=".products__item-image img",
     card_class="products__item",
 )
 

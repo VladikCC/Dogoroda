@@ -1,4 +1,5 @@
 from functools import partial
+import re
 
 from ..core import HtmlSearch, parse_html_shop
 
@@ -12,6 +13,7 @@ SEARCH = HtmlSearch(
     title_text=('.st-card__brand', '.st-card__model'),
     image='.st-card__img',
     card_class="st-card",
+    reference_pattern=re.compile(r'(?:/|_)([a-z]\d{8,13})/?$', re.I),
 )
 
 parse_swisstime = partial(parse_html_shop, 'swisstime', SEARCH)

@@ -1,10 +1,6 @@
 from functools import partial
 
-from ..core import HtmlSearch, parse_html_shop
+from ..offers import parse_offer_feed, tecno_offers
 
-SEARCH = HtmlSearch(
-    'https://texnomir.by/quick', 'search',
-    '.card', 'a.btn-link', '.card-title',
-)
 
-parse_texnomir = partial(parse_html_shop, "texnomir", SEARCH)
+parse_texnomir = partial(parse_offer_feed, 'texnomir', 'https://texnomir.by', tecno_offers)

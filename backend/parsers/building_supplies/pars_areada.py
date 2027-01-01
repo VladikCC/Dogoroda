@@ -8,6 +8,9 @@ from ..core import HEADERS
 from ..offers import Offer, parse_offer_feed
 
 
+UNITS = {"шт": "шт", "карта": "карта", "м2": "м²", "м²": "м²", "секцию": "секция"}
+
+
 def areada_offers(base, query):
     response = requests.get(base + "/rezultaty-poiska.html", params={
         "do": "oneword",
@@ -22,10 +25,14 @@ def areada_offers(base, query):
             continue
         # The price is per piece or sheet, and is omitted entirely for some cards.
         raw = price_element.get_text(" ", strip=True)
-        price = re.sub(r"\s*/\s*(?:шт|карта|м2|м²)\.?$", "", raw).removeprefix("Цена:").strip()
+        price = raw.removeprefix("Цена:").strip()
+        facts = None
+        if unit := re.search(r"\s*/\s*(?:за\s+)?(шт|карта|м2|м²|секцию)\.?$", price, re.I):
+            facts = {"sell_unit": UNITS[unit[1].lower()]}
+            price = price[:unit.start()].strip()
         image = card.select_one(".image img")
         yield Offer(link.get_text(" ", strip=True), price, link["href"],
-                    (image.get("data-src") or image.get("src") or "") if image else "")
+                    (image.get("data-src") or image.get("src") or "") if image else "", facts=facts)
 
 
 parse_areada = partial(parse_offer_feed, "areada", "https://areada.by", areada_offers)
