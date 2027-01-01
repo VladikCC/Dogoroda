@@ -206,6 +206,7 @@ from .medical_equipment.pars_beurerbelarus import parse_beurerbelarus
 from .medical_equipment.pars_bymed import parse_bymed
 from .medical_equipment.pars_da import parse_da
 from .medical_equipment.pars_diamedicamed import parse_diamedicamed
+from .medical_equipment.pars_medicalmarket import parse_medicalmarket
 from .medical_equipment.pars_medprostor import parse_medprostor
 from .medical_equipment.pars_medtehnika import parse_medtehnika
 from .medical_equipment.pars_medtehno import parse_medtehno
@@ -466,6 +467,7 @@ SHOPS_BY_CATEGORY = {
         "bymed": parse_bymed,
         "da": parse_da,
         "diamedicamed": parse_diamedicamed,
+        "medicalmarket": parse_medicalmarket,
         "medprostor": parse_medprostor,
         "medtehnika": parse_medtehnika,
         "medtehno": parse_medtehno,
