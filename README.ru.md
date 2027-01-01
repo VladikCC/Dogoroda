@@ -55,10 +55,8 @@
 | --- | --- | --- |
 | [Куфар](backend/parsers/marketplaces/pars_kufar.py) | JSON со страницами объявлений из поискового API v2 | Парсер читает поля объявлений напрямую и не зависит от вёрстки страницы. |
 | [Medoptica](backend/parsers/medical_equipment/pars_medoptica.py) | HTML выдачи, до 100 карточек на странице | По кнопке покупки парсер отсеивает недоступные товары, а при чтении цены пропускает зачёркнутую сумму. |
-| [Ozon](ozon-browser/README.md) | Ответы Composer в сессии Chromium | Сервис переходит по ссылкам на следующие страницы и удаляет повторы по артикулу. |
-| [Wildberries](wildberries-browser/README.md) | Firefox создаёт сессию для последующих HTTP-запросов | Сервис повторно использует сессию, пока не истечёт её срок или магазин её не отклонит. |
-
-В [отчёте о проверке магазинов](documentations/STORE_AUDIT_2026-12-31.md) собраны поисковые запросы, доступные поля и ограничения отдельных сайтов. Там же отмечено, где из-за проблем с сетью не удалось сравнить скорость разных способов.
+| Ozon | Ответы Composer в сессии Chromium | Сервис переходит по ссылкам на следующие страницы и удаляет повторы по артикулу. |
+| Wildberries | Firefox создаёт сессию для последующих HTTP-запросов | Сервис повторно использует сессию, пока не истечёт её срок или магазин её не отклонит. |
 
 ### Когда два предложения относятся к одному товару
 
@@ -96,8 +94,8 @@ curl -G 'http://localhost/search/' --data-urlencode 'query=nothing phone 3a' --d
 
 Compose монтирует каталоги с Unix-сокетами. Для поиска на этих площадках отдельно запусти на хосте нужный сервис и оставь его работать.
 
-- Для [Ozon](ozon-browser/README.md) нужны Linux, Python, Chromium или Chrome, Xvfb и xauth.
-- Для [Wildberries](wildberries-browser/README.md) нужны Python и Firefox с поддержкой WebDriver BiDi.
+- Для Ozon нужны Linux, Python, Chromium или Chrome, Xvfb и xauth.
+- Для Wildberries нужны Python и Firefox с поддержкой WebDriver BiDi.
 
 Остальные магазины работают независимо от этих сервисов.
 

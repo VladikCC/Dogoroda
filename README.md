@@ -55,10 +55,8 @@ For each store, we check which response already contains the title, price, produ
 | --- | --- | --- |
 | [Kufar](backend/parsers/marketplaces/pars_kufar.py) | Paginated JSON from the v2 search API | The parser reads listing fields directly, independently of the page layout. |
 | [Medoptica](backend/parsers/medical_equipment/pars_medoptica.py) | HTML results with up to 100 cards per page | Each card includes a purchase button. The parser skips disabled buttons and ignores crossed-out prices. |
-| [Ozon](ozon-browser/README.md) | Composer responses in a Chromium session | The helper follows pagination links and removes duplicates by product ID. |
-| [Wildberries](wildberries-browser/README.md) | Firefox establishes a session for HTTP searches | The helper reuses the session across queries until it expires or the store rejects it. |
-
-The [store audit](documentations/STORE_AUDIT_2026-12-31.md) records the queries, fields and limits checked for individual sites. It also names the cases where network access prevented a direct speed comparison.
+| Ozon | Composer responses in a Chromium session | The helper follows pagination links and removes duplicates by product ID. |
+| Wildberries | Firefox establishes a session for HTTP searches | The helper reuses the session across queries until it expires or the store rejects it. |
 
 ### When do two listings count as the same product?
 
@@ -96,8 +94,8 @@ curl -G 'http://localhost/search/' --data-urlencode 'query=nothing phone 3a' --d
 
 Compose mounts the directories containing the Unix sockets. Start the corresponding helper on the host and leave it running while searching these marketplaces.
 
-- [Ozon setup](ozon-browser/README.md) requires Python, Chromium or Chrome, Xvfb and xauth on Linux.
-- [Wildberries setup](wildberries-browser/README.md) requires Python and Firefox with WebDriver BiDi support.
+- Ozon setup requires Python, Chromium or Chrome, Xvfb and xauth on Linux.
+- Wildberries setup requires Python and Firefox with WebDriver BiDi support.
 
 Both guides are in Russian. Other stores work independently of these helpers.
 
