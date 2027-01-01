@@ -118,8 +118,10 @@ def find_stuff(query: str = "", shops: str = "", fuzzy_search: bool = True,
             results.append(rows)
             if getattr(rows, "next_page", None):
                 next_pages[shop] = rows.next_page
-            if getattr(rows, "source_limit", None):
-                limited.append(shop)
+            source_limit = getattr(rows, "source_limit", None)
+            if source_limit:
+                if len(rows) >= source_limit:
+                    limited.append(shop)
             elif getattr(rows, "failed", getattr(rows, "incomplete", False)):
                 failed.append(shop)
         except Exception:
