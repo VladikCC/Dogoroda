@@ -58,13 +58,23 @@ class ContinuationTests(TestCase):
         self.assertEqual(len(rows), 4)
 
     def test_api_distinguishes_continuation_and_limit_from_error(self):
-        parsers = {"mamashop": Mock(return_value=PageBatch([], 6, False)),
-                   "tecno": Mock(return_value=LimitedOffers([]))}
-        with patch.dict(SHOP_PARSERS, parsers):
-            response = main.find_stuff("Sony", "mamashop-tecno", True, 10)
-            self.assertEqual(response.next_pages, {"mamashop": 6})
-            self.assertEqual(response.limited_shops, ["tecno"])
-            self.assertFalse(hasattr(response, "failed_shops"))
+        offer = Mock(id=None, title="Sony", price=15, currency="BYN",
+                     img_url=None, product_url="https://example.com/sony",
+                     shop_name="tecno", facts=None)
+        for count in (0, LimitedOffers.source_limit - 1, LimitedOffers.source_limit):
+            with self.subTest(count=count):
+                parsers = {
+                    "mamashop": Mock(return_value=PageBatch([], 6, False)),
+                    "tecno": Mock(return_value=LimitedOffers([offer] * count)),
+                }
+                with patch.dict(SHOP_PARSERS, parsers):
+                    response = main.find_stuff("Sony", "mamashop-tecno", True, 10)
+                self.assertEqual(response.next_pages, {"mamashop": 6})
+                if count == LimitedOffers.source_limit:
+                    self.assertEqual(response.limited_shops, ["tecno"])
+                else:
+                    self.assertFalse(hasattr(response, "limited_shops"))
+                self.assertFalse(hasattr(response, "failed_shops"))
 
     @patch("parsers.offers.get_json")
     def test_supplemental_feed_respects_original_stock_and_deduplicates(self, get):
