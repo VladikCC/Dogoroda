@@ -1,5 +1,7 @@
 from functools import partial
 
+from grouping.conditions import CATALOG_CONDITION
+
 from ..core import HtmlSearch, parse_html_shop
 
 SEARCH = HtmlSearch(
@@ -8,6 +10,8 @@ SEARCH = HtmlSearch(
     image='.product-image img',
     detail_image='meta[property="og:image"][content]',
     detail_prefixes=("https://на-скидке.бел/лот/", "https://xn----7sbnenlcs2b.xn--90ais/лот/"),
+    condition=CATALOG_CONDITION['naskidke'],
+    invalid_price_label="тестовая цена",
 )
 
 parse_naskidke = partial(parse_html_shop, "naskidke", SEARCH)
