@@ -143,6 +143,7 @@ from .furniture.pars_mebelblizko import parse_mebelblizko
 from .furniture.pars_mebio import parse_mebio
 from .furniture.pars_mersi import parse_mersi
 from .furniture.pars_mismebel import parse_mismebel
+from .furniture.pars_moderno import parse_moderno
 from .furniture.pars_molodechnomebel import parse_molodechnomebel
 from .furniture.pars_mystar import parse_mystar
 from .furniture.pars_pinskdrev import parse_pinskdrev
@@ -391,6 +392,7 @@ SHOPS_BY_CATEGORY = {
         "mebio": parse_mebio,
         "mersi": parse_mersi,
         "mismebel": parse_mismebel,
+        "moderno": parse_moderno,
         "molodechnomebel": parse_molodechnomebel,
         "mystar": parse_mystar,
         "pinskdrev": parse_pinskdrev,
