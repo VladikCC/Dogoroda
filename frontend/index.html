@@ -176,8 +176,30 @@
         </div>
         <div id="search-message" role="status"></div>
         <section id="offers" hidden>
-            <h2 data-lang="bestOffer">Лучшее предложение</h2>
-            <div id="results"></div>
+            <div class="results-heading">
+                <h2 data-lang="bestOffer">Лучшее предложение</h2>
+                <div class="result-sort" inert>
+                    <span id="sort-label" data-lang="sortLabel">Сортировка</span>
+                    <div class="field">
+                        <button id="sort-results" type="button" aria-controls="sort-options" aria-expanded="false" aria-labelledby="sort-label sort-value">
+                            <span id="sort-value" data-lang="sortDefault">Обычная</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </button>
+                        <div id="sort-options" role="group" aria-labelledby="sort-label" inert>
+                            <button type="button" value="default" aria-pressed="true" data-lang="sortDefault">Обычная</button>
+                            <button type="button" value="price-asc" aria-pressed="false" data-lang="sortPriceAsc">Сначала дешевле</button>
+                            <button type="button" value="price-desc" aria-pressed="false" data-lang="sortPriceDesc">Сначала дороже</button>
+                            <button type="button" value="title" aria-pressed="false" data-lang="sortTitle">По названию</button>
+                            <button type="button" value="shop" aria-pressed="false" data-lang="sortShop">По магазину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="results">
+                <div class="featured-results"></div>
+            </div>
         </section>
         <template id="category-arrow">
             <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" stroke="none">
@@ -199,10 +221,14 @@
         </template>
         <template id="product">
             <article class="card">
-                <img alt="" loading="lazy" referrerpolicy="no-referrer">
+                <div class="card-media">
+                    <img alt="" loading="lazy" referrerpolicy="no-referrer">
+                </div>
                 <a target="_blank" rel="noopener noreferrer"></a>
-                <span class="shop"></span>
-                <strong></strong>
+                <div class="card-meta">
+                    <span class="shop"></span>
+                    <strong></strong>
+                </div>
             </article>
         </template>
     </main>

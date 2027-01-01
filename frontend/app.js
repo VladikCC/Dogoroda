@@ -4,11 +4,19 @@ let translations = {};
 const messageValues = new WeakMap();
 
 function translate(key, values = {}, fallback = '') {
+    if (key === 'moreVariants') {
+        const form = new Intl.PluralRules(document.documentElement.lang).select(values.count);
+        if (form === 'one') key = 'oneVariant';
+        if (form === 'many') key = 'manyVariants';
+    }
     return (translations[key] ?? fallback).replace(/\{(\w+)\}/g, (placeholder, name) => {
         const value = values[name];
         if (Array.isArray(value)) {
             return new Intl.ListFormat(document.documentElement.lang).format(value.map(shopName));
         }
+        if (name === 'condition') return value && translations['condition_' + value]
+            ? ' · ' + translations['condition_' + value] : '';
+        if (name === 'unit') return value ? ' / ' + (translations['unit_' + value] || value) : '';
         if (name === 'price') {
             return new Intl.NumberFormat(document.documentElement.lang, {
                 minimumFractionDigits: 2, maximumFractionDigits: 2
@@ -244,7 +252,17 @@ async function loadCatalog() {
 retry.addEventListener('click', loadCatalog);
 
 const results = $('#results');
+const featuredResults = $('.featured-results');
 const offers = $('#offers');
+const bestOfferHeading = offers.querySelector('h2');
+const sortControl = $('.result-sort');
+const sortButton = $('#sort-results');
+const sortMenu = $('#sort-options');
+const sortOptions = Array.from(sortMenu.children);
+let sortOption = sortOptions[0];
+let defaultResults = [];
+let flatResults = [];
+let hasBestOffer = false;
 const progress = $('#loading');
 const progressText = $('#progress-text');
 const cart = $('.cart');
@@ -290,7 +308,10 @@ function productCard(item) {
         image.onload = () => {
             if (image.naturalWidth <= 1 && image.naturalHeight <= 1) missingPhoto();
         };
-        image.src = photo;
+        // Foxstore search returns 80 px previews. Keep the preview as a fallback.
+        image.src = item.shop === 'foxstore'
+            ? photo.replace(/^(https:\/\/foxstore\.by\/upload\/)resize_cache\/iblock\/([a-z0-9]+)\/80_80_1\//i, '$1iblock/$2/')
+            : photo;
     } else {
         missingPhoto();
     }
@@ -300,42 +321,139 @@ function productCard(item) {
     const shop = card.querySelector('.shop');
     shop.textContent = shopName(item.shop);
     setMessage(shop, 'shop_' + item.shop);
-    setMessage(card.querySelector('strong'), 'price', { price: Number(item.price) });
+    const minimum = ['from', 'catalog_min'].includes(item.price_kind);
+    const priceKey = item.price_kind === 'check_stock' ? 'priceCheckStock'
+        : item.price_kind === 'on_order' ? 'priceOnOrder' : minimum ? 'priceFrom' : 'price';
+    setMessage(card.querySelector('strong'), priceKey, {
+        price: Number(item.price), unit: item.sell_unit, condition: item.condition
+    });
     return card;
 }
 
-// Temporary sample until the API groups offers for the same product.
-function sampleVariants(others) {
-    const pool = others.slice();
-    const count = 1 + Math.floor(Math.random() * Math.min(4, pool.length));
-    return Array.from({ length: count }, () => {
-        const index = Math.floor(Math.random() * pool.length);
-        return pool.splice(index, 1)[0];
-    });
+function layoutFeaturedShop(card) {
+    if (!card.isConnected || !card.closest('.stack')) return;
+    const shop = card.querySelector('.shop');
+    const media = card.querySelector('.card-media');
+    const photoWidth = media.getBoundingClientRect().width;
+    if (!photoWidth) return;
+
+    const name = document.createRange();
+    name.selectNodeContents(shop);
+    shop.style.whiteSpace = 'nowrap';
+    const nameWidth = name.getBoundingClientRect().width;
+    shop.style.removeProperty('white-space');
+    if (nameWidth <= photoWidth) {
+        if (shop.parentElement !== media) media.append(shop);
+    } else {
+        const meta = card.querySelector('.card-meta');
+        if (shop.parentElement !== meta) meta.prepend(shop);
+    }
 }
 
-// Reserve the first slot for the best offer. All offsets are in full card sizes.
-function layoutVariants() {
-    const grid = $('#variants');
-    if (!grid) return;
-    const gap = parseFloat(getComputedStyle(results).columnGap);
-    const width = grid.getBoundingClientRect().width;
-    const columns = Math.max(1, Math.floor((results.clientWidth + gap + 1) / (width + gap)));
-    Array.from(grid.children).forEach((card, index) => {
-        const slot = index + 1;
-        card.style.setProperty('--column', slot % columns);
-        card.style.setProperty('--row', Math.floor(slot / columns));
-    });
-    return Math.floor(grid.childElementCount / columns);
+function layoutFeaturedShops() {
+    results.querySelectorAll('.stack .card').forEach(layoutFeaturedShop);
 }
 
-new ResizeObserver(layoutVariants).observe(results);
+document.fonts.addEventListener('loadingdone', layoutFeaturedShops);
+
+const featuredShops = new ResizeObserver(entries => {
+    requestAnimationFrame(() => {
+        for (const { target } of entries) layoutFeaturedShop(target);
+    });
+});
+
+async function loadVariants(items, query, signal) {
+    const byId = new Map(items.map(item => [item.id, item]));
+    if (items.length < 3 || byId.size !== items.length) return;
+    const response = await fetch('/search/group', {
+        method: 'POST',
+        signal: AbortSignal.any([signal, AbortSignal.timeout(12000)]),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, strict_variants: true, offers: items.map(({ id, revision }) => ({ id, revision })) })
+    });
+    if (!response.ok) return;
+    const { featured } = await response.json();
+    if (signal.aborted || !featured?.length) return;
+
+    // Validate all moves before touching the streamed grid.
+    const seen = new Set();
+    const groups = [];
+    for (const group of featured) {
+        const ids = [group.best_offer_id, ...group.other_offer_ids];
+        if (ids.length !== group.offers_count || ids.length === 2) return;
+        const members = ids.map(id => byId.get(id));
+        for (const [i, item] of members.entries()) {
+            if (!item || seen.has(item.id) || (i && +item.price < +members[i - 1].price)) return;
+            seen.add(item.id);
+        }
+        groups.push(members);
+    }
+    const primary = featuredResults.firstElementChild;
+    if (primary && groups[0][0] !== items[0]) return;
+    for (const [best, ...variants] of groups) {
+        let stack = best.card.closest('.stack');
+        if (!stack) {
+            stack = document.createElement('div');
+            stack.className = 'stack';
+            featuredResults.append(stack);
+            stack.append(best.card);
+            featuredShops.observe(best.card);
+        }
+        if (variants.length) addVariants(stack, best.card, variants);
+    }
+    bestOfferHeading.hidden = !primary;
+}
+
+// Position cards relative to their own stack, wrapping at the grid edges.
+function layoutVariants(grid) {
+    const style = getComputedStyle(results);
+    const gap = parseFloat(style.columnGap);
+    const rect = grid.getBoundingClientRect();
+    const step = rect.width + gap;
+    const bounds = results.getBoundingClientRect();
+    const origin = Math.max(0, Math.floor((rect.left - bounds.left + 1) / step));
+    const columns = origin + 1 + Math.max(0, Math.floor((bounds.right - rect.right + 1) / step));
+    const rowHeights = [rect.height];
+    const slots = Array.from(grid.children, (card, index) => {
+        const slot = index < origin ? index : index + 1;
+        const row = Math.floor(slot / columns);
+        rowHeights[row] = Math.max(rowHeights[row] ?? 0, card.getBoundingClientRect().height);
+        return { card, row, column: slot % columns - origin };
+    });
+    const rowGap = parseFloat(style.rowGap);
+    const rowTops = [0];
+    for (const height of rowHeights) {
+        rowTops.push(rowTops.at(-1) + height + rowGap);
+    }
+    for (const { card, row, column } of slots) {
+        card.style.setProperty('--column', column);
+        card.style.setProperty('--row-offset', rowTops[row] + 'px');
+    }
+    const extraRows = rowHeights.length - 1;
+    // Reserve room only where the floating cards extend beyond the results.
+    const bottom = grid.parentElement.offsetTop + rowTops.at(-1) - rowGap;
+    results.style.setProperty('--expanded-height', Math.ceil(bottom) + 'px');
+    return { extraRows, bottom };
+}
+
+const variantLayout = new ResizeObserver(() => {
+    const grid = results.querySelector('.variants.expanded');
+    if (grid) layoutVariants(grid);
+});
+variantLayout.observe(results);
+
+function closeVariants(trigger) {
+    const grid = document.getElementById(trigger.getAttribute('aria-controls'));
+    variantLayout.unobserve(grid);
+    for (const card of grid.children) variantLayout.unobserve(card);
+    setExpanded(trigger, false);
+}
 
 function addVariants(stack, best, variants) {
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className = 'more';
-    trigger.setAttribute('aria-controls', 'variants');
+    trigger.setAttribute('aria-controls', 'variants-' + variants[0].id);
     trigger.setAttribute('aria-expanded', 'false');
     const hint = document.createElement('span');
     hint.className = 'variant-hint';
@@ -345,69 +463,180 @@ function addVariants(stack, best, variants) {
         hint.append(label);
     }
     const count = document.createElement('span');
-    setMessage(count, variants.length === 1 ? 'oneVariant' : 'moreVariants', { count: variants.length });
+    setMessage(count, 'moreVariants', { count: variants.length });
     trigger.append(count, hint);
-    best.append(trigger);
+    const media = best.querySelector('.card-media');
+    media.insertBefore(trigger, media.querySelector('.shop'));
 
     const grid = document.createElement('div');
-    grid.id = 'variants';
+    grid.id = trigger.getAttribute('aria-controls');
+    grid.className = 'variants';
     grid.inert = true;
     variants.forEach((item, index) => {
-        const card = productCard(item);
-        card.style.setProperty('--order', index);
+        const card = item.card;
+        card.style.setProperty('--order', Math.min(7, index));
         grid.append(card);
+        featuredShops.observe(card);
     });
     stack.append(grid);
 
     stack.addEventListener('click', event => {
-        if (event.target.closest('a, #variants')) return;
-        const opening = grid.inert;
-        const extraRows = opening ? layoutVariants() : 0;
-        setExpanded(trigger, opening);
-        if (extraRows && best.getBoundingClientRect().bottom + extraRows * best.offsetHeight > innerHeight) {
+        if (event.target.closest('a, .variants')) return;
+        if (!grid.inert) {
+            closeVariants(trigger);
+            return;
+        }
+        const previous = results.querySelector('.more[aria-expanded="true"]');
+        if (previous) closeVariants(previous);
+        setExpanded(trigger, true);
+        const { extraRows, bottom } = layoutVariants(grid);
+        variantLayout.observe(grid);
+        for (const card of grid.children) variantLayout.observe(card);
+        if (extraRows && results.getBoundingClientRect().top + bottom > innerHeight) {
             stack.scrollIntoView({ block: 'start', behavior: reducedMotion.matches ? 'instant' : 'smooth' });
         }
     });
     stack.addEventListener('focusout', event => {
-        if (event.relatedTarget && !stack.contains(event.relatedTarget)) setExpanded(trigger, false);
+        if (!grid.inert && event.relatedTarget && !stack.contains(event.relatedTarget)) closeVariants(trigger);
     });
 }
 
 document.addEventListener('click', event => {
-    if (!event.target.closest('.stack') && $('.more')) setExpanded($('.more'), false);
+    const active = results.querySelector('.more[aria-expanded="true"]');
+    if (active && !active.closest('.stack').contains(event.target)) closeVariants(active);
 });
 document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && $('#variants.expanded')) {
-        if ($('#variants').contains(document.activeElement)) $('.more').focus();
-        setExpanded($('.more'), false);
+    if (event.key !== 'Escape') return;
+    const active = results.querySelector('.more[aria-expanded="true"]');
+    if (active) {
+        active.focus({ preventScroll: true });
+        closeVariants(active);
     }
 });
+
+// Match the server's price tie-breaker, regardless of which shop replied first.
+function compareOffers(a, b) {
+    return a.price - b.price || (a.shop < b.shop ? -1 : a.shop > b.shop ? 1 : 0)
+        || (a.url < b.url ? -1 : a.url > b.url ? 1 : 0) || a.id - b.id;
+}
+
+function selectSortOption(option) {
+    sortOption.setAttribute('aria-pressed', 'false');
+    sortOption = option;
+    sortOption.setAttribute('aria-pressed', 'true');
+    setMessage($('#sort-value'), option.dataset.lang);
+}
+
+function sortResults() {
+    const mode = sortOption.value;
+    const collator = new Intl.Collator(document.documentElement.lang, { numeric: true, sensitivity: 'base' });
+    const compare = {
+        'price-asc': (a, b) => a.price - b.price,
+        'price-desc': (a, b) => b.price - a.price,
+        title: (a, b) => collator.compare(a.title, b.title),
+        shop: (a, b) => collator.compare(shopName(a.shop), shopName(b.shop))
+    }[mode];
+    const ordered = compare
+        ? [...flatResults].sort((a, b) => compare(a.item, b.item)).map(entry => {
+            entry.card ??= productCard(entry.item);
+            return entry.card;
+        })
+        : defaultResults;
+
+    const expanded = results.querySelector('.more[aria-expanded="true"]');
+    if (expanded) closeVariants(expanded);
+    bestOfferHeading.hidden = mode !== 'default' || !hasBestOffer;
+    results.classList.add('reordering');
+    const cards = ordered.flatMap(node => node === featuredResults
+        ? Array.from(node.children, stack => stack.firstElementChild) : [node]);
+    cards.forEach((card, index) => {
+        card.style.animation = '';
+        card.style.animationDelay = Math.min(index, 12) * 35 + 'ms';
+    });
+    results.replaceChildren(...ordered);
+    applyTranslations(results);
+    // Apply animation: none before restarting the existing arrival animations.
+    void results.offsetWidth;
+    results.classList.remove('reordering');
+}
+
+function showSortControl(items) {
+    defaultResults = Array.from(results.children);
+    flatResults = items.map(item => ({
+        item,
+        card: item.card.closest('.stack') ? null : item.card
+    }));
+    hasBestOffer = !bestOfferHeading.hidden;
+    sortControl.inert = false;
+}
+
+sortButton.addEventListener('click', () => {
+    const opening = sortMenu.inert;
+    setExpanded(sortButton, opening);
+    if (opening) sortOption.focus({ preventScroll: true });
+});
+sortMenu.addEventListener('click', event => {
+    const option = event.target.closest('button');
+    if (!option) return;
+    setExpanded(sortButton, false);
+    sortButton.focus({ preventScroll: true });
+    if (option === sortOption) return;
+    selectSortOption(option);
+    sortResults();
+});
+sortControl.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !sortMenu.inert) {
+        setExpanded(sortButton, false);
+        sortButton.focus({ preventScroll: true });
+    }
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        const index = sortOptions.indexOf(document.activeElement);
+        const direction = event.key === 'ArrowDown' ? 1 : -1;
+        const next = index < 0 ? sortOption : sortOptions[(index + direction + sortOptions.length) % sortOptions.length];
+        setExpanded(sortButton, true);
+        next.focus({ preventScroll: true });
+    }
+});
+for (const event of ['click', 'focusin']) {
+    document.addEventListener(event, e => {
+        if (!sortMenu.inert && !sortControl.contains(e.target)) setExpanded(sortButton, false);
+    });
+}
 
 // Merge each sorted batch into the existing grid without replaying earlier cards.
 function addResults(items, batch) {
     if (!batch.length) return;
-    let stack = results.firstElementChild;
-    if (!stack) {
-        stack = document.createElement('div');
-        stack.className = 'stack';
-        results.append(stack);
-    }
-    batch.sort((a, b) => a.price - b.price);
-    let slot = 0;
-    for (const [index, item] of batch.entries()) {
-        while (slot < items.length && Number(items[slot].price) <= Number(item.price)) slot++;
-        const card = productCard(item);
-        card.style.animationDelay = Math.min(index, 12) * 35 + 'ms';
-        if (slot === 0) {
-            const previous = stack.firstElementChild;
-            if (previous) {
-                previous.style.animation = 'none';
-                stack.after(previous);
-            }
-            stack.append(card);
+    let stack = featuredResults.firstElementChild;
+    batch.sort(compareOffers);
+    batch.forEach((item, index) => {
+        item.card = productCard(item);
+        item.card.style.animationDelay = Math.min(index, 12) * 35 + 'ms';
+    });
+    const candidate = batch.find(item => item.matches_query);
+    if (candidate && (!stack || compareOffers(candidate, items[0]) < 0)) {
+        batch.splice(batch.indexOf(candidate), 1);
+        if (!stack) {
+            stack = document.createElement('div');
+            stack.className = 'stack';
+            featuredResults.append(stack);
         } else {
-            results.insertBefore(card, results.children[slot] || null);
+            const previous = items.shift();
+            featuredShops.unobserve(previous.card);
+            previous.card.querySelector('.card-meta').prepend(previous.card.querySelector('.shop'));
+            previous.card.style.animation = 'none';
+            batch.push(previous);
+            batch.sort(compareOffers);
         }
+        stack.replaceChildren(candidate.card);
+        featuredShops.observe(candidate.card);
+        items.unshift(candidate);
+    }
+    bestOfferHeading.hidden = !stack;
+    let slot = stack ? 1 : 0;
+    for (const item of batch) {
+        while (slot < items.length && compareOffers(items[slot], item) <= 0) slot++;
+        results.insertBefore(item.card, items[slot]?.card ?? null);
         items.splice(slot++, 0, item);
     }
     offers.hidden = false;
@@ -532,8 +761,18 @@ $('form').addEventListener('submit', async event => {
         for (const animation of element.getAnimations()) animation.cancel();
     }
     progressText.style.minHeight = '';
-    results.replaceChildren();
+    const expanded = results.querySelector('.more[aria-expanded="true"]');
+    if (expanded) closeVariants(expanded);
+    featuredShops.disconnect();
+    featuredResults.replaceChildren();
+    results.replaceChildren(featuredResults);
     offers.hidden = true;
+    sortControl.inert = true;
+    setExpanded(sortButton, false);
+    selectSortOption(sortOptions[0]);
+    defaultResults = [];
+    flatResults = [];
+    hasBestOffer = false;
     setMessage(statusText);
     if (!shops.length) {
         progress.hidden = true;
@@ -588,12 +827,16 @@ $('form').addEventListener('submit', async event => {
     const workers = Array.from({ length: Math.min(4, shops.length) }, worker);
     progress.hidden = false;
     reveal(progress);
-    await Promise.all([...workers, moveCart(true, signal)]);
+    const entering = moveCart(true, signal);
+    await Promise.all(workers);
     if (signal.aborted) return;
-    if (items.length > 1) {
-        const stack = results.firstElementChild;
-        addVariants(stack, stack.firstElementChild, sampleVariants(items.slice(1)));
+    try {
+        await loadVariants(items, params.get('query'), signal);
+    } catch (error) {
+        if (!signal.aborted) console.warn('Could not load additional offers', error);
     }
+    await entering;
+    if (signal.aborted) return;
     // Keep the cart at the same height while the last shop names disappear.
     progressText.style.minHeight = progressText.offsetHeight + 'px';
     setMessage(progressText, 'searchFinished', { done, total: shops.length, count: items.length });
@@ -603,7 +846,8 @@ $('form').addEventListener('submit', async event => {
     if (signal.aborted) return;
     if (failed.length) setMessage(statusText, 'shopsFailed', { shops: failed });
     if (items.length) {
-        if (offers.getBoundingClientRect().top >= window.innerHeight - 80) reveal($('.stack'));
+        showSortControl(items);
+        if (offers.getBoundingClientRect().top >= window.innerHeight - 80) reveal(sortControl);
     } else if (!failed.length) {
         setMessage(statusText, 'noResults');
     }
@@ -625,6 +869,8 @@ async function selectLanguage(option) {
         translations = messages;
         document.documentElement.lang = option.lang;
         applyTranslations(document);
+        layoutFeaturedShops();
+        if (['title', 'shop'].includes(sortOption.value)) sortResults();
         updateSearchValidity();
         for (const button of options) button.setAttribute('aria-pressed', String(button === option));
         localStorage.setItem('language', option.lang);
