@@ -3,6 +3,7 @@ import re
 
 import requests
 from parsers.matching import matches_search
+from parsers.core import normalize_byn_price, price_facts, shop_url
 from bs4 import BeautifulSoup
 
 from database.db_config import init_db, save_products
@@ -35,6 +36,32 @@ def get_soup(url: str):
     )
 
 
+def catalog_category(product):
+    node = product.select_one('a.prod__cat')
+    category = node.get_text(' ', strip=True) if node else ''
+    if category == 'Оборудование Wi-Fi и Bluetooth':
+        info = product.select_one('.prod__info')
+        return 'Роутер' if info and 'маршрутизатор' in info.get_text().lower() else ''
+    return category
+
+
+def catalog_price_kind(title, category, price_element, href):
+    if not price_element.get('data-url-offers'):
+        return 'from'
+    if 'phone.1k.by/mobile/' in href:
+        pairs = re.findall(r'\b\d{1,3}\s*(?:gb|гб)?\s*/\s*\d{2,4}\s*(?:gb|гб|tb|тб)\b', title, re.I)
+        iphone = re.search(r'\biphone\s+\d+', title, re.I)
+        sizes = re.findall(r'\b\d+\s*(?:gb|гб|tb|тб)\b', title, re.I)
+        if len(pairs) == 1 or (iphone and len(sizes) == 1):
+            return 'catalog_min'
+    # These catalogs aggregate sellers of a named model. A category alone
+    # (or a range for configurable furniture) does not identify a variant.
+    if category in {'Наушники и гарнитуры', 'Холодильники', 'Встраиваемые духовые шкафы',
+                    'Фены', 'Роутер', 'Видеокарты'} and re.search(r'\d{2}', title):
+        return 'catalog_min'
+    return 'from'
+
+
 def parse_1k(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
     saved_products = []
     
@@ -57,7 +84,7 @@ def parse_1k(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
 
     products = soup.find_all(
         "div",
-        {"class": "prod prod--toggle"},
+        {"class": "prod"},
     )
 
     if not products:
@@ -78,7 +105,8 @@ def parse_1k(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
             )
             continue
 
-        if not matches_search(search_name, title, fuzzy_search, inaccuracy):
+        category = catalog_category(product)
+        if not matches_search(search_name, title, fuzzy_search, inaccuracy, category=category):
             print("[1k]", f"Пропускаем {title}: нет '{search_name}' в названии")
             continue
 
@@ -93,20 +121,19 @@ def parse_1k(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
             )
             continue
 
-        price = price.split(" – ")[0]
-
-        product_link = product.find("a", href=True)
-        product_url = product_link.get("href") if product_link else None
-        if not product_url:
+        bounds = re.split(r"\s*[–—-]\s*", price, maxsplit=1)
+        price = normalize_byn_price(bounds[0])
+        product_url = shop_url(url, link.get("href") or "", product=True)
+        if price is None or not product_url:
             continue
+        facts = price_facts(bounds[0])
+        if category:
+            facts["category"] = category
+        if len(bounds) == 2:
+            facts["price_kind"] = catalog_price_kind(title, category, price_element, product_url)
         image = product.find("img")
         img_url = image.get("src") if image else None
-        shop_id = hashlib.sha256(
-            url.encode("utf-8")
-        ).hexdigest()
-
-        if re.fullmatch(r'[+-]?0+(?:[.,]0+)?', str(price).strip().replace(' ', '')):
-            continue
+        shop_id = hashlib.sha256(product_url.encode("utf-8")).hexdigest()
 
         saved_products.append({
             "shop_product_id": shop_id,
@@ -116,6 +143,7 @@ def parse_1k(search_name: str, fuzzy_search: bool = True, inaccuracy: int = 10):
             "img_url": img_url,
             "shop_name": "1k",
             "currency": "BYN",
+            "facts": facts or None,
         })
 
     return save_products(saved_products)
