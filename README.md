@@ -3,7 +3,7 @@
 <td align="center" width="38%">
 <img src="frontend/favicon.svg" width="80" alt="">
 <h1><strong>buybye</strong></h1>
-<em>We wanted B2B, but ended up with BB.</em>
+<em>we wanted b2b, but ended up with just bb</em>
 </td>
 <td width="62%"><img src="docs/images/buybye-en.png" width="600" alt="Desktop and mobile search"></td>
 </tr>
