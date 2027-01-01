@@ -39,6 +39,7 @@
   "hideVariants": "click to collapse",
   "oneVariant": "{count} more option",
   "moreVariants": "{count} more options",
+  "kufarShowUsed": "Show used items",
   "price": "{price} BYN",
   "queryRequired": "Enter a product name.",
   "similarityInvalid": "Enter a whole number from 0 to 100.",
@@ -58,6 +59,5 @@
   "shop_kufar": "Kufar",
   "shop_mts": "MTS",
   "shop_prozakaz": "prozakaz.by (business customers only)",
-  "shop_silaby": "Electrosila",
-  "kufarUnavailable": "Kufar is not available yet"
+  "shop_silaby": "Electrosila"
 }

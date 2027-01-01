@@ -120,6 +120,8 @@ fuzzy.addEventListener('change', () => {
 });
 
 const categories = $('#shop-categories');
+const marketplaces = $('#marketplaces');
+const pinnedShops = new Set(['ozon', 'wildberries', 'kufar']);
 const panel = $('#shop-category-panel');
 const mobile = matchMedia('(max-width: 760px)');
 const drawer = $('.shop-drawer');
@@ -152,7 +154,21 @@ function addShop(shop, container) {
     name.textContent = shop.label;
     setMessage(name, 'shop_' + shop.id);
     label.append(checkbox, name);
-    container.append(label);
+    if (shop.id === 'kufar') {
+        const row = document.createElement('div');
+        row.className = 'kufar-row';
+        const usedLabel = document.createElement('label');
+        const used = document.createElement('input');
+        used.type = 'checkbox';
+        used.id = 'kufar-used';
+        const caption = document.createElement('span');
+        setMessage(caption, 'kufarShowUsed');
+        usedLabel.append(used, caption);
+        row.append(label, usedLabel);
+        container.append(row);
+    } else {
+        container.append(label);
+    }
 }
 
 function addCategory({ id, label, shops }) {
@@ -163,10 +179,7 @@ function addCategory({ id, label, shops }) {
     list.role = 'group';
     list.setAttribute('aria-label', translate(key, {}, label));
     list.dataset.langAriaLabel = key;
-    for (const shop of shops) addShop(shop, list);
-    if (id === 'general_stores' && !names.has('kufar')) {
-        list.append(cloneLocalized('#unavailable-kufar'));
-    }
+    for (const shop of shops) addShop(shop, pinnedShops.has(shop.id) ? marketplaces : list);
     if (!list.childElementCount) return;
 
     const category = document.createElement('button');
@@ -179,7 +192,7 @@ function addCategory({ id, label, shops }) {
     category.setAttribute('aria-expanded', 'false');
     category.addEventListener('click', () => {
         if (!list.hidden) {
-            const inputs = Array.from(list.querySelectorAll('input:enabled'));
+            const inputs = Array.from(list.querySelectorAll('[name=shops]:enabled'));
             const select = inputs.some(input => !input.checked);
             for (const input of inputs) input.checked = select;
             return;
@@ -538,6 +551,7 @@ $('form').addEventListener('submit', async event => {
         fuzzy_search: fuzzy.checked,
         inaccuracy: fuzzy.checked ? 100 - similarity.valueAsNumber : 10
     });
+    const includeUsed = $('#kufar-used')?.checked;
     const items = [];
     const active = new Set();
     let next = 0;
@@ -557,7 +571,7 @@ $('form').addEventListener('submit', async event => {
             active.add(shop);
             updateProgress();
             try {
-                const data = await fetchJSON('/search/?' + params + '&shops=' + encodeURIComponent(shop), signal);
+                const data = await fetchJSON('/search/?' + params + '&shops=' + encodeURIComponent(shop) + (shop === 'kufar' && includeUsed ? '&kufar_used=true' : ''), signal);
                 if (signal.aborted) return;
                 if (data.failed_shops?.includes(shop)) failed.push(shop);
                 addResults(items, data.items);

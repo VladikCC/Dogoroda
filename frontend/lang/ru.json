@@ -39,6 +39,7 @@
   "hideVariants": "нажмите, чтобы свернуть",
   "oneVariant": "ещё {count} вариант",
   "moreVariants": "ещё {count} варианта",
+  "kufarShowUsed": "Показывать б\\у товары",
   "price": "{price} р.",
   "queryRequired": "Введи название товара.",
   "similarityInvalid": "Укажи целое число от 0 до 100.",
@@ -58,6 +59,5 @@
   "shop_kufar": "Куфар",
   "shop_mts": "МТС",
   "shop_prozakaz": "prozakaz.by (для юрлиц)",
-  "shop_silaby": "Электросила",
-  "kufarUnavailable": "Куфар пока не подключён"
+  "shop_silaby": "Электросила"
 }

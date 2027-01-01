@@ -356,6 +356,13 @@ input[type=checkbox]:checked::after { scale: 1; }
     box-shadow: inset 0 .18rem .4rem -.2rem #0005, inset 0 -.45rem .72rem -.4rem #0006;
 }
 .categories { padding: 1.5rem 1rem 1.25rem; background: var(--surface); z-index: 1; }
+#marketplaces:not(:empty) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem 1rem;
+    margin-bottom: 1rem;
+}
+#marketplaces .kufar-row { order: 1; }
 #shop-categories {
     display: grid;
     grid-template-columns: 1.26fr 1fr;
@@ -394,6 +401,49 @@ small { color: var(--muted); font-size: .8rem; display: block; }
     gap: 1rem .75rem;
     overflow-wrap: anywhere;
 }
+.kufar-row { order: 1; }
+#shop-categories {
+    display: grid;
+    grid-template-columns: 1.26fr 1fr;
+    gap: .45rem .5rem;
+    margin: 0 0 1rem;
+}
+#languages button, #shop-categories button {
+    text-align: left;
+    transition: color .2s ease, translate .2s ease;
+}
+:is(#languages, #shop-categories) button:enabled:hover {
+    color: var(--active);
+    translate: .25rem 0;
+}
+#shop-categories button { display: flex; align-items: center; gap: .15em; }
+#shop-categories svg { width: 1em; flex: none; stroke: none; }
+#retry:enabled, .card a:hover { color: var(--active); }
+#shop-categories [aria-expanded=true] { color: var(--active); font-weight: 700; }
+small { color: var(--muted); font-size: .8rem; display: block; }
+.shop-drawer { display: contents; }
+#shop-category-panel {
+    position: absolute;
+    grid-column: 2;
+    inset: 0;
+    overflow: auto;
+    padding: 1.35rem 1.6rem;
+    background: var(--deep);
+    box-shadow: inset .18rem 0 .4rem -.24rem #0005;
+    clip-path: inset(0 0 0 100%);
+    transition: clip-path .4s ease;
+}
+#shop-category-panel.expanded { clip-path: inset(0); }
+#shop-category-panel > :not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+    gap: 1rem .75rem;
+    overflow-wrap: anywhere;
+}
+.kufar-row { display: flex; align-items: center; gap: .45rem; min-width: 0; }
+.kufar-row label:first-child { flex: none; }
+.kufar-row label + label { font-size: .875em; gap: .25rem; }
+.kufar-row:not(:has([name=shops]:checked)) > label + label { display: none; }
 #shop-category-panel.switching > :not([hidden]) { animation: arrive .25s ease; }
 #shops-panel.expanded + #catalog-status:not(:empty) { margin-top: var(--section-gap); }
 #retry:not([hidden]) { display: block; margin-top: .5rem; }
