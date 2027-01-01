@@ -164,7 +164,6 @@ from .general_stores.pars_1k import parse_1k
 from .general_stores.pars_21vek import parse_21vek
 from .general_stores.pars_24shop import parse_24shop
 from .general_stores.pars_5element import parse_5element
-from .general_stores.pars_ashop import parse_ashop
 from .general_stores.pars_multimart import parse_multimart
 from .general_stores.pars_naskidke import parse_naskidke
 from .general_stores.pars_oz import parse_oz
@@ -417,7 +416,6 @@ SHOPS_BY_CATEGORY = {
         "21vek": parse_21vek,
         "24shop": parse_24shop,
         "5element": parse_5element,
-        "ashop": parse_ashop,
         "deal": parse_deal,
         "ichiba": parse_ichiba,
         "kramba": parse_kramba,

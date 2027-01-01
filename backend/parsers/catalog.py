@@ -51,7 +51,6 @@ SHOP_LABELS = {
     "totaltools": "total-tools.by",
     "21vek": "21vek",
     "5element": "5 элемент",
-    "ashop": "a-shop.by",
     "naskidke": "на-скидке.бел",
     "prozakaz": "prozakaz.by (для юрлиц)",
     "silaby": "Электросила",
