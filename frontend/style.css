@@ -295,10 +295,9 @@ form > label, .raised { font-size: 1.125rem; }
 label:has(input) { gap: .36rem; }
 .percent {
     display: flex;
-    border: max(1px, .06rem) solid;
     padding: .1rem .25rem;
-    border-radius: .15rem;
-    background: var(--page);
+    border-radius: .25rem;
+    background: var(--deep);
 }
 #similarity { width: 1.95rem; text-align: right; appearance: textfield; }
 #similarity::-webkit-inner-spin-button { appearance: none; }
@@ -308,8 +307,7 @@ input[type=checkbox] {
     place-items: center;
     background: white;
     margin: 0;
-    border: max(1px, .065rem) solid black;
-    border-radius: .13rem;
+    border-radius: .25rem;
     width: 1.15rem;
     height: 1.15rem;
     flex: none;
@@ -317,7 +315,6 @@ input[type=checkbox] {
     transition: background-color .18s;
 }
 input[type=checkbox]:checked { background: black; }
-[data-theme=dark] input[type=checkbox] { border-color: #ddd; }
 input[type=checkbox]::after {
     scale: 0;
     transition: scale .18s ease;
