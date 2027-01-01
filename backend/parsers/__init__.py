@@ -197,6 +197,7 @@ from .kids.pars_zhuzhu import parse_zhuzhu
 from .marketplaces.pars_deal import parse_deal
 from .marketplaces.pars_ichiba import parse_ichiba
 from .marketplaces.pars_kramba import parse_kramba
+from .marketplaces.pars_kufar import parse_kufar
 from .marketplaces.pars_onliner import parse_onliner
 from .marketplaces.pars_ozon import parse_ozon
 from .marketplaces.pars_shopby import parse_shopby
@@ -420,6 +421,7 @@ SHOPS_BY_CATEGORY = {
         "deal": parse_deal,
         "ichiba": parse_ichiba,
         "kramba": parse_kramba,
+        "kufar": parse_kufar,
         "multimart": parse_multimart,
         "naskidke": parse_naskidke,
         "onliner": parse_onliner,

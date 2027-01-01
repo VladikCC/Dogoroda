@@ -43,6 +43,7 @@ SHOP_LABELS = {
     "tehnozorka": "tehno-zorka.by",
     "timeshop": "time-shop.by",
     "chitatel": "chitatel.by (uchitel.by)",
+    "kufar": "Куфар",
     "onliner": "Onliner",
     "ozon": "Ozon",
     "shopby": "Shop.by",

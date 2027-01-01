@@ -1,185 +1,114 @@
-import json
-from pathlib import Path
-import hashlib
+"""Kufar listing API and gallery format from github.com/Svveare/parser-kufar (kufar_fetch.py)."""
+from decimal import Decimal
 
 import requests
-from bs4 import BeautifulSoup
 
-from database.db_config import init_db, save_product
+from grouping.search import requests_accessory, terms
 
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/120.0.0.0 Safari/537.36"
-    ),
-    "Accept": (
-        "text/html,application/xhtml+xml,application/xml;"
-        "q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8"
-    ),
+from ..facts import product_facts
+from ..offers import Offer, PartialOffers, get_json, save_offers
+
+BASE = "https://www.kufar.by"
+SEARCH = "https://api.kufar.by/search-api/v2/search/rendered-paginated"
+CONDITIONS = {"2": "new", "1": "used"}
+# Listing and seller metadata must not become product identity fields.
+IGNORE = {
+    "condition", "category", "region", "area", "address", "coordinates", "metro",
+    "remuneration_type", "regular_price", "possible_exchange", "shop_guarantee",
+    "users_synonyms", "b2c_availability", "installment_pro", "content_video",
+    "trademark", "auction",
+}
+ATTRIBUTES = {
+    "phablet_phones_memory": "storage", "phablet_phones_ram": "ram",
+    "phablet_tablets_memory": "storage", "phablet_tablets_ram": "ram",
+    "computer_equipment_laptops_ram": "ram", "computers_laptop_hdd_volume": "storage",
 }
 
 
-def get_soup(url: str):
-    response = requests.get(
-        url,
-        headers=HEADERS,
-        timeout=30,
-    )
-
-    response.raise_for_status()
-
-    return BeautifulSoup(
-        response.text,
-        "html.parser",
-    )
+def label(param):
+    value = param.get("vl")
+    if isinstance(value, list):
+        return ", ".join(sorted(str(part) for part in value if part))
+    return str(value or "").strip()
 
 
-def parse_onliner(search_name: str):
-    saved_products = []
-    
-    search_name = search_name.strip()
+def listing_offer(ad, condition):
+    ad_id = str(ad.get("ad_id") or "")
+    cents = str(ad.get("price_byn") or "")
+    if (ad.get("type") != "sell" or str(ad.get("remuneration_type")) != "1"
+            or not ad_id.isdecimal() or not cents.isdecimal() or not int(cents)):
+        return None
 
-    if not search_name:
-        raise ValueError(
-            "[Kufar] Название товара не может быть пустым"
-        )
+    params = {p["p"]: p for p in ad.get("ad_parameters") or [] if p.get("p")}
+    if str(params.get("condition", {}).get("v")) != condition:
+        return None
 
-    url = (
-        "https://catalog.onliner.by/search?q="
-        f"{requests.utils.quote(search_name)}"
-    )
-
-    print("[Kufar]", f"Searching: {search_name}")
-    print("[Kufar]", f"URL: {url}")
-
-    soup = get_soup(url)
-
-    products = soup.find_all(
-        "div",
-        {"class": "catalog-form__offers-item"},
-    )
-
-    if not products:
-        raise RuntimeError(
-            "Not found"
-        )
-
-    products = products[:6]
-
-    for product in products:
-
-        title = product.find_all("a", {"class": "catalog-form__link"})[1].text
-        if not title:
-            print(
-            "[Kufar]",
-                "Пропускаем товар: "
-                "нет названия"
-            )
+    attributes = {}
+    brand = None
+    for key, param in params.items():
+        if key in IGNORE or key.startswith(("delivery_", "safedeal_", "multiregion_")):
             continue
-
-        if search_name.casefold() not in title.casefold():
-            print("[Kufar]", f"Пропускаем {title}: нет '{search_name}' в названии")
+        value = label(param)
+        if not value or value == "-":
             continue
+        if key == "brand" or key.endswith("_brand"):
+            brand = value
+        else:
+            # Keep full catalogue model labels distinct from numeric model tokens in titles.
+            field = "color" if key.endswith("_color") else ATTRIBUTES.get(key, key)
+            attributes[field] = value
 
-        price = product.find("a", {"class": "catalog-form__link"}).text
+    category = label(params.get("category", {}))
+    facts = product_facts(brand=brand, categories=[category] if category else None,
+                          attributes=attributes, condition=CONDITIONS[condition])
+    path = next((img["path"] for img in ad.get("images") or [] if img.get("path")), "")
+    image = "https://rms.kufar.by/v1/gallery/" + path.lstrip("/") if path else ""
+    return Offer(ad.get("subject"), Decimal(cents).scaleb(-2), f"/item/{ad_id}", image, ad_id, facts)
 
-        if price is None:
-            print(
-            "[Kufar]",
-                f"Пропускаем {title}: "
-                "нет цены"
-            )
-            continue
 
-        if isinstance(price, str):
-            price = (
-                price
-                .replace("от ", "")
-                .replace(" ", "")
-                .replace(",", ".")
-                .replace("ƃ", "")
-            )
+def unrelated_category(query, facts):
+    # Some accessory listings use only the compatible device name as their title.
+    category = facts.get("category", "")
+    if requests_accessory(query.casefold()):
+        return False
+    words = set(terms(query))
+    if words & {"iphone", "смартфон", "телефон", "ноутбук", "наушники", "планшет"}:
+        if category in {"Аксессуары для телефонов", "Комплектующие для телефонов",
+                        "Периферия и аксессуары", "Комплектующие"}:
+            return True
+    if words == {"велосипед"}:
+        subtype = facts.get("attributes", {}).get("bicycles_type")
+        return category in {"Аксессуары", "Запчасти"} or subtype in {
+            "Велоэкипировка", "Велозапчасти", "Велоаксессуары",
+        }
+    if words == {"диван"}:
+        return category in {"Текстиль и ковры", "Мебельная фурнитура и составляющие"}
+    return False
 
+
+def parse_kufar(search_name, fuzzy_search=True, inaccuracy=10, *, include_used=False):
+    query = search_name.strip()
+    if not query:
+        raise ValueError("[Kufar] Название товара не может быть пустым")
+
+    # Separate pages keep used ads from displacing new offers when the filter is enabled.
+    offers = []
+    failed = False
+    for condition in (CONDITIONS if include_used else ("2",)):
         try:
-            price = float(price.replace("от ", "").replace("ƃ", ""))
-
-        except (
-            ValueError,
-            TypeError,
-        ):
-            print(
-            "[Kufar]",
-                f"Не удалось обработать цену: "
-                f"{price}"
-            )
+            data = get_json("GET", SEARCH, headers={"Referer": BASE + "/", "Origin": BASE},
+                            params={"lang": "ru", "query": query, "size": 100, "cnd": condition})
+            if not isinstance(data, dict) or not isinstance(data.get("ads"), list):
+                raise ValueError("Invalid Kufar listing")
+        except (requests.RequestException, ValueError):
+            if not include_used or failed:
+                raise
+            failed = True
             continue
+        for ad in data["ads"]:
+            if isinstance(ad, dict) and (offer := listing_offer(ad, condition)):
+                if not unrelated_category(query, offer.facts):
+                    offers.append(offer)
 
-        product_url = product.find("a")["href"]
-        img_url = product.find("img")["src"]
-        shop_id = hashlib.sha256(
-            url.encode("utf-8")
-        ).hexdigest()
-
-        product = save_product(
-            shop_product_id=shop_id,
-            title=title,
-            price=price,
-            product_url=product_url,
-            img_url=img_url,
-            shop_name="onliner",
-            currency="BYN",
-        )
-
-        saved_products.append(product)
-
-        print()
-        print("[Kufar]", "SAVED:")
-        print(
-            "[Kufar]",
-            f"Название: "
-            f"{product.title}"
-        )
-        print(
-            "[Kufar]",
-            f"Цена: "
-            f"{product.price} "
-            f"{product.currency}"
-        )
-        print(
-            "[Kufar]",
-            f"Товар: "
-            f"{product.product_url}"
-        )
-        print(
-            "[Kufar]",
-            f"Фото: "
-            f"{product.img_url}"
-        )
-
-    return saved_products
-
-
-if __name__ == "__main__":
-
-    init_db()
-
-    name = input("name: ")
-
-    try:
-
-        products = parse_onliner(name)
-
-        print()
-        print(
-            "[Kufar]",
-            f"Saved to database: "
-            f"{len(products)} products"
-        )
-
-    except Exception as error:
-
-        print(
-            "[Kufar]",
-            f"Parser error: {error}"
-        )
+    saved = save_offers("kufar", BASE, query, offers, fuzzy_search, inaccuracy)
+    return PartialOffers(saved) if failed else saved
