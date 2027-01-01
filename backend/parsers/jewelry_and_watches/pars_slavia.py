@@ -1,11 +1,12 @@
 from functools import partial
 
-from ..core import HtmlSearch, parse_html_shop
+from ..core import HtmlSearch
+from ..paged import parse_paged_shop
 
 
 SEARCH = HtmlSearch(
-    url="https://slavia.by/search/",
-    query_param="q",
+    url="https://slavia.by/catalog/search.php",
+    query_param="q", params=(("ajax", "Y"),),
     cards=".catalog-list__item",
     title_link=".name a",
     prices=".price-value",
@@ -14,4 +15,4 @@ SEARCH = HtmlSearch(
     card_class="catalog-list__item",
 )
 
-parse_slavia = partial(parse_html_shop, "slavia", SEARCH)
+parse_slavia = partial(parse_paged_shop, "slavia", SEARCH)
