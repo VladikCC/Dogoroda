@@ -65,7 +65,6 @@ from .building_supplies.pars_sdelaipokupki import parse_sdelaipokupki
 from .building_supplies.pars_sfera import parse_sfera
 from .building_supplies.pars_smartlamp import parse_smartlamp
 from .building_supplies.pars_stmg import parse_stmg
-from .building_supplies.pars_stroimaterial import parse_stroimaterial
 from .building_supplies.pars_stroybaza import parse_stroybaza
 from .building_supplies.pars_svetilnik import parse_svetilnik
 from .building_supplies.pars_svetstudio import parse_svetstudio
@@ -309,7 +308,6 @@ SHOPS_BY_CATEGORY = {
         "sfera": parse_sfera,
         "smartlamp": parse_smartlamp,
         "stmg": parse_stmg,
-        "stroimaterial": parse_stroimaterial,
         "stroybaza": parse_stroybaza,
         "svetilnik": parse_svetilnik,
         "svetstudio": parse_svetstudio,
