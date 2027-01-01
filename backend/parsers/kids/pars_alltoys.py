@@ -8,6 +8,9 @@ def alltoys_offers(base, query):
         "route": "extension/module/live_search",
         "filter_name": query,
     })
+    # No suggestions are encoded as [] instead of {"products": []}.
+    if data == []:
+        return
     for item in data["products"]:
         title = item["name"].removesuffix("..").strip()
         yield Offer(title, item.get("special") or item.get("price"), item["url"],
