@@ -1,3 +1,6 @@
+<p align="center"><i>This is an development branch containing tests and docs for automated AI agents testing of search engine.</i></p>
+<p align="center"><i>No need to stay here unless you have some reason. Switch to main branch.</p>
+
 <table>
 <tr>
 <td align="center" width="38%">
